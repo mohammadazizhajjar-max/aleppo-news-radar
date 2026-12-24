@@ -303,6 +303,7 @@
             <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>خدمات ومرافق</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>اقتصاد وأسواق</span>
             <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-500"></span>صحة وتعليم</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-pink-500"></span>قصص إنسانية وحرف</span>
           </div>
         </div>
       </div>
@@ -373,6 +374,7 @@
               <option value="events">فعاليات ودعوات</option>
               <option value="economy">اقتصاد وأسواق</option>
               <option value="health_edu">صحة وتعليم</option>
+              <option value="stories">قصص إنسانية وحرف</option>
               <option value="emergency">طوارئ وميداني</option>
             </select>
           </div>
@@ -493,6 +495,7 @@
       events: { id: 'events', name: 'فعاليات ودعوات', color: '#f59e0b' },
       economy: { id: 'economy', name: 'اقتصاد وأسواق', color: '#10b981' },
       health_edu: { id: 'health_edu', name: 'صحة وتعليم', color: '#8b5cf6' },
+      stories: { id: 'stories', name: 'قصص إنسانية وحرف', color: '#ec4899' },
       emergency: { id: 'emergency', name: 'طوارئ وميداني', color: '#f43f5e' }
     };
 
@@ -648,7 +651,7 @@
       onlySaved: false,
       activeKeyword: '',
       sortBy: 'newest',
-      keywords: ['كهرباء', 'مياه', 'افتتاح', 'طريق', 'مشفى', 'بلدية'],
+      keywords: ['قصة', 'حرفة', 'حرفي', 'تراث', 'مبادرة', 'كهرباء', 'مياه', 'افتتاح'],
       channels: [
         { id: 'ch_1', handle: 'aleppo_news_example', label: 'مثال: قناة أخبار مدينة حلب', regionId: 'aleppo', enabled: true },
         { id: 'ch_2', handle: 'albab_radar_example', label: 'مثال: قناة أخبار الباب والريف الشرقي', regionId: 'al_bab', enabled: true }
@@ -1185,7 +1188,9 @@
         `وصف المادة:\n${item.summary}`,
         '',
         'زاوية المعالجة المقترحة:',
-        `- رصد ميداني مباشر لأثر الحدث على الأهالي في ${reg} مع توثيق بصري وشهادات من الجهات المعنية والمستفيدين.`,
+        item.category === 'stories'
+          ? `- قصة مصوّرة / فيديو إنساني يركّز على تفاصيل الحرفة أو التجربة اليومية في ${reg}، مع لقطات قريبة لليدين والأدوات وشهادة صاحب القصة.`
+          : `- رصد ميداني مباشر لأثر الحدث على الأهالي في ${reg} مع توثيق بصري وشهادات من الجهات المعنية والمستفيدين.`,
         '',
         'أسئلة أساسية للتحقق الميداني:',
         '1- ما الحجم الفعلي للمشروع أو الحدث وما الجدول الزمني المحدد؟',
@@ -1634,9 +1639,13 @@
         if (!res.ok) return;
         const data = await res.json();
         const list = Array.isArray(data) ? data : (Array.isArray(data.telegram_channels) ? data.telegram_channels : []);
-        if (list.length > 0 && !localStorage.getItem('aleppo_radar_channels')) {
-          state.channels = list;
-          renderChannelsList();
+        if (list.length > 0) {
+          const savedRaw = localStorage.getItem('aleppo_radar_channels') || '';
+          const hasPlaceholders = savedRaw.includes('PUT_CHANNEL_USERNAME') || savedRaw.includes('_example');
+          if (!savedRaw || hasPlaceholders) {
+            state.channels = list;
+            renderChannelsList();
+          }
         }
       } catch (e) {
         // Fallback to default/local channels
