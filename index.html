@@ -266,8 +266,41 @@
       </div>
     </section>
 
+    <!-- View Switcher: Feed vs Smart Filming Suggestions -->
+    <section class="flex items-center gap-2 flex-wrap" aria-label="طريقة العرض">
+      <button id="tabViewFeed" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white shadow-sm transition cursor-pointer">
+        <i data-lucide="newspaper" class="w-4 h-4"></i>
+        <span>تدفق الأخبار والخريطة</span>
+      </button>
+      <button id="tabViewIdeas" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-fuchsia-400 transition cursor-pointer">
+        <i data-lucide="clapperboard" class="w-4 h-4 text-fuchsia-600 dark:text-fuchsia-400"></i>
+        <span>مقترحات التصوير الذكية</span>
+        <span id="ideasCountBadge" class="px-2 py-0.5 rounded-full text-[10px] bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/40 dark:text-fuchsia-300">0</span>
+      </button>
+    </section>
+
+    <!-- Smart Filming Suggestions Panel (Hidden by default) -->
+    <section id="ideasSection" class="hidden space-y-4" aria-label="مقترحات التصوير الذكية">
+      <div class="bg-gradient-to-l from-fuchsia-600/10 via-white to-emerald-600/10 dark:from-fuchsia-900/20 dark:via-slate-900 dark:to-emerald-900/20 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4 text-fuchsia-600 dark:text-fuchsia-400"></i>
+              <span>محلّل الأخبار لمقترحات التصوير</span>
+            </h2>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">يحلل الأخبار المرصودة تلقائياً (دون أي تكلفة) ويقترح عليك نوع المادة المناسب وخطة اللقطات مع أولوية خاصة لريف حلب الشرقي.</p>
+          </div>
+          <span id="ideasSummaryText" class="text-xs font-semibold px-3 py-1.5 rounded-xl bg-white/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shrink-0"></span>
+        </div>
+
+        <div id="ideaFormatFilters" class="flex items-center gap-2 flex-wrap"></div>
+      </div>
+
+      <div id="ideasGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
     <!-- Main Split Workspace: Feed + Map -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+    <section id="workspaceSection" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
       <!-- News Feed Column -->
       <div class="lg:col-span-7 space-y-3">
         <div class="flex items-center justify-between">
@@ -651,6 +684,8 @@
       onlySaved: false,
       activeKeyword: '',
       sortBy: 'newest',
+      viewMode: 'feed',
+      ideaFormat: 'all',
       keywords: ['قصة', 'حرفة', 'حرفي', 'تراث', 'مبادرة', 'كهرباء', 'مياه', 'افتتاح'],
       channels: [
         { id: 'ch_1', handle: 'aleppo_news_example', label: 'مثال: قناة أخبار مدينة حلب', regionId: 'aleppo', enabled: true },
@@ -927,6 +962,273 @@
       }
     }
 
+    const SHOOTING_FORMATS = {
+      all: { id: 'all', name: 'الكل', icon: 'layout-grid', colorClass: 'bg-slate-900 dark:bg-white text-white dark:text-slate-900', badgeClass: '' },
+      service_report: {
+        id: 'service_report',
+        name: 'تقرير خدمي',
+        icon: 'wrench',
+        colorClass: 'bg-blue-600 text-white border-blue-600',
+        badgeClass: 'bg-blue-50 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300 border-blue-200 dark:border-blue-800'
+      },
+      human_report: {
+        id: 'human_report',
+        name: 'تقرير إنساني',
+        icon: 'heart-handshake',
+        colorClass: 'bg-pink-600 text-white border-pink-600',
+        badgeClass: 'bg-pink-50 text-pink-700 dark:bg-pink-900/40 dark:text-pink-300 border-pink-200 dark:border-pink-800'
+      },
+      news_report: {
+        id: 'news_report',
+        name: 'تقرير إخباري',
+        icon: 'mic',
+        colorClass: 'bg-rose-600 text-white border-rose-600',
+        badgeClass: 'bg-rose-50 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300 border-rose-200 dark:border-rose-800'
+      },
+      aesthetic_reel: {
+        id: 'aesthetic_reel',
+        name: 'ريلز جمالي',
+        icon: 'clapperboard',
+        colorClass: 'bg-fuchsia-600 text-white border-fuchsia-600',
+        badgeClass: 'bg-fuchsia-50 text-fuchsia-700 dark:bg-fuchsia-900/40 dark:text-fuchsia-300 border-fuchsia-200 dark:border-fuchsia-800'
+      },
+      aesthetic_photos: {
+        id: 'aesthetic_photos',
+        name: 'صور جمالية',
+        icon: 'camera',
+        colorClass: 'bg-amber-600 text-white border-amber-600',
+        badgeClass: 'bg-amber-50 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300 border-amber-200 dark:border-amber-800'
+      }
+    };
+
+    const EASTERN_ALEPPO_IDS = new Set(['al_bab', 'manbij', 'deir_hafer', 'jarabulus', 'maskanah', 'as_safira']);
+
+    function analyzeItemForShooting(item) {
+      const text = (item.title + ' ' + item.summary).toLowerCase();
+      const regName = (REGIONS[item.regionId] || REGIONS.aleppo).name;
+      const isEast = EASTERN_ALEPPO_IDS.has(item.regionId);
+
+      const hasAny = (words) => words.some((w) => text.includes(w));
+
+      const aestheticCraftWords = ['حرفة', 'حرفي', 'نحاس', 'صابون الغار', 'الغار', 'فخار', 'خزف', 'نول', 'حياكة', 'تطريز', 'تراث', 'معرض', 'قلعة', 'أسواق قديمة', 'السوق القديم', 'يدوية', 'خطاط', 'رسام', 'فنان', 'ثقافي', 'معماري'];
+      const natureWeatherWords = ['ضباب', 'ثلج', 'مطر', 'فرات', 'نهر', 'سهل', 'زراعة', 'محاصيل', 'خريف', 'شتاء', 'غروب', 'طبيعة', 'جسر', 'بحيرة', 'حديقة', 'منتزه', 'مسجد', 'آثار'];
+      const humanWords = ['قصة', 'حكاية', 'إنسانية', 'انسانية', 'مبادرة', 'متطوع', 'تطوع', 'عائلة', 'أطفال', 'مسن', 'موهبة', 'إعاقة', 'مشفى', 'إسعاف', 'عناية', 'عودة', 'ترميم', 'مدارس', 'مدرسة', 'طلاب'];
+      const serviceWords = ['كهرباء', 'مياه', 'محطة', 'بلدية', 'طريق', 'صيانة', 'تأهيل', 'إنارة', 'نظافة', 'خبز', 'فرن', 'مواصلات', 'محولات', 'ضخ', 'أرصفة', 'نقل'];
+
+      let formatId = 'news_report';
+      let reason = 'خبر ميداني مباشر مناسب للتغطية الإخبارية السريعة وتوثيق الوقائع.';
+      let shots = [
+        `لقطة عامة تأسيسية للموقع في ${regName} لتحديد المكان والسياق.`,
+        'لقطات متوسطة وقريبة تُظهر أبرز تفاصيل الحدث والآليات أو الحضور.',
+        'تصريح قصير من جهة معنية أو شاهد عيان يجيب عن: ماذا حدث وما الخطوة التالية؟'
+      ];
+      let angle = `تغطية إخبارية مركزة لآخر تطورات الحدث في ${regName} مع التحقق من الأرقام الرسمية.`;
+
+      if (hasAny(aestheticCraftWords)) {
+        formatId = 'aesthetic_reel';
+        reason = 'محتوى بصري غني بالتفاصيل والألوان والحركة، مثالي لريلز عمودي جذاب.';
+        angle = `ريلز جمالي (45–60 ثانية) يوثق إيقاع العمل وتفاصيل الحرفة أو الفعالية في ${regName} بصوت المكان الحقيقي.`;
+        shots = [
+          'لقطة خطّاف (أول 3 ثوانٍ): حركة قريبة لليدين أو الأداة مع إضاءة جانبية قوية.',
+          'سلسلة لقطات قريبة جداً (Macro/Close-up) لتفاصيل المادة والخامة وصوت المكان الطبيعي.',
+          'لقطة بانورامية أو درون لطيفة تُبرز المكان الكامل في نهاية الريلز.'
+        ];
+      } else if (hasAny(natureWeatherWords) && item.urgency !== 'urgent') {
+        formatId = 'aesthetic_photos';
+        reason = 'مشهد بصري ومكاني مناسب لسلسلة صور فنية عالية الجودة.';
+        angle = `ألبوم صور جمالية يبرز هوية المكان وتفاصيل المشهد اليومي في ${regName} خلال الساعة الذهبية.`;
+        shots = [
+          'لقطات عريضة بتكوين نظيف وإضاءة الصباح الباكر أو الغروب.',
+          'صور عمودية وعرضية متوازنة (3–5 زوايا مختلفة للموقع نفسه).',
+          'تفاصيل إنسانية أو معمارية في المقدمة لإضافة عمق بصري للصورة.'
+        ];
+      } else if (item.category === 'stories' || hasAny(humanWords)) {
+        formatId = 'human_report';
+        reason = 'يتضمن بعداً إنسانياً أو خدمياً يلمس حياة الناس اليومية بشكل مباشر.';
+        angle = `تقرير إنساني يسلّط الضوء على تجربة الأهالي وأثر المبادرة أو الحدث في ${regName}.`;
+        shots = [
+          'لقطة تعريفية دافئة لصاحب القصة أو المستفيدين داخل بيئتهم الطبيعية.',
+          'لقطات تفصيلية للحياة اليومية (B-roll) تُظهر العمل أو المعاناة أو التحسّن دون افتعال.',
+          'مقابلتان قصيرتان تركزان على الشعور والتفاصيل الواقعية قبل وبعد الحدث.'
+        ];
+      } else if (item.category === 'services' || hasAny(serviceWords)) {
+        formatId = 'service_report';
+        reason = 'خبر خدمي يهم شريحة واسعة من السكان ويستحق رصد واقع التنفيذ على الأرض.';
+        angle = `تقرير خدمي يرصد سير العمل ومستوى التحسّن الفعلي للخدمة في ${regName}.`;
+        shots = [
+          'لقطات عامة لموقع العمل أو المحطة أو الطريق قبل/أثناء الصيانة.',
+          'لقطات للورشات الفنية والمعدات وهي تعمل لإظهار الجهد الميداني.',
+          'مقابلة فنية قصيرة (المدة المتوقعة + عدد المستفيدين) مع رأي سريع من الأهالي.'
+        ];
+      } else if (item.category === 'events') {
+        formatId = 'aesthetic_photos';
+        reason = 'فعالية ميدانية مناسبة لتغطية مصوّرة سريعة وملفتة بصرياً.';
+        angle = `تغطية فوتوغرافية جمالية لأبرز لحظات ووجوه الفعالية في ${regName}.`;
+        shots = [
+          'لقطة واسعة للمكان واللافتة الرئيسية لتحديد الهوية والمناسبة.',
+          'لقطات عفوية للمشاركين والتفاعل مع إضاءة طبيعية وتكوين متوازن.',
+          'لقطة ختامية مرتفعة أو من زاوية جانبية تلخص أجواء الفعالية.'
+        ];
+      }
+
+      let score = 50 + Math.min(25, (item.sourcesCount || 1) * 6);
+      if (isEast) score += 15;
+      if (item.urgency === 'urgent') score += 10;
+      if (formatId === 'human_report' || formatId === 'aesthetic_reel') score += 5;
+      score = Math.min(99, score);
+
+      const priorityLabel = isEast
+        ? 'أولوية ريف شرقي'
+        : score >= 78
+        ? 'أولوية عالية'
+        : 'مقترح جيد';
+
+      return {
+        format: SHOOTING_FORMATS[formatId],
+        reason,
+        angle,
+        shots,
+        score,
+        priorityLabel,
+        isEast
+      };
+    }
+
+    function renderIdeasView(filteredItems) {
+      const ideasCountBadge = document.getElementById('ideasCountBadge');
+      const filtersContainer = document.getElementById('ideaFormatFilters');
+      const grid = document.getElementById('ideasGrid');
+      const summaryText = document.getElementById('ideasSummaryText');
+
+      const analyzed = filteredItems
+        .map((item) => ({ item, analysis: analyzeItemForShooting(item) }))
+        .sort((a, b) => (b.analysis.score - a.analysis.score) || (b.item.createdAt - a.item.createdAt));
+
+      if (ideasCountBadge) ideasCountBadge.textContent = String(analyzed.length);
+
+      const formatCounts = { all: analyzed.length };
+      analyzed.forEach(({ analysis }) => {
+        const fid = analysis.format.id;
+        formatCounts[fid] = (formatCounts[fid] || 0) + 1;
+      });
+
+      if (filtersContainer) {
+        filtersContainer.innerHTML = Object.values(SHOOTING_FORMATS).map((fmt) => {
+          const count = formatCounts[fmt.id] || 0;
+          const active = state.ideaFormat === fmt.id;
+          const cls = active
+            ? fmt.colorClass + ' shadow-sm'
+            : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-400';
+          return `
+            <button type="button" data-idea-format="${fmt.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer ${cls}">
+              <i data-lucide="${fmt.icon}" class="w-3.5 h-3.5"></i>
+              <span>${escapeHtml(fmt.name)}</span>
+              <span class="px-1.5 py-0.2 rounded-full text-[10px] ${active ? 'bg-white/25' : 'bg-slate-200/80 dark:bg-slate-700'}">${count}</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      const shown = state.ideaFormat === 'all'
+        ? analyzed
+        : analyzed.filter((x) => x.analysis.format.id === state.ideaFormat);
+
+      if (summaryText) {
+        summaryText.textContent = `${shown.length} مقترح تصوير جاهز`;
+      }
+
+      if (!grid) return;
+      if (shown.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2">
+            <p class="text-sm font-semibold">لا توجد مقترحات مطابقة لهذا القالب حالياً</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">اختر "الكل" من قوالب التصوير أو وسّع فلتر المناطق في الأعلى.</p>
+          </div>
+        `;
+        refreshIcons();
+        return;
+      }
+
+      grid.innerHTML = shown.map(({ item, analysis }) => {
+        const reg = REGIONS[item.regionId] || REGIONS.aleppo;
+        const fmt = analysis.format;
+        return `
+          <article class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-col justify-between space-y-3 hover:border-fuchsia-400/70 transition">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold border ${fmt.badgeClass}">
+                    <i data-lucide="${fmt.icon}" class="w-3.5 h-3.5"></i>
+                    ${escapeHtml(fmt.name)}
+                  </span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600"></i>
+                    ${escapeHtml(reg.name)}
+                  </span>
+                </div>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${analysis.isEast ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}">${escapeHtml(analysis.priorityLabel)} • ${analysis.score}%</span>
+              </div>
+
+              <h3 class="text-sm sm:text-base font-bold leading-snug">${escapeHtml(item.title)}</h3>
+
+              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 space-y-1">
+                <p class="text-[11px] font-bold text-slate-700 dark:text-slate-200">الزاوية المقترحة:</p>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(analysis.angle)}</p>
+              </div>
+
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1">
+                  <i data-lucide="video" class="w-3.5 h-3.5 text-fuchsia-600 dark:text-fuchsia-400"></i>
+                  خطة اللقطات المقترحة:
+                </p>
+                <ul class="text-xs text-slate-600 dark:text-slate-300 space-y-1 list-disc pr-4 leading-relaxed">
+                  ${analysis.shots.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.sourceName)} • ${escapeHtml(item.timestampLabel)}</span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-action="save" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition ${item.saved ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'}">
+                  <i data-lucide="${item.saved ? 'bookmark-check' : 'bookmark'}" class="w-3.5 h-3.5"></i>
+                  <span>${item.saved ? 'محفوظ' : 'حفظ'}</span>
+                </button>
+                <button type="button" data-action="agenda" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer">
+                  <i data-lucide="file-plus-2" class="w-3.5 h-3.5"></i>
+                  <span>مسودة أجندة</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      refreshIcons();
+    }
+
+    function applyViewMode() {
+      const feedTab = document.getElementById('tabViewFeed');
+      const ideasTab = document.getElementById('tabViewIdeas');
+      const workspace = document.getElementById('workspaceSection');
+      const ideas = document.getElementById('ideasSection');
+      if (!feedTab || !ideasTab || !workspace || !ideas) return;
+
+      if (state.viewMode === 'ideas') {
+        workspace.classList.add('hidden');
+        ideas.classList.remove('hidden');
+        ideasTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-fuchsia-600 text-white shadow-sm transition cursor-pointer';
+        feedTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-emerald-400 transition cursor-pointer';
+      } else {
+        ideas.classList.add('hidden');
+        workspace.classList.remove('hidden');
+        feedTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white shadow-sm transition cursor-pointer';
+        ideasTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-fuchsia-400 transition cursor-pointer';
+        if (map) setTimeout(() => map.invalidateSize(), 100);
+      }
+      refreshIcons();
+    }
+
     function renderNewsFeed(items) {
       const container = document.getElementById('newsFeed');
 
@@ -947,6 +1249,7 @@
         const reg = REGIONS[item.regionId] || REGIONS.aleppo;
         const cat = CATEGORIES[item.category] || CATEGORIES.services;
         const matchedKws = getMatchingKeywords(item);
+        const shooting = analyzeItemForShooting(item);
 
         const urgencyBadge = item.urgency === 'urgent'
           ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300">عاجل</span>'
@@ -970,6 +1273,10 @@
                 <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
                   <span class="w-2 h-2 rounded-full" style="background:${cat.color}"></span>
                   ${escapeHtml(cat.name)}
+                </span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold border ${shooting.format.badgeClass}">
+                  <i data-lucide="${shooting.format.icon}" class="w-3 h-3"></i>
+                  ${escapeHtml(shooting.format.name)}
                 </span>
               </div>
               <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.timestampLabel)}</span>
@@ -1176,6 +1483,7 @@
       if (!item) return;
       const reg = (REGIONS[item.regionId] || REGIONS.aleppo).name;
       const cat = (CATEGORIES[item.category] || CATEGORIES.services).name;
+      const shooting = analyzeItemForShooting(item);
 
       const draft = [
         'أجندة عمل مقترحة — متابعة ميدانية',
@@ -1183,14 +1491,16 @@
         `عنوان المادة: ${item.title}`,
         `المنطقة: ${reg}`,
         `التصنيف: ${cat}`,
+        `قالب التصوير المقترح: ${shooting.format.name}`,
         `المصدر الأولي المرصود: ${item.sourceName} (منقول عن ${item.sourcesCount} مصادر)`,
         '',
         `وصف المادة:\n${item.summary}`,
         '',
         'زاوية المعالجة المقترحة:',
-        item.category === 'stories'
-          ? `- قصة مصوّرة / فيديو إنساني يركّز على تفاصيل الحرفة أو التجربة اليومية في ${reg}، مع لقطات قريبة لليدين والأدوات وشهادة صاحب القصة.`
-          : `- رصد ميداني مباشر لأثر الحدث على الأهالي في ${reg} مع توثيق بصري وشهادات من الجهات المعنية والمستفيدين.`,
+        `- ${shooting.angle}`,
+        '',
+        'خطة اللقطات المقترحة للتصوير:',
+        ...shooting.shots.map((s, idx) => `${idx + 1}- ${s}`),
         '',
         'أسئلة أساسية للتحقق الميداني:',
         '1- ما الحجم الفعلي للمشروع أو الحدث وما الجدول الزمني المحدد؟',
@@ -1231,6 +1541,7 @@
       state.onlyUrgent = false;
       state.onlySaved = false;
       state.activeKeyword = '';
+      state.ideaFormat = 'all';
       state.sortBy = 'newest';
       document.getElementById('inputSearch').value = '';
       document.getElementById('selectSort').value = 'newest';
@@ -1248,6 +1559,7 @@
       renderKeywordChips();
       renderToggleButtons();
       renderNewsFeed(filtered);
+      renderIdeasView(filtered);
       renderMapMarkers(filtered);
     }
 
@@ -1308,6 +1620,40 @@
       });
 
       document.getElementById('btnResetFilters').addEventListener('click', resetAllFilters);
+
+      document.getElementById('tabViewFeed').addEventListener('click', () => {
+        state.viewMode = 'feed';
+        applyViewMode();
+      });
+
+      document.getElementById('tabViewIdeas').addEventListener('click', () => {
+        state.viewMode = 'ideas';
+        applyViewMode();
+      });
+
+      document.getElementById('ideaFormatFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-idea-format]');
+        if (!btn) return;
+        state.ideaFormat = btn.getAttribute('data-idea-format');
+        renderIdeasView(getFilteredItems());
+      });
+
+      document.getElementById('ideasGrid').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+        if (action === 'save') {
+          const item = state.items.find((i) => i.id === id);
+          if (item) {
+            item.saved = !item.saved;
+            showToast(item.saved ? 'تم حفظ المقترح للمتابعة' : 'تمت إزالة المقترح من المحفوظات');
+            renderAll();
+          }
+        } else if (action === 'agenda') {
+          openAgendaModal(id);
+        }
+      });
 
       document.getElementById('btnResetMapView').addEventListener('click', () => {
         if (map) {
