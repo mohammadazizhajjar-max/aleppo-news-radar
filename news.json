@@ -1,8 +1,106 @@
 {
-  "updatedAt": "2026-12-24T15:09:47.881469+03:00",
-  "updatedAtLabel": "2026-12-24 15:09",
+  "updatedAt": "2026-12-24T15:27:17.028504+03:00",
+  "updatedAtLabel": "2026-12-24 15:27",
   "count": 120,
   "items": [
+    {
+      "id": "tg_jrabluscv_f02ba9eba9",
+      "title": "قامت دائرة الشؤون الاجتماعية والعمل في جرابلس بالتنسيق والتعاون مع جمعية البنيان الانسانية بتوزيع كفالات الايتام حيث بلغ عدد العوا",
+      "summary": "قامت دائرة الشؤون الاجتماعية والعمل في جرابلس بالتنسيق والتعاون مع جمعية البنيان الانسانية بتوزيع كفالات الايتام حيث بلغ عدد العوائل المستفيدة 130عائلة.",
+      "regionId": "jarabulus",
+      "category": "services",
+      "urgency": "important",
+      "sourceName": "جرابلس (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 3 دقيقة",
+      "createdAt": 1798114998,
+      "saved": false
+    },
+    {
+      "id": "tg_sana_gov_c8e0176a36",
+      "title": "سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين",
+      "summary": "سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين.‏ ‏ #سانا ‏",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "وكالة سانا (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 4 دقيقة",
+      "createdAt": 1798114976,
+      "saved": false
+    },
+    {
+      "id": "tg_AlekhbariahSY_3b3fd022fb",
+      "title": "وزارة الخارجية والمغتربين: الجمهورية العربية السورية تهنّئ دولة ليبيا بمناسبة عيد الاستقلال #الإخبارية_السورية",
+      "summary": "وزارة الخارجية والمغتربين: الجمهورية العربية السورية تهنّئ دولة ليبيا بمناسبة عيد الاستقلال #الإخبارية_السورية",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "الإخبارية السورية (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 6 دقيقة",
+      "createdAt": 1798114834,
+      "saved": false
+    },
+    {
+      "id": "tg_TelevisionSyria_eb1704e292",
+      "title": "بين محاولات التعافي الاقتصادي وواقع جيوب السوريين",
+      "summary": "بين محاولات التعافي الاقتصادي وواقع جيوب السوريين.. كيف انعكس التضخم على حياتهم خلال عام 2026؟ رغم زيادة الرواتب، لا تزال تكاليف المعيشة تشكّل تحدياً أمام السوريين، وسط تساؤلات عن قدرة الأجور على مواكبة الأسعار وتلبية الاحتياجات الأساسية. فماذا تكشف مؤشرات الت",
+      "regionId": "aleppo",
+      "category": "economy",
+      "urgency": "normal",
+      "sourceName": "تلفزيون سوريا (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 11 دقيقة",
+      "createdAt": 1798114516,
+      "saved": false
+    },
+    {
+      "id": "tg_AlekhbariahSY_c1bc36887e",
+      "title": "تعميم لوزارة التربية يقضي بالاكتفاء بمدفأة واحدة بغرف الإداريين وتأمين التدفئة للطلاب لمشاهدة الحلقة كاملة عبر يوتيوب: #الإخبارية_",
+      "summary": "تعميم لوزارة التربية يقضي بالاكتفاء بمدفأة واحدة بغرف الإداريين وتأمين التدفئة للطلاب لمشاهدة الحلقة كاملة عبر يوتيوب: #الإخبارية_السورية",
+      "regionId": "aleppo",
+      "category": "health_edu",
+      "urgency": "normal",
+      "sourceName": "الإخبارية السورية (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 16 دقيقة",
+      "createdAt": 1798114237,
+      "saved": false
+    },
+    {
+      "id": "tg_alsouriyatv_0e1cf65014",
+      "title": "الشركة العامة لكهرباء محافظة دير الزور: 📌 الورشات الفنية تنجز أعمال إصلاح لأكثر من 60 بالمئة من الخطوط المتضررة على خطي بير معجون ",
+      "summary": "الشركة العامة لكهرباء محافظة دير الزور: 📌 الورشات الفنية تنجز أعمال إصلاح لأكثر من 60 بالمئة من الخطوط المتضررة على خطي بير معجون ودير عتيق 20 ك.ف وإعادة مراكز التحويل المرتبطة بالخطوط التي تم إصلاحها إلى الخدمة 📌 تنفيذ الأعمال جرى بوتيرة متسارعة وفي وقت قياسي",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "السورية TV (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 16 دقيقة",
+      "createdAt": 1798114215,
+      "saved": false
+    },
+    {
+      "id": "tg_TelevisionSyria_dea2760f8a",
+      "title": "رئيس هيئة الطيران المدني عمر الحصري: 📌 تستعد الخطوط الجوية السورية لإطلاق رحلاتها إلى أربيل وبغداد خلال كانون الثاني 2027 📌 الخطوة",
+      "summary": "رئيس هيئة الطيران المدني عمر الحصري: 📌 تستعد الخطوط الجوية السورية لإطلاق رحلاتها إلى أربيل وبغداد خلال كانون الثاني 2027 📌 الخطوة تسهم في دعم العلاقات الاقتصادية والتجارية بين سوريا والعراق 🔔 اشترك بقناة التيليجرام: t.me/televisionsyria",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "تلفزيون سوريا (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 17 دقيقة",
+      "createdAt": 1798114177,
+      "saved": false
+    },
     {
       "id": "tg_sana_gov_45cf5c926a",
       "title": "الزراعة: إنتاج الشمندر الأحمر يغطي نحو ثلث الطلب المحلي",
@@ -13,7 +111,7 @@
       "sourceName": "وكالة سانا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "الآن",
+      "timestampLabel": "منذ 18 دقيقة",
       "createdAt": 1798114104,
       "saved": false
     },
@@ -27,7 +125,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 دقيقة",
+      "timestampLabel": "منذ 20 دقيقة",
       "createdAt": 1798113973,
       "saved": false
     },
@@ -41,7 +139,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 11 دقيقة",
+      "timestampLabel": "منذ 28 دقيقة",
       "createdAt": 1798113513,
       "saved": false
     },
@@ -55,7 +153,7 @@
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 12 دقيقة",
+      "timestampLabel": "منذ 29 دقيقة",
       "createdAt": 1798113439,
       "saved": false
     },
@@ -69,7 +167,7 @@
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 4,
-      "timestampLabel": "منذ 12 دقيقة",
+      "timestampLabel": "منذ 30 دقيقة",
       "createdAt": 1798113423,
       "saved": false
     },
@@ -83,7 +181,7 @@
       "sourceName": "وكالة سانا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 13 دقيقة",
+      "timestampLabel": "منذ 30 دقيقة",
       "createdAt": 1798113371,
       "saved": false
     },
@@ -97,7 +195,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 16 دقيقة",
+      "timestampLabel": "منذ 34 دقيقة",
       "createdAt": 1798113182,
       "saved": false
     },
@@ -111,7 +209,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 16 دقيقة",
+      "timestampLabel": "منذ 34 دقيقة",
       "createdAt": 1798113160,
       "saved": false
     },
@@ -125,7 +223,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 دقيقة",
+      "timestampLabel": "منذ 36 دقيقة",
       "createdAt": 1798113029,
       "saved": false
     },
@@ -139,7 +237,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 دقيقة",
+      "timestampLabel": "منذ 37 دقيقة",
       "createdAt": 1798112997,
       "saved": false
     },
@@ -153,7 +251,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 دقيقة",
+      "timestampLabel": "منذ 39 دقيقة",
       "createdAt": 1798112882,
       "saved": false
     },
@@ -167,7 +265,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 23 دقيقة",
+      "timestampLabel": "منذ 40 دقيقة",
       "createdAt": 1798112770,
       "saved": false
     },
@@ -181,7 +279,7 @@
       "sourceName": "وكالة سانا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 25 دقيقة",
+      "timestampLabel": "منذ 43 دقيقة",
       "createdAt": 1798112633,
       "saved": false
     },
@@ -195,7 +293,7 @@
       "sourceName": "الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 26 دقيقة",
+      "timestampLabel": "منذ 43 دقيقة",
       "createdAt": 1798112617,
       "saved": false
     },
@@ -209,7 +307,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 27 دقيقة",
+      "timestampLabel": "منذ 45 دقيقة",
       "createdAt": 1798112524,
       "saved": false
     },
@@ -223,7 +321,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 27 دقيقة",
+      "timestampLabel": "منذ 45 دقيقة",
       "createdAt": 1798112523,
       "saved": false
     },
@@ -237,7 +335,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 32 دقيقة",
+      "timestampLabel": "منذ 49 دقيقة",
       "createdAt": 1798112259,
       "saved": false
     },
@@ -251,7 +349,7 @@
       "sourceName": "وكالة سانا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 34 دقيقة",
+      "timestampLabel": "منذ 51 دقيقة",
       "createdAt": 1798112111,
       "saved": false
     },
@@ -265,7 +363,7 @@
       "sourceName": "إعلام الباب (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 34 دقيقة",
+      "timestampLabel": "منذ 52 دقيقة",
       "createdAt": 1798112088,
       "saved": false
     },
@@ -279,7 +377,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 35 دقيقة",
+      "timestampLabel": "منذ 52 دقيقة",
       "createdAt": 1798112061,
       "saved": false
     },
@@ -293,7 +391,7 @@
       "sourceName": "الحل نت",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 38 دقيقة",
+      "timestampLabel": "منذ 55 دقيقة",
       "createdAt": 1798111906,
       "saved": false
     },
@@ -307,7 +405,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 41 دقيقة",
+      "timestampLabel": "منذ 58 دقيقة",
       "createdAt": 1798111689,
       "saved": false
     },
@@ -321,7 +419,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 49 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798111199,
       "saved": false
     },
@@ -335,7 +433,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 50 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798111138,
       "saved": false
     },
@@ -349,7 +447,7 @@
       "sourceName": "الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 3,
-      "timestampLabel": "منذ 51 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798111062,
       "saved": false
     },
@@ -363,7 +461,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 53 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798110963,
       "saved": false
     },
@@ -377,7 +475,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 3,
-      "timestampLabel": "منذ 53 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798110956,
       "saved": false
     },
@@ -391,7 +489,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 55 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798110832,
       "saved": false
     },
@@ -405,7 +503,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 59 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798110612,
       "saved": false
     },
@@ -494,20 +592,6 @@
       "saved": false
     },
     {
-      "id": "tg_AlekhbariahSY_f0f319a471",
-      "title": "ما أولويات مجلس الشعب",
-      "summary": "ما أولويات مجلس الشعب؟ وماذا عن معالجة ملف المفصولين بسبب الثورة؟.. عضو المجلس أحمد العمر يوضح | سوريا الليلة لمشاهدة الحلقة كاملة عبر يوتيوب: #سوريا_الليلة #الإخبارية_السورية",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "الإخبارية السورية (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
-      "createdAt": 1798109434,
-      "saved": false
-    },
-    {
       "id": "tg_sana_gov_4d6a369067",
       "title": "لتأمين حركة مرور آمنة للأهالي",
       "summary": "لتأمين حركة مرور آمنة للأهالي.. البدء بتنفيذ ست عبارات صندوقية جديدة على نهر البليخ في ريف الرقة الشمالي. #سانا ـــــــــــــــــــ تابعونا على التلغرام |",
@@ -586,8 +670,8 @@
       "urgency": "important",
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
-      "sourcesCount": 2,
-      "timestampLabel": "منذ ساعة",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798107881,
       "saved": false
     },
@@ -601,7 +685,7 @@
       "sourceName": "الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798107759,
       "saved": false
     },
@@ -615,7 +699,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798107682,
       "saved": false
     },
@@ -629,7 +713,7 @@
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798107596,
       "saved": false
     },
@@ -643,7 +727,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798107323,
       "saved": false
     },
@@ -701,20 +785,6 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798106654,
-      "saved": false
-    },
-    {
-      "id": "tg_sana_gov_05dd4cc047",
-      "title": "الطالب: ‏تسعى الوزارة منذ عدة شهور ضمن خطتها لعام 2027، إلى زيادة ‏المخصصات المالية لعوائل الشهداء والجرحى العسكريين، على أن يبدأ ",
-      "summary": "الطالب: ‏تسعى الوزارة منذ عدة شهور ضمن خطتها لعام 2027، إلى زيادة ‏المخصصات المالية لعوائل الشهداء والجرحى العسكريين، على أن يبدأ تنفيذها خلال ‏الربع الأول من العام المقبل.‏ ‏ #سانا ‏",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "وكالة سانا (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
-      "createdAt": 1798106635,
       "saved": false
     },
     {
@@ -825,7 +895,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798104344,
       "saved": false
     },
@@ -839,7 +909,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798104223,
       "saved": false
     },
@@ -853,7 +923,7 @@
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798104119,
       "saved": false
     },
@@ -867,7 +937,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798104083,
       "saved": false
     },
@@ -881,7 +951,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798103841,
       "saved": false
     },
@@ -895,7 +965,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798103654,
       "saved": false
     },
@@ -909,22 +979,8 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
-      "createdAt": 1798103520,
-      "saved": false
-    },
-    {
-      "id": "tg_TelevisionSyria_34de881d1a",
-      "title": "📰 13 وثيقة مصنفة \"سري للغاية\"",
-      "summary": "📰 13 وثيقة مصنفة \"سري للغاية\".. ماذا كشفت وثائق \"الفرع 300\" عن خفايا المنظومة الأمنية لنظام الأسد المخلوع؟ للمزيد من التفاصيل: 🔔 اشترك بقناة التيليجرام: t.me/televisionsyria",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "تلفزيون سوريا (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
       "timestampLabel": "منذ 3 ساعات",
-      "createdAt": 1798103028,
+      "createdAt": 1798103520,
       "saved": false
     },
     {
@@ -970,20 +1026,6 @@
       "saved": false
     },
     {
-      "id": "tg_TelevisionSyria_ea372c74a9",
-      "title": "خطأ خلال عملية الصب يؤدي إلى انسكاب خرسانة بناء داخل منزل مجاور في حلب 🔔 اشترك بقناة التيليجرام: t",
-      "summary": "خطأ خلال عملية الصب يؤدي إلى انسكاب خرسانة بناء داخل منزل مجاور في حلب 🔔 اشترك بقناة التيليجرام: t.me/televisionsyria",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "تلفزيون سوريا (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
-      "createdAt": 1798101886,
-      "saved": false
-    },
-    {
       "id": "tg_alsouriyatv_75de61fedb",
       "title": "الهيئة الوطنية للمفقودين: 📌 استجابت فرقنا بالتنسيق مع الجهات المختصة لبلاغين حول رفات بشرية في حي جبارة بإدلب ومدينة الصنمين بريف ",
       "summary": "الهيئة الوطنية للمفقودين: 📌 استجابت فرقنا بالتنسيق مع الجهات المختصة لبلاغين حول رفات بشرية في حي جبارة بإدلب ومدينة الصنمين بريف درعا 📌 انتشلت الفرق المتخصصة الرفات وفق البروتوكولات المهنية وأجرت مسحاً ميدانياً للموقعين للتحقق من عدم وجود رفات أخرى 📌 ندعو الأ",
@@ -1007,7 +1049,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798100329,
       "saved": false
     },
@@ -1021,7 +1063,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798099918,
       "saved": false
     },
@@ -1035,7 +1077,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798099821,
       "saved": false
     },
@@ -1079,20 +1121,6 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798099225,
-      "saved": false
-    },
-    {
-      "id": "tg_alsouriyatv_2c4f839cb1",
-      "title": "كنيسة السيدة العذراء في حي الناصرة بالحسكة تضيء شجرة الميلاد وسط أجواء احتفالية ومشاركة واسعة من الأهالي #قناة_السورية",
-      "summary": "كنيسة السيدة العذراء في حي الناصرة بالحسكة تضيء شجرة الميلاد وسط أجواء احتفالية ومشاركة واسعة من الأهالي #قناة_السورية",
-      "regionId": "aleppo",
-      "category": "events",
-      "urgency": "normal",
-      "sourceName": "السورية TV (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
-      "createdAt": 1798099203,
       "saved": false
     },
     {
@@ -1175,7 +1203,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798093614,
       "saved": false
     },
@@ -1189,7 +1217,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798092595,
       "saved": false
     },
@@ -1217,7 +1245,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 ساعات",
+      "timestampLabel": "منذ 8 ساعات",
       "createdAt": 1798086279,
       "saved": false
     },
@@ -1231,7 +1259,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 12 ساعات",
+      "timestampLabel": "منذ 13 ساعات",
       "createdAt": 1798067621,
       "saved": false
     },
@@ -1301,7 +1329,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 15 ساعات",
+      "timestampLabel": "منذ 16 ساعات",
       "createdAt": 1798057347,
       "saved": false
     },
@@ -1315,7 +1343,7 @@
       "sourceName": "عنب بلدي (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 15 ساعات",
+      "timestampLabel": "منذ 16 ساعات",
       "createdAt": 1798057295,
       "saved": false
     },
@@ -1385,7 +1413,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 16 ساعات",
+      "timestampLabel": "منذ 17 ساعات",
       "createdAt": 1798053988,
       "saved": false
     },
@@ -1399,7 +1427,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 16 ساعات",
+      "timestampLabel": "منذ 17 ساعات",
       "createdAt": 1798053747,
       "saved": false
     },
@@ -1413,7 +1441,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 16 ساعات",
+      "timestampLabel": "منذ 17 ساعات",
       "createdAt": 1798053101,
       "saved": false
     },
@@ -1539,7 +1567,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798043179,
       "saved": false
     },
@@ -1553,7 +1581,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798042910,
       "saved": false
     },
@@ -1609,7 +1637,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798035527,
       "saved": false
     },
@@ -1637,7 +1665,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
+      "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798031541,
       "saved": false
     },
@@ -1653,34 +1681,6 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798031002,
-      "saved": false
-    },
-    {
-      "id": "tg_albaldfm_a90bf134ef",
-      "title": "بدء أعمال إزالة الأنقاض في قرية بلنتا بريف حلب انطلقت أعمال إزالة الأنقاض في قرية بلنتا بريف حلب، بدعم من محافظة حلب ووزارة الطوار",
-      "summary": "بدء أعمال إزالة الأنقاض في قرية بلنتا بريف حلب انطلقت أعمال إزالة الأنقاض في قرية بلنتا بريف حلب، بدعم من محافظة حلب ووزارة الطوارئ وإدارة الكوارث، ضمن إطار تنفيذ المرسوم الرئاسي رقم (59). ويُنفّذ المشروع بإشراف إدارة منطقة جبل سمعان الشمالية، وبالتنسيق مع مجل",
-      "regionId": "aleppo",
-      "category": "emergency",
-      "urgency": "urgent",
-      "sourceName": "البلد FM (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
-      "createdAt": 1798030637,
-      "saved": false
-    },
-    {
-      "id": "tg_MCAG1_88e87618d7",
-      "title": "جولة تفقدية للاطلاع على أعمال ترميم مراكز النفوس في منطقة سمعان بريف حلب",
-      "summary": "جولة تفقدية للاطلاع على أعمال ترميم مراكز النفوس في منطقة سمعان بريف حلب. #وزارة_الإعلام #مركز_حلب_للإعلام",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "important",
-      "sourceName": "MCAG1 (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ يوم",
-      "createdAt": 1798027335,
       "saved": false
     }
   ]
