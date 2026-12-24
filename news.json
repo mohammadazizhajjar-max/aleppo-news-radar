@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T17:34:52.831306+03:00",
-  "updatedAtLabel": "2026-12-24 17:34",
+  "updatedAt": "2026-12-24T17:43:22.827211+03:00",
+  "updatedAtLabel": "2026-12-24 17:43",
   "count": 100,
   "items": [
     {
@@ -13,7 +13,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 دقيقة",
+      "timestampLabel": "منذ 26 دقيقة",
       "createdAt": 1798121821,
       "saved": false
     },
@@ -242,17 +242,17 @@
       "saved": false
     },
     {
-      "id": "tg_HalabTodayTV_9e698cdd50",
-      "title": "مجلس مدينة حلب: 📌 الضابطة العدلية في المديرية الخدمية الأولى بمجلس مدينة حلب تبلغ أصحاب المحال التجارية في سوقي الجلوم وباب أنطاكي",
-      "summary": "مجلس مدينة حلب: 📌 الضابطة العدلية في المديرية الخدمية الأولى بمجلس مدينة حلب تبلغ أصحاب المحال التجارية في سوقي الجلوم وباب أنطاكية بضرورة إزالة الشوادر العشوائية واستبدالها بشوادر قماشية موحدة باللون البيج خلال مهلة أقصاها 48 ساعة 📌 تأتي هذه الإجراءات في إطار",
+      "id": "gn_6437af0955",
+      "title": "ارتفاعات حادة في أسعار المواد الغذائية بإدلب وأريافها وأرياف حلب وسط اتهامات بالاحتكار والاستغلال",
+      "summary": "خبر مرصود عبر المرصد السوري لحقوق الإنسان (حلب وريفها).",
       "regionId": "aleppo",
-      "category": "stories",
+      "category": "economy",
       "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
+      "sourceName": "المرصد السوري لحقوق الإنسان",
+      "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
-      "createdAt": 1798097768,
+      "timestampLabel": "منذ 18 ساعات",
+      "createdAt": 1798058012,
       "saved": false
     },
     {
@@ -307,7 +307,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798043762,
       "saved": false
     },
@@ -379,20 +379,6 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798038145,
-      "saved": false
-    },
-    {
-      "id": "gn_525fe9c6fb",
-      "title": "أسواق حلب القديمة تعود ومعها روائح الغار والصابون",
-      "summary": "خبر مرصود عبر الشرق الأوسط (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "stories",
-      "urgency": "normal",
-      "sourceName": "الشرق الأوسط",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ يوم",
-      "createdAt": 1798036201,
       "saved": false
     },
     {
@@ -1208,8 +1194,8 @@
       "saved": false
     },
     {
-      "id": "gn_2dfefba212",
-      "title": "بعد انقطاع دام 14 عاماً.. افتتاح قسم الهجرة والجوازات في منبج بريف حلب",
+      "id": "gn_2f917afd30",
+      "title": "بعد انقطاع دام 14 عاماً.. افتتاح قسم الهجرة والجوازات في منبج بريف حلب | تلفزيون سوريا",
       "summary": "خبر مرصود عبر تلفزيون سوريا (حلب وريفها).",
       "regionId": "manbij",
       "category": "events",
@@ -1401,6 +1387,20 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 636 أيام",
       "createdAt": 1743145200,
+      "saved": false
+    },
+    {
+      "id": "gn_6fc01ac39f",
+      "title": "الحنة وصابون نابلس وحلب إلى قائمة التراث الثقافي غير المادي لليونسكو",
+      "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "stories",
+      "urgency": "normal",
+      "sourceName": "الجزيرة نت",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 750 أيام",
+      "createdAt": 1733299200,
       "saved": false
     }
   ]
