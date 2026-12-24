@@ -1,10 +1,25 @@
 {
-  "updatedAt": "2026-12-24T20:37:02.744800+03:00",
-  "updatedAtLabel": "2026-12-24 20:37",
-  "count": 99,
-  "aiAnalyzedCount": 30,
-  "aiModel": "gemini-3.8-flash",
+  "updatedAt": "2026-12-24T21:38:42.955870+03:00",
+  "updatedAtLabel": "2026-12-24 21:38",
+  "count": 96,
+  "aiAnalyzedCount": 44,
+  "aiModel": "gemini-3.5-flash-lite",
   "items": [
+    {
+      "id": "tg_thawra_sy_d94851ca76",
+      "title": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ #دمشق ماهر مروان إدلبي يتفقدان أوضاع مصابي تفجير المزة في مستشفى المواساة لل",
+      "summary": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ #دمشق ماهر مروان إدلبي يتفقدان أوضاع مصابي تفجير المزة في مستشفى المواساة للمشاهدة على منصة فيسبوك على الرابط التالي: انضم الآن لقناة #صحيفة_الثورة_السورية على واتساب: 👇🏻",
+      "regionId": "aleppo",
+      "category": "health_edu",
+      "urgency": "urgent",
+      "sourceName": "الثورة (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 2,
+      "timestampLabel": "منذ 35 دقيقة",
+      "createdAt": 1798135327,
+      "url": "https://t.me/thawra_sy/138280",
+      "saved": false
+    },
     {
       "id": "tg_alsouriyatv_ce9c65f805",
       "title": "بهدفين نظيفين",
@@ -15,7 +30,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798133331,
       "url": "https://t.me/alsouriyatv/14631",
       "saved": false,
@@ -40,7 +55,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 40 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798131327,
       "url": "https://t.me/TelevisionSyria/100694",
       "saved": false
@@ -55,7 +70,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 44 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798131115,
       "url": "https://t.me/minbij_region/3025",
       "saved": false,
@@ -71,21 +86,6 @@
       "aiModel": "gemini-3.8-flash"
     },
     {
-      "id": "tg_thawra_sy_7bcbebd557",
-      "title": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ دمشق ماهر مروان إدلبي يزوران مستشفى المواساة لتفقد المصابين جراء الانفجار في",
-      "summary": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ دمشق ماهر مروان إدلبي يزوران مستشفى المواساة لتفقد المصابين جراء الانفجار في حي المزة بدمشق، والاطمئنان على أوضاعهم الصحية والرعاية الطبية المقدمة لهم. انضم الآن لقناة #صحيفة_الثورة_السورية على واتساب: 👇🏻",
-      "regionId": "aleppo",
-      "category": "health_edu",
-      "urgency": "urgent",
-      "sourceName": "الثورة (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 52 دقيقة",
-      "createdAt": 1798130610,
-      "url": "https://t.me/thawra_sy/138269",
-      "saved": false
-    },
-    {
       "id": "tg_aliqtisadiya_e50ab714aa",
       "title": "عقارات حلب: أسعار مرتفعة وسوق بلا حركة يرصد التقرير جمود سوق العقارات في حلب منذ نحو ستة أشهر مقابل بقاء الأسعار الاسمية مرتفعة وم",
       "summary": "عقارات حلب: أسعار مرتفعة وسوق بلا حركة يرصد التقرير جمود سوق العقارات في حلب منذ نحو ستة أشهر مقابل بقاء الأسعار الاسمية مرتفعة ومقومة بالدولار في أحياء مثل حلب الجديدة وسيف الدولة وصلاح الدين والريف. ووفق إفادات مكتبي عقارات والخبير الاقتصادي ياسر الحسين، يرت",
@@ -95,7 +95,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798130105,
       "url": "https://t.me/aliqtisadiya/3637",
       "saved": false
@@ -110,35 +110,10 @@
       "sourceName": "Euronews.com",
       "sourceType": "موقع إخباري",
       "sourcesCount": 2,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798128049,
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVNxc01Rc1J6ekRWMElRQk4zWUFud1dmeTZ5WVhHeHAtUXNaZ3RFa19XM0h0V293T2NtLV9nSXYyUFZxeXhxcHppQkZnWVAxbURJczdhSDkxaEUtQWhqZGI1ZnM2Z0tVeTV0a2xUZ2s3UkNxSW53UGEtRk55clIwVW9ON1RhY3p0MTZ6X0lGU0FkTHkwVDJkTlBBbGhtcDM1TmJXSlRoRnRsY0lrRVlfeV9XQkpRc1h3YlJ5dXlTTjdMZ2xtckxsQXE5RjFHUlk?oc=5",
       "saved": false
-    },
-    {
-      "id": "tg_thawra_sy_44a78015f8",
-      "title": "أصدر وزير التعليم العالي والبحث العلمي، مروان الحلبي، القرار رقم 232، القاضي بتأجيل موعد بدء امتحانات الدراسات العليا وماجستير الت",
-      "summary": "أصدر وزير التعليم العالي والبحث العلمي، مروان الحلبي، القرار رقم 232، القاضي بتأجيل موعد بدء امتحانات الدراسات العليا وماجستير التأهيل التخصص في كليات ومعاهد الجامعات الحكومية السورية للعام الدراسي 2025-2026، لتبدأ في 21 شباط 2027 بدلاً من 7 كانون الثاني 2027.",
-      "regionId": "manbij",
-      "category": "health_edu",
-      "urgency": "urgent",
-      "sourceName": "الثورة (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
-      "createdAt": 1798127689,
-      "url": "https://t.me/thawra_sy/138260",
-      "saved": false,
-      "aiSummary": "تأجيل امتحانات الدراسات العليا وماجستير التأهيل والتخصص في الجامعات الحكومية السورية للعام 2025-2026 إلى شباط 2027.",
-      "aiFormat": "news_report",
-      "aiAngle": "تركيز الضوء على أثر قرار التأجيل على الخطط الدراسية للطلاب ومشاعر ترقبهم داخل الحرم الجامعي.",
-      "aiShots": [
-        "للقطة واسعة تظهر مبنى رئاسة الجامعة أو إحدى الكليات الحكومية بحلب.",
-        "لقطة متوسطة لطلاب جامعيين يقرؤون لوحة الإعلانات الخاصة بالمواعيد الجديدة.",
-        "لقطة مقربة جداً لورقة القرار الرسمي أو الشاشة التي تعرض تواريخ الامتحانات المؤجلة."
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_HalabTodayTV_56f308e7c9",
@@ -150,7 +125,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798126974,
       "url": "https://t.me/HalabTodayTV/144335",
       "saved": false
@@ -165,7 +140,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798124067,
       "url": "https://t.me/MCAG1/16464",
       "saved": false,
@@ -190,7 +165,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798121821,
       "url": "https://t.me/HalabTodayTV/144326",
       "saved": false
@@ -205,7 +180,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798118382,
       "url": "https://t.me/HalabTodayTV/144324",
       "saved": false
@@ -220,7 +195,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798117505,
       "url": "https://t.me/aliqtisadiya/3635",
       "saved": false
@@ -235,7 +210,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798117186,
       "url": "https://t.me/HalabTodayTV/144319",
       "saved": false
@@ -250,7 +225,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798115477,
       "url": "https://t.me/jrabluscv/2323",
       "saved": false,
@@ -275,7 +250,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798114998,
       "url": "https://t.me/jrabluscv/2319",
       "saved": false,
@@ -300,7 +275,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798112997,
       "url": "https://t.me/minbij_region/3024",
       "saved": false,
@@ -325,7 +300,7 @@
       "sourceName": "الحل نت",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798111906,
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVEdiVkdtcHltN1FwR05BVzFwZ0JGOXhGNmdZbkd0bS1XN3BzWGdIZWlzbTllVi03a2s1NC05ak1iMXBrUXdEYkV5Y2Z2M1UyUm1WY0M1ZDdFQTFncTljWjdQQ0JOM3JWZVU1ZG5lNXlvZEpPZjhiaGF0VlROS2IxNGpZV2ZaUmExMmpLS0U2SGU5ZFFjaEZlbGJSUkJvb08wY3dQNkpPSHA3YzJfRmNyVzNRcThwTFpYWmpYYXJMTHdiWlNSbUQxcEF3UmdIZVA3QThjTTlnN1ZtSkdsX3lvRnZZNVNkYjU3SUcwdnBqYk5wLWJNUTBSdUlYc0RVeUtuVTdPbkNSdlFPaC03Q1RhaW5yMElpZDVOTjRuT1dQc2J3Vm9zRWpBTmFNOW16T3JpV3BGT0djdXRpclAtcGcyYmxDblVPdw?oc=5",
       "saved": false
@@ -340,7 +315,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798111199,
       "url": "https://t.me/albaldfm/6943",
       "saved": false
@@ -355,7 +330,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798104223,
       "url": "https://t.me/MCAG1/16463",
       "saved": false
@@ -370,7 +345,7 @@
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
       "sourcesCount": 3,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798102122,
       "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOMk9aaGc4UFdpVzhqeUl2a0RLanJMamdfNWx1QkgyclRLelBKUmFaTjd5UzVqVUlPM180elEtSmhCWjZjemhFel9CdGNuZUZfa09ORkpVOGh2VmZBVFVHNFNJRFNndEJFd3Z5cml6THNVRDRhT1ZpSjZDc3Nxc3dRdTUwWmI1M3pJWlh1VEM5Umg4eDNDVm9iSGdqaW5UaUxmNEJITzJ2V0I2UklFTjRPck0zLWZXSUt6QXQzMkdmZ0NZcDhRV2o5MW5BbG5iZ2JnOExxRUtsNzFTWW04RlNLdVZta3Nhb3dwUU8wTXpJRFdabHlFQk5SbVl5enFqOTlPOVZGd3VJSGplSjhnVnlhYU9qZVRNWGVrdTFFTzhwdmRKNnN3cldQeW5JSVRCR2dTOHVWQXY3WFVjb3lYYXNkTjBTOGhXYXF2YnlDUXZjTjFWWkFLRlZCTlJpaWhncXFPSFhwN3h2NXNMLXpsNl9oclhtREpfeDlUdmdNRUdvQXE1OXBXb21vMXl2NVJ1ekYySFc3ZjI3RdIBnANBVV95cUxNNXlDbWFPU2JmVE95VFhURElpU19nbWIxTVczQ2x0eEtTUzhJME9RcTRhYVV1SDFPQnNZcEtFbjBYMXQwQjVVdWVuU2JQUkF5d0hKcUJkeEkwc1ZLQThUTVkwZWxnX2QwUEZib2dlNGFmLWdKUm9LU2VMWDBZQklqRjNqSmcteXgyYWtlWWk0U2diazRMY1htQ3FPOHYtVEttR3Z3dzVJX3lEZkhEdU91ME5sQmRKYzRqUVJ1UkxVdnhPRjN3Y2ZyR1NqM0hFczJORW5nRFhqR2dVb0JsYUdISHkzRlNTWVRsbG1ISnJrVHhELTdoMXlJR25rNjhjYTVZREhOTkRWY0dyTFBFQnVFcUVZN2E1SG5aVmc2RDVnYzRTeEx6N0hXMnhiUmdSYnBHZlJJaUR5NXkwVy1QVWNUa19BS1dxUkxYeTZtQ0tUbWg4YUJVUGpUd0tWTU5GMHVmenRJMWUwT19BdkYzUHBaNC14RU1Nb2FudFFZQnp0OG5vakNNcXlFU2RsTl9PLUZNMHpWZ2w5Q2ROUlJX?oc=5",
       "saved": false,
@@ -395,7 +370,7 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 9 ساعات",
+      "timestampLabel": "منذ 10 ساعات",
       "createdAt": 1798099703,
       "url": "https://t.me/derhafer/1684",
       "saved": false,
@@ -420,7 +395,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798055824,
       "url": "https://t.me/jrabluscv/2314",
       "saved": false,
@@ -445,7 +420,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
+      "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798053747,
       "url": "https://t.me/albaldfm/6941",
       "saved": false
@@ -460,7 +435,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798050836,
       "url": "https://t.me/RadioAlthawra/33368",
       "saved": false
@@ -856,21 +831,6 @@
       "aiModel": "gemini-3.8-flash"
     },
     {
-      "id": "tg_AleppoGov1_48103cb0ea",
-      "title": "خطوة كبرى للنقل في سوريا",
-      "summary": "خطوة كبرى للنقل في سوريا.. إطلاق إعادة تأهيل طريق دمشق - حلب الدولي #محافظة_حلب",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "important",
-      "sourceName": "محافظة حلب (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 2 أيام",
-      "createdAt": 1797943002,
-      "url": "https://t.me/AleppoGov1/15638",
-      "saved": false
-    },
-    {
       "id": "gn_e8aa96ef75",
       "title": "شراكة سورية قطرية.. عقد لتأهيل طريق دمشق حلب بقيمة 150 مليون دولار",
       "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
@@ -883,21 +843,6 @@
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797940976,
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUFRnSjV6Nzk3SzR0RXROQzFidFBhUmRfbU1RZEtqT3pZTFF5b2wzUHRFUkJTRE8wdURyaU1FdzZGX0N3VnEwc1ozbm5feWZRbkg3aXNfUVpwSzhHYXI2RWVibmZneVBwdFZtMWF0QXBPak9qdHNvOHBtemVUNElER1d4SjlvZ2lFNzBxZ1h6OUpYbXlBZnlCdFBKcHUwU3BpY3VMc19BaHFZOFhQUzAtVEJFNHFNM1BGWW9TSjVldnJhVERxLVA0al9uOW85VEFfam5UTkNiQk82enJjc2VpRVdJZmxaOEItWUd0UldycFJGazJ4ZC1WY0I4MTItT0hfcVVUeHZrWUVXZTFIRXcxRjI3RkhDYmo3djdRMXluWms3LTdnOXhkQUpFRWVicEt2cUk4aWx5Qy1IdG8wZ2NsUUtzc3AwUWl2VHVN?oc=5",
-      "saved": false
-    },
-    {
-      "id": "tg_AleppoGov1_9a28e1e3be",
-      "title": "أُقيمت اليوم الثلاثاء في مدينة حلب فعاليات ورشة عمل (موف - MOVE)، التي نظّمتها وزارة النقل بالتعاون مع برنامج الأمم المتحدة الإنما",
-      "summary": "أُقيمت اليوم الثلاثاء في مدينة حلب فعاليات ورشة عمل (موف - MOVE)، التي نظّمتها وزارة النقل بالتعاون مع برنامج الأمم المتحدة الإنمائي (UNDP) في سوريا، بمشاركة وزير النقل الدكتور المهندس يعرب بدر، ونائب محافظ حلب السيد فواز هلال، وعضو المكتب التنفيذي المهندس يوس",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "محافظة حلب (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 2 أيام",
-      "createdAt": 1797938034,
-      "url": "https://t.me/AleppoGov1/15630",
       "saved": false
     },
     {
@@ -1203,7 +1148,17 @@
       "timestampLabel": "منذ 4 أيام",
       "createdAt": 1797780508,
       "url": "https://t.me/minbij_region/3011",
-      "saved": false
+      "saved": false,
+      "aiSummary": "جولة ميدانية لمسؤول منطقة منبج للاطلاع على موقع الأرض الجديدة المخصصة لمقبرة المدينة على طريق جرابلس.",
+      "aiFormat": "service_report",
+      "aiAngle": "تسليط الضوء على المبادرة المجتمعية وجهود تأمين الخدمات الأساسية للأهالي في منبج.",
+      "aiShots": [
+        "لقطة واسعة لأرض المقبرة الجديدة على طريق جرابلس تظهر مساحتها الواسعة",
+        "لقطة متوسطة لمسؤول المنطقة والمتبرع خلال المعاينة وتخطيط الموقع",
+        "لقطة قريبة لألواح الإرشاد أو التربة في الموقع المستصلاح"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_minbij_region_a20fa72d5d",
@@ -1218,7 +1173,17 @@
       "timestampLabel": "منذ 4 أيام",
       "createdAt": 1797780481,
       "url": "https://t.me/minbij_region/3010",
-      "saved": false
+      "saved": false,
+      "aiSummary": "نسبة إنجاز تصل لـ 90% في أعمال تأهيل جسر أبو حنايا الرابط بين الخفسة والمعمورة بمنطقة منبج.",
+      "aiFormat": "service_report",
+      "aiAngle": "إبراز حجم التطور في البنية التحتية وأثر إنجاز الجسر على ربط القرى وتسهيل حركة النقل.",
+      "aiShots": [
+        "لقطة علوية واسعة لجسر أبو حنايا ومراحل العمل النهائية عليه",
+        "لقطة متوسطة للعمال والآليات وهي تضع اللمسات الأخيرة على الجسر",
+        "لقطة قريبة لهيكل البناء والخرسانة المسلحة تظهر جودة التنفيذ"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_fff1db19a0",
@@ -1233,7 +1198,17 @@
       "timestampLabel": "منذ 4 أيام",
       "createdAt": 1797706831,
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSVVoeGlhNkItRXZSQ1VLbDNMWGE4VEt0SUthclhKczJhd3BMQ2N6dUw0NWJESzBuR1FXcjZnMkozRWhNRHpqSU5ib1NNOFlrTy1wLUJobXUzamt0emZWYnpnVzhSdE9vWk5oS3p4OEItblBZd3QwaExVVERiQXU0d2dreTRIZHZQVExzYkNIOVJMbVFsZ2xzLTA1WmdFc1JsQjREdmxsS2RKTFBuZllnR3NpUUJraVQ0ZGVsRmFZZmtwNVJDejlYUWZhUXpWUTVUSGYyN0FISFRtWHRGLVc2b1hYRnJQQmlQckZ3enY4UENRdkRLc1piZ3IwWDVDOXlQUjB2UHVwMGUzN1lDSjF6bzZlRmJzM2VOdkY5WlM2OGJ5ekg3UjByem5KZWlXYUNmRGxrTmgxa2VhT1paZmZhVjhGYjNjQQ?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "استمرار احتجاجات أهالي ريف دير حافر لليوم الثاني للمطالبة العاجلة بإعادة تأهيل جسر زعرايا.",
+      "aiFormat": "human_report",
+      "aiAngle": "التركيز على معاناة السكان اليومية ومطالبهم الخدمية المشروعة بحياة تنموية أفضل.",
+      "aiShots": [
+        "لقطة واسعة لحشد من الأهالي المحتجين بالقرب من موقع الجسر المتضرر",
+        "لقطة متوسطة لافتات تطالب بإصلاح جسر زعرايا ورفع المعاناة",
+        "لقطة قريبة لتفاصيل الأضرار في جسر زعرايا المعطل"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_derhafer_1430403e88",
@@ -1248,7 +1223,17 @@
       "timestampLabel": "منذ 5 أيام",
       "createdAt": 1797673363,
       "url": "https://t.me/derhafer/1663",
-      "saved": false
+      "saved": false,
+      "aiSummary": "جولة ميدانية للضابطة المشتركة في دير حافر للاستجابة لشكاوى الأراضي واتخاذ الإجراءات القانونية.",
+      "aiFormat": "service_report",
+      "aiAngle": "إظهار دور الرقابة القانونية والمؤسساتية في الاستجابة السريعة لمطالب وشكاوى المواطنين.",
+      "aiShots": [
+        "لقطة واسعة لدورية الضابطة المشتركة أثناء دخولها المنطقة الزراعية المستهدفة",
+        "لقطة متوسطة لعناصر الضابطة وهم يستمعون للشكاوى ويعاينون الموقع",
+        "لقطة قريبة لتدوين الملاحظات والتقارير الميدانية من قبل المسؤولين"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_AlbabRmedia_c8e097830b",
@@ -1263,7 +1248,17 @@
       "timestampLabel": "منذ 5 أيام",
       "createdAt": 1797625383,
       "url": "https://t.me/AlbabRmedia/6956",
-      "saved": false
+      "saved": false,
+      "aiSummary": "انتهاء أعمال تزفيت الشارع المؤدي لساحة الاتصالات في مدينة الباب بعد تحديث البنية التحتية.",
+      "aiFormat": "service_report",
+      "aiAngle": "التركيز على تحسن حركة المرور والخدمات العامة في شوارع مدينة الباب الحيوية.",
+      "aiShots": [
+        "لقطة واسعة للشارع الجديد بعد تزفيته وانسيابية حركة السير فيه",
+        "لقطة متوسطة لآليات المجلس البلدي وهي تنهي اللمسات الأخيرة في الموقع",
+        "لقطة قريبة لأسفلت الشارع الجديد وإشارات المرور المحيطة بساحة الاتصالات"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_AlbabRmedia_397db162ec",
@@ -1278,7 +1273,17 @@
       "timestampLabel": "منذ 6 أيام",
       "createdAt": 1797533132,
       "url": "https://t.me/AlbabRmedia/6955",
-      "saved": false
+      "saved": false,
+      "aiSummary": "مشروعان جديدان لتوسعة شبكة الألياف الضوئية وتعزيز استقرار خدمة الإنترنت في مدينة الباب.",
+      "aiFormat": "service_report",
+      "aiAngle": "إبراز الجانب التقني والخدمي وأثره في تطوير قطاع الاتصالات الرقمية وتسهيل حياة السكان.",
+      "aiShots": [
+        "لقطة واسعة لفرق الاتصالات أثناء مد كابلات الألياف الضوئية في شوارع الباب",
+        "لقطة متوسطة لتركيب الأجهزة الفنية وتجهيز خطوط الاحتياط للشبكة",
+        "لقطة قريبة لشاشات المراقبة والتحكم بالإنترنت داخل مركز الاتصالات"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_AlbabRmedia_1ff1ba3f1e",
@@ -1293,7 +1298,17 @@
       "timestampLabel": "منذ 7 أيام",
       "createdAt": 1797528480,
       "url": "https://t.me/AlbabRmedia/6954",
-      "saved": false
+      "saved": false,
+      "aiSummary": "جولات دقيقة لدوريات حماية المستهلك على الأفران والأسواق بمدينة الباب لضمان سلامة وجودة الخبز.",
+      "aiFormat": "service_report",
+      "aiAngle": "التركيز على الرقابة التموينية وحماية الأمن الغذائي للمواطنين في الأسواق اليومية.",
+      "aiShots": [
+        "لقطة واسعة لدوريات حماية المستهلك داخل أحد الأفران الكبرى بمدينة الباب",
+        "لقطة متوسطة لعنصر الرقابة وهو يفحص أوزان وجودة أرغفة الخبز",
+        "لقطة قريبة لعملية فحص الاشتراطات الصحية وعدادات الإنتاج"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_AlbabRmedia_634a7c6b72",
@@ -1308,7 +1323,17 @@
       "timestampLabel": "منذ 7 أيام",
       "createdAt": 1797522452,
       "url": "https://t.me/AlbabRmedia/6953",
-      "saved": false
+      "saved": false,
+      "aiSummary": "صيانة المقاطع المتضررة على طريق الراعي في مدينة الباب باستخدام بلاط الإنترلوك لتسهيل المرور.",
+      "aiFormat": "service_report",
+      "aiAngle": "إبراز الحلول الهندسية السريعة والعملية لصيانة الطرق وتحسين واقع السير.",
+      "aiShots": [
+        "لقطة واسعة للمقطع الطرقي المستهدف على طريق الراعي وحركة السيارات فوقه",
+        "لقطة متوسطة للعمال وهم يصففون بلاط الإنترلوك بدقة وعناية",
+        "لقطة قريبة لتفاصيل تركيب البلاط المتشابك ومتانته على الطريق"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_bbbdb5e4b7",
@@ -1323,7 +1348,17 @@
       "timestampLabel": "منذ 8 أيام",
       "createdAt": 1797409116,
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yME93cmU1V28xek14UXhmaTEwTkw4OU92MEJjbXZNMFFzbGttODJzQjJTb05oYzdQd01zT2syclBYNWphbjYzaUl6bVo?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "اعتقال ناشط في مدينة الباب عقب مشاركته بمظاهرة منددة بأزمات تقنين الكهرباء الحادة.",
+      "aiFormat": "news_report",
+      "aiAngle": "نقل الحدث بموضوعية مسلطاً الضوء على واقع الحريات العامة ومطالب قطاع الطاقة.",
+      "aiShots": [
+        "لقطة أرشيفية عامة لساحة رئيسية في مدينة الباب تظهر فيها أعمدة الكهرباء",
+        "لقطة متوسطة لشارع سكني هادئ يجسد حالة التوتر والترقب",
+        "لقطة قريبة لافتات احتجاجية سابقة تطالب بتحسين الخدمات الأساسية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_5e6945aa8c",
@@ -1353,7 +1388,17 @@
       "timestampLabel": "منذ 17 أيام",
       "createdAt": 1796630400,
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQcjFlUHlTVllCX25nRXItOFVhVFNJcWNkWWRoZFdxTk9id0FHMGY2OF9Dbm1LdDZuWE5vYm9QYjR4OUdabTZUMGlNa2t3aS1LZ2xpdmlaMjVqcnp3aU9Ud0VoZktXbndfWGtYMXJpd2gtdnFHejBWd00xVmRRZzJzWG4ydnF5UG4yVF8tbEk3V0xiWENmMVNoczFneFdvenl5RFE1SFF3T2hrMWM4cVh1RUJGVkFOaFdMMWpScm9tMUpnelZ4TnVzNUVHLUtGTFV1SWZ0dk5vVldUejY5Z3JNdXVNUG1EYlpoVDFMcmN2RXpmNkxoTVZ5RlNvbkk5MUk2cU5WU0xQYWE5N2dyM1gxWlQ4VmJTTGNWcXhKZFZ0cnYyaGJ2Yi1pcGRLNWFjb2M4bFBVU3ZYSGhzSW9SUVFtcjdTeUw?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "احتجاجات شعبية غاضبة في مدينة الباب تنديداً بتردي واقع الكهرباء وخدمات الاتصالات.",
+      "aiFormat": "human_report",
+      "aiAngle": "التعبير عن صوت الشارع والمواطنين المحرومين من أبسط مقومات الحياة الأساسية.",
+      "aiShots": [
+        "لقطة واسعة للتظاهرة الشعبية الغاضبة في شوارع مدينة الباب",
+        "لقطة متوسطة لشبان يحملون شعارات تندد بانقطاع الخدمات الأساسية",
+        "لقطة قريبة لتعابير الوجوه الغاضبة والمطالبة بالحلول السريعة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_70c7633e4d",
@@ -1383,7 +1428,17 @@
       "timestampLabel": "منذ 22 أيام",
       "createdAt": 1796198400,
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQeGNXUm41MnBMXzVRQkFXTkdFQjNhd3JNSEhxdThVN0RVRHA0VTBrT0duaUZtVzdxS2ZjajR5b3JKenQ5WHRLNHU1NC1TUThtTEZneGl0ZmJRMGZCbnA5MXF2UTZyNHFwTHhZUXpuZDFpamFISnZZVi1Fb0t2SHBHWVRXTjhyQlJVWDFUWDZPZUItR3pSWlRIbXFpMHkxRFEtTS1MOUR1bERTODhxUDFOU3pqb3JjTXZOZXUxZmRsR2E3bi0xZVBtbURGbVU3cXd0UkxPOEd6R295MTU5Rk9mcHlweUYzTkJYSDdEUmcxUHhORktaOW9SbHQyZ01jMVJHVWpsdmUzM0ZFaGlEQU9COGhfV3dkZkNiNUhfblBrOHVobl9qOXg1U3I0MXU3RDJpZ0FERk9EX25yakt5UDAxck9jTVJ3Zw?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "استنكار واسع ومطالبات بمحاسبة مسؤول أمني إثر حادثة إهانة واعتقال تعسفي لمواطن بسبب دراجة نارية بالباب.",
+      "aiFormat": "news_report",
+      "aiAngle": "تسليط الضوء على ضرورة احترام حقوق الإنسان ومحاسبة تجاوزات السلطة المحلية.",
+      "aiShots": [
+        "لقطة واسعة لشارع تجاري رئيسي في مدينة الباب لحركة الدراجات النارية",
+        "لقطة متوسطة لمكان وقوع الحادثة وسط المدينة",
+        "لقطة قريبة لدراجة نارية متوقفة تعبيرًا عن رمزية الاحتجاج المعيشي"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_f288bfe7a5",
@@ -1398,7 +1453,17 @@
       "timestampLabel": "منذ 28 أيام",
       "createdAt": 1795680000,
       "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxNZEdjZTN1TWF0NWZ0VlZMS3piQjhBa25LZEI1SUpyVnNFaGU5Q2Q3R3VWQW1QVzd6ZTRBMjBjWXQybmhLTUNFVWl5NGlKYzJGTm1QUXBRZmVtTHdzREdKWUJ3a1Z2anZjdlBrcUVScDNsTVBJdk5WYmNsOG5ibi1HSG9neWlGZzNhb1Y4cGU5WU1ZN3NWRVNubDNkN2ozU0tVRS1FZkRIVG5iS0p4aUFEOHhoTFVYeDgwYlhnekpsNnZ2cFFfVU1sUkl6THE4QXp6TVZOYkQwWUl3OEEwNjRkMmFmT05STDVZRlJVS3ZoTnhETG4tdGl5ZTVoVVdXUXBrY0pVOVZxLWVtNm5fcGh3Y0h6Y0lXS3RkU2laTHlLMlE5VU9XYTU5YUdDeXR5Y0JDMGZ5ZDZVWm1QRW9CS2R2MG8tNmpjVUcwbHF0VXhQWGpHZTgySGxCaGpKMm1YWGZMbkt4emppdnBnTGhJbW52WlJRVTNfUEJFNkxCb2ItdU1URDNQWFFqV0p0ejd2NWZvSWFwRUthb1VNS1RUbXEzUGhFZE9RWWthR1ZjRTNENlVocDV0bVExUWRjWl9MZ1B5ckVBMkl6WnRoNTVWUnV4WXFSSWRJOWozUVd0WkNTV1VvQzhCUDVJamZSSUo2ZlN3azRWc0RhOEFVNWswLW5pNlp5SHRnRHlYVFk3QzZFTTF1Z1gtUlBjUVdkR0dFY2hWZFBzZ3FPczEtdmpCX1pTWjJUYjRYeGMzN0RNdjgtbzFpQTc1b2dVQVh5aW5WdzRWaE9iVy10ZkxFVDJjajdzc2hVZzl6LTI1S1pUazlBWlBtYjRxaWU4STROb2ZkSDJ4YXNuV0I3ZFZBZzNuOUJwRk9zRHVrM2NJbUp1ZlNCUFc4TE5DU1dWYmRhSVROODd1WXpidmF0blNKNGoydGFlY042SG92NWlCaUtNMlJvQWZXbktKaTl4elA4Z3pVM1J4QzRwNnl3Q0xSQXAzMmJidDZ2N2F3VDhWMGdfZU01WGY?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "دمشق تدرس تعديلات على قانون الجنسية قد تتيح تجنيس أبناء السوريات المتزوجات من جهاديين أجانب.",
+      "aiFormat": "news_report",
+      "aiAngle": "تحليل الأبعاد القانونية والاجتماعية لتعديلات قانون الجنسية وانعكاساتها المستقبلية.",
+      "aiShots": [
+        "لقطة واسعة للمشهد العام في العاصمة دمشق أو مقار المؤسسات الرسمية",
+        "لقطة متوسطة لأوراق رسمية وقوانين مدنية تعكس الطابع التشريعي للخبر",
+        "لقطة قريبة لنص قانوني أو شاشات الأخبار الرسمية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_d5d73290b2",
@@ -1413,7 +1478,17 @@
       "timestampLabel": "منذ 39 أيام",
       "createdAt": 1794729600,
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZE5saTl4NU1UbzFJck9lby1yMUpFcm1fVl9xNkF3d0xxX09pVFpYTzMwTWJwYm5ZS0Z3bGFjX0FoNFNJZWZvUTRXc21CcVJCU0dCQ0NUSGtHWkF4WjVmdi1Ka0dFanBvMnBIcmlRLWhydUxFZTFKTjM1U0RwdGExS2NoRGlSN1NXaUN3NVhIMDFPd0hMUEpMM2wxcktmYUhBUjZZUjVaTjEwX0EwYkstdDFDMF9sckcxdW5neTFpRDIyRlRUV0ctMTVEU3Jrc005RmxGUHJpUEVveFJ4RXFhZjJzUDcyVFI1VzZEZExWWGtZcHVnTzRERm0wMVM3bnE3S1FmMWcxTVMtM1ZwN19fMkxuZXlnbnU5eXFCcldmd1EwbzYzWUlrSjBUNXVud09aSnBSY1BBN09OTkhsTFJxOGdlcG5VUQ?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "شكاوى متكررة من مضايقات وإهانات يتعرض لها السائقون الأكراد على حاجز مدخل منبج باتجاه حلب.",
+      "aiFormat": "human_report",
+      "aiAngle": "التركيز على معاناة المواطنين والسائقين على الحواجز الأمنية وضرورة تسهيل حركة التنقل.",
+      "aiShots": [
+        "لقطة واسعة لحاجز أمني عند مدخل مدينة منبج الرئيسي",
+        "لقطة متوسطة لطابور من السيارات والشاحنات بانتظار العبور على الحاجز",
+        "لقطة قريبة لوجه سائق سيارة تظهر عليه علامات الإرهاق والقلق"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_714e313c48",
@@ -1443,7 +1518,17 @@
       "timestampLabel": "منذ 40 أيام",
       "createdAt": 1794643200,
       "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNeVE3RUFaY01od1lWM2RaWjJEc01TX00zNDhERW1TWWhEV0diTVllaFNOb0Q5RFNFcFlrN2cxd0tLT2hXVS1LajRSVV8tZkNqd1NHQ3FrVmQ3bVV2VkE0eDNTejhhMDR1aVlSbzM3bkk0OTN0akhHbEFkTmJnNVM2Z25Hb0JIbVdfaFREY3pLMGMya3JaSU1SWjROWEladUdyTmZsWDNWeGxCWDJocnVuSFhjaGl4bWNMeDMtRXktYzRtS2RhNmtqc2RYeFhoeWZEcDNZQU9XNkF6NnlaNmdkcHBLRFFGUGI1bjNacUY2cHl6SnZxelI2cnAzZEJGVWRaN0R5cGE5ZjNPQktPdzB2VkJ3VXZBV0I1c0lORldnVThHSm13a3JXbFRZWnBaSzNMVjBCTnNvLVBVaVV0OFJPWFAyeE5ZdG9WdlpoVV9WSnRfM3BIMmF2RkZBMWZkNS1DeXluWkNUNnoxTkpRYXd3el9NTFBHQ0N2V0h1YVBwc0JWNHNvZzBld1lPQTc0U2Z4ZDlMaFB6a21Edkw4RnhRaFFEZVNzRXoxSW9qbHNfWlZFNHk1WVpaV1BUa2xHMHRjSE8ycV9yV1k2OUJLb3dNWmJXTl8xR3NvUS1KV2Vzbzh0TkYybTBoV3E2dFlHSlBSTVQ2ZVhXRWY2MThTWDlXYy1TREZyNjNtekhFSGlTaFJzNjNoMjlPdVdkR1hubVRLS3NOeV90eWNVMl8wbGV3eEZxT1M1cDVuOWZhVmNHOFVJZTVLb2VleUJaR0FlLWxCVW5pUVFDWDR4b25zQVdFMjZIRGlLY2k4TExhNUt2UEx0M2d2Y3M4WEVjZUpRU0o1Qjhvd1JOT1hmNVJRbERCQXFCTnJ1ZkZSaFFITWQ4UW9saWR5Y01aXzFpeUdrdmRPakZj?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "افتتاح مقر جديد للأحوال المدنية بمنبج وسط تساؤلات المواطنين عن موعد بدء إصدار البطاقات الشخصية.",
+      "aiFormat": "service_report",
+      "aiAngle": "رصد جهود تفعيل الدوائر الرسمية وربطها باحتياجات المواطنين الملحة لاستخراج الأوراق الثبوتية.",
+      "aiShots": [
+        "لقطة واسعة للمبنى الخارجي لمقر الأحوال المدنية الجديد في منبج",
+        "لقطة متوسطة للواجهة الرئيسية واللوحة التعريفية للدائرة الرسمية",
+        "لقطة قريبة لبوابة المدخل بانتظار استقبال المراجعين والمواطنين"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_328f3c2243",
@@ -1458,7 +1543,17 @@
       "timestampLabel": "منذ 44 أيام",
       "createdAt": 1794297600,
       "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNbmtjaUdnSDZjZU9pVnVkYm8wQnJibkRuLTRwRFhkbDRBR0otMFVmbXU3eFZtYktxdGp0OXBTT1RxTmRIc0Vva0NabWN3cmttalJid2VPRkw0Nm5FX015Z05tcHN5bmlmUTRscE1CVGZiVWN2RTF5OGFPY1J6Wnl5TDdGZXBNU2xqWEVacGhTMGI2Y25oM2NGcmNzbE1iai1UMURqcHZLZlppWHdyZVlpSWowN0hFWm1LLVdHQUZwcm9ETVBoSmI1WExIYzB4elF6MU43eUI5dW5IYVgtSkZ1SEZ5Q0c3NVBuZmZONExuaUFVelJjMUJuWFdXenlCVHhZLWhkSjdpWnVMUTRKQTR0ZXRHNU5tMnlEUmFVMWlDdHNnTWFwNjRKSXZLZ0lhUUQxdnhuOWt0Xy1wcXJyZnp3bXN6ZFoza2VnZkRFR3VyUVBVNll0ZFQ0UDZvT2VXVXc0bkkyZUV4cGN0NVFMNnpPT2xPQnBsR1J5cGE2SzdxYldZMl90SDdCR1pid1lTM1k0N3JZdF9wSWt6YjhVbjgzUWo1V3p0RmV5RExHMmUzMUdsVENBX3JpdHRidmlfOUNUV09XWHZNWFdGeHZKX09rbnBPY21LdTZ4VUN6V2hB0gHjA0FVX3lxTE5NSXZxU2luMTF5QTRCYzZGX2RVWlZRWlk5ZTRUc1pvbWtIUmVkZEZIZHZTLTV2TmkyNl9mYTFYUFpZMzhweFlXN25ZbHA0WXdNMGg4emFaZ1BEd3RGWlVHZFJhMWw5Rnd0RFloWmx0UGo1dXZJb1h1TVZhWUpoeDZfMmhpRHp1ck1VUXlmSFhfT3p5RzQ2N0psNHNiVGczREZ0cmRFVU9mc0RSZFJKRUx2Mk9SYXg3OHVMTmlhbnhiRmxUcnp4OTJFR0NIY3VmUFo2RGR4NFp5cDd0TmtxT3pkQTczNlJvSXptRU1ZT3FHNDJmd2VYbC12NzJndlM1YzVZak9FOW9JSlVzd3B1UmE5OGxZU3BrSEFlMnItRTIxUk9TYXlhb3ltMGZUUklTUnJYOUZ0SXp6c1BiNU1QUW5idWNIQWtTY0M1bHZETWxDM01SUHViZk5MUU5xZ3liYlRKaDV2SlBGaWRsTk1jLXRXVGZhZzRqckhQejlPdXZEQ0JMX0U2aHNxY0cyV1didjJnOVMxMWpQSzZPYld1NGNXd1VLemZGZURIZkYtdmpIZHYtWDRNZDlOQkxFYmNQbUUzNDN4c1BwWW93SFVJZ2RLcDlhRVkzU0RZa1VZMnJjR2Nsaw?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "انطلاق أعمال المرحلة الأولى من مشروع تأسيس كليات جامعة حلب في مدينة الباب.",
+      "aiFormat": "service_report",
+      "aiAngle": "إبراز الببعاد التعليمي والتنموي للمشروع وأثره في توفير فرص الدراسة الجامعية لأبناء المنطقة.",
+      "aiShots": [
+        "لقطة واسعة لموقع أرض المشروع التعليمي الجديد في مدينة الباب",
+        "لقطة متوسطة للآليات الهندسية وهي تباشر أعمال الحفر والتحضير للبناء",
+        "لقطة قريبة للوحة المشروع الهندسية التي تظهر تفاصيل كليات جامعة حلب"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_c12f989bec",
@@ -1716,21 +1811,6 @@
       "saved": false
     },
     {
-      "id": "gn_b8189ba66b",
-      "title": "شهادات نازحين من دير حافر عادوا إلى ديارهم بعد انسحاب \"قسد\"",
-      "summary": "خبر مرصود عبر العربي الجديد (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "العربي الجديد",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 338 أيام",
-      "createdAt": 1768896000,
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPaGtqbHExbVBHUWM4WG5KTWR6NjUyMERJMTg4SllhY0NtN0tZSEFrVXdQNjNpTlRHWTVBTkswQlk3NWg3VHZIa2kwQmFhaXdsaE9RWTZ1U2RWNThWSlBHa0MtdUQtaHZSR1RQRGtNRnY3Ukw4MEhGUDJic2luS2tnZVVYdHNTNEk0ZFo2U2c5LWsxQ01Bekk5YldTVFBubWhsdk1xMWFuXzVscXNPTFYzNkltcm9EeU9maVJLcnRURTVRcmc2WHhJY25CdkZOUXlKMC1zamE0ZmlXdnBqSV9yZHR2LVNqcGlCN3FPclNnYXRlRVdaU09XMF9EbGFyTWd1ajNiQ240UnlsTkwwcXV6VEg0VDJSSi04WmI0X09nd3RuQzlJMjJGdW55S1d1Z3E2OU5Ebks3THlpZF9nYlpTaW5GNERZQWFlNFphN1pBMmdodVBJSnotY05VRXAzQmZWS08xemp4aEhtcWVST1RJODY2cjAzUWR2MDVBRFVvVjFlLXF5eXRWdW9uODNSQkx4ZlBTYVVidU9ZU1E2bWJ2Q2d0M01hMmZqYjhzTzJJaWpaT3lDZWVtdWhUcWtfcUwzclA5NDZfa1pGdw?oc=5",
-      "saved": false
-    },
-    {
       "id": "gn_7358c7a295",
       "title": "مشاهد حصرية.. الجيش السوري يؤمن انسحاب عناصر \"قسد\" من دير حافر",
       "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
@@ -1743,6 +1823,21 @@
       "timestampLabel": "منذ 341 أيام",
       "createdAt": 1768636800,
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQYzNLS1IyXzJoNVV2TEtlaVRKU05lZEJneUxRRVNPT20yYXY1QlkzZTBQTV9ncDR2MXFjMlplUDhEdjRUQTFJMy1QUDk5Tk84b2VVNUNKVzFNeUowX2o0MDVkbzBBN3l5WWtKRkpDWmxmWHcwNmZkVUEyZ1ljMk90LTA4Ymt4cmpGYmtVUldrbWlZV2tQYVdKSXdrYlZVX1dHY1VRYUJFOF8tZ2NMd0l5VUcwNkhlcmZBcFFLTDdFeUs3aEtjelAwand0NFBRZ1pndU14REc3bjVNYmNPWVNqWk8wd1JyT20wVlJTOWZ3dy0wbEZRaVl5N1NpQUdzQjlBMEgzTk1yWXQ3YWZ6eDlyQzNlVlpPek5qWVU4ZjJtTGt6Q3JXaHplcU5aazNsaDRfRnN1dzNCYjFYQktGRzZ6dHMxZTlCRDZZdks4?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_9f0a2bf0b7",
+      "title": "الجيش السوري يدعو المدنيين لعدم الدخول إلى منطقة دير حافر",
+      "summary": "خبر مرصود عبر سكاي نيوز عربية (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 341 أيام",
+      "createdAt": 1768636800,
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOa0FuYlhJTXlQTWlUdEUzcnJydjEyNE5BQ3B3MDJaT0RYTS1QSGlBNWtvazExRVhBaUFpU25pbFlsMTBERDJ4NWFaTlNkelh6R3pleHFOYWdPQksySzB5VkhmV0dRVjNTRkpvb2JSTVJzV3ZvVllFR1RualFXRDVDbGdXRV9yU1ZmQzgzNEtCX3lJa01ybDZsUWlYYW1xNG1Sb2VzRWJWaXY0b05ZOWRCVkxqUUdTQTRfZHhQZ2licFNRSTdwcU1DdEJubnczUW9ZYzIyYkxlcnV0LXFGV2RLeF9EanF3bXc5V25LQ1dzcHR0OUYxaE1obFc3MDdCOGJTZUZrS1NfQWdJTGxRdjNaRnJUdXgwRnQzREF1Y2VGVFo3dWlBV0U1c01LcDFCZkdFS2NNUGtPVkVhY054VUpwVWMyVEVXeU9yOW5JeUdHamVOZ05RanlhcXZuOWJEb09mdVQ0QlRnaWp4M2E1d2lFdS1LQW9ZUTlGeWJPd2NpcHN3YXA4VFlWamJNa01tczBDNnJkYWtLcFBFR0NWRnFaTnlRRU45cnd3dU1LdjRMLVpsOEQyMUpmT3hfcFBIQjF0U1hzRFFVRmlZWi1CQ1JLZ1pR0gHXA0FVX3lxTE1VSENBa0FacmQ3aFViS1VWVGVybklBY29CSHNUZmRoUmNKOUY2U1oyNnVhMHFsOEhVbVplLVFUTFk3dVpEVXM1cmpDc0JaVk42ZV82REh1dHZmRW9MWW91STJHcnBBUW52ODFtQzExU3I3U2hlNUMwY1hiNmhCd3d0Znd4cGtldVQwbVlJME0zcWwxMVF2T1ZYdmJJSi1qdW9qVWxlc0lrcnRLSGFSMmNPV0ZlOW40M2xzcWNhTWprR2Q5OVBqeGRnNUpib3dBbElWbWdfTklaVTVxd0JTUzZsMGlNcjlVN2FlTmZmRDI2T1dGb1ZGOHVlQlh6SWhMc0lyeGxLNW0zUGpMNGtSc3N3dk56UkN4TkxSS0RKc1JMcm94MVZocFl0Y2Qtb0FwY2R2NDM3ZEkxcWYxSGV4ek9pUkRhUjEwT3ROT1hJa2h0REVnbEJNRmF4WFpERUI2MmlXaktPOHdLeUhsUGcxNVhKRlN1TGgwT1RCR094am5IbF85THdOWDMxNUZFUzBLa3hBdFAwWXNkeEJpT2ZfVU40cnUwd1hGMVczWW1NSV9SbGVqS2RPWTljY0EyWEk1VHdlSUFNSHJCZ0lrTS1HVXFmWUNZT2lNMA?oc=5",
       "saved": false
     },
     {
