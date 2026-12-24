@@ -1,0 +1,29 @@
+{
+  "telegram_channels": [
+    {
+      "id": "ch_1",
+      "handle": "PUT_CHANNEL_USERNAME_1",
+      "label": "ضع هنا اسم القناة الأولى (مثال: أخبار مدينة حلب)",
+      "regionId": "aleppo",
+      "enabled": false
+    },
+    {
+      "id": "ch_2",
+      "handle": "PUT_CHANNEL_USERNAME_2",
+      "label": "ضع هنا اسم القناة الثانية (مثال: أخبار مدينة الباب)",
+      "regionId": "al_bab",
+      "enabled": false
+    }
+  ],
+  "google_news_rss": {
+    "enabled": true,
+    "queries": [
+      "حلب",
+      "مدينة الباب حلب",
+      "منبج حلب",
+      "دير حافر OR جرابلس OR مسكنة OR السفيرة"
+    ]
+  },
+  "max_items_per_source": 12,
+  "max_total_items": 80
+}

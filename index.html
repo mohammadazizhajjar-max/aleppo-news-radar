@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رادار حلب والريف الشرقي — لوحة الرصد الإخباري التفاعلية</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Segoe UI"', 'Tahoma', 'Arial', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    #radarMap {
+      height: 520px;
+      width: 100%;
+      z-index: 1;
+    }
+    @media (max-width: 1024px) {
+      #radarMap {
+        height: 380px;
+      }
+    }
+    .leaflet-popup-content-wrapper {
+      direction: rtl;
+      text-align: right;
+      border-radius: 12px;
+      font-family: "Segoe UI", Tahoma, Arial, system-ui, sans-serif;
+    }
+    .leaflet-popup-content {
+      margin: 12px 14px;
+      min-width: 210px;
+    }
+    .dark .leaflet-popup-content-wrapper,
+    .dark .leaflet-popup-tip {
+      background-color: #1e293b;
+      color: #f1f5f9;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.45);
+      border-radius: 999px;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    .live-dot {
+      animation: pulseDot 1.8s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm shrink-0">
+          <i data-lucide="radar" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">رادار حلب والريف الشرقي</h1>
+            <span id="liveStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-500 live-dot"></span>
+              <span id="liveStatusText">بانتظار التحديث من news.json</span>
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 truncate">رصد تفاعلي لمدينة حلب، الباب، منبج، دير حافر، جرابلس، مسكنة والسفيرة</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="btnManageChannels" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 hover:bg-sky-700 text-white transition cursor-pointer">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>قنوات تيليغرام</span>
+          <span id="channelsCountBadge" class="px-1.5 py-0.5 rounded-full text-[10px] bg-white/20 text-white">0</span>
+        </button>
+        <button id="btnAddNews" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>إضافة خبر</span>
+        </button>
+        <label for="fileImportJson" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+          <i data-lucide="upload" class="w-4 h-4"></i>
+          <span>استيراد JSON</span>
+          <input id="fileImportJson" type="file" accept=".json,application/json" class="hidden" />
+        </label>
+        <button id="btnRefreshLive" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+          <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+          <span>تحديث الآن</span>
+        </button>
+        <button id="btnExportJson" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+          <i data-lucide="download" class="w-4 h-4"></i>
+          <span>تصدير</span>
+        </button>
+        <button id="btnThemeToggle" type="button" aria-label="تبديل المظهر" class="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+          <i id="themeIcon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+    <!-- KPI Cards -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" aria-label="ملخص الرصد">
+      <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-500 dark:text-slate-400">المواد المرصودة حالياً</p>
+          <p id="kpiTotal" class="text-2xl font-bold mt-1">0</p>
+        </div>
+        <div class="w-10 h-10 rounded-lg bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center">
+          <i data-lucide="newspaper" class="w-5 h-5"></i>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-500 dark:text-slate-400">عاجل وميداني</p>
+          <p id="kpiUrgent" class="text-2xl font-bold mt-1 text-rose-600 dark:text-rose-400">0</p>
+        </div>
+        <div class="w-10 h-10 rounded-lg bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 flex items-center justify-center">
+          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-500 dark:text-slate-400">فعاليات ودعوات تغطية</p>
+          <p id="kpiEvents" class="text-2xl font-bold mt-1 text-amber-600 dark:text-amber-400">0</p>
+        </div>
+        <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+          <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-500 dark:text-slate-400">محفوظة للمتابعة</p>
+          <p id="kpiSaved" class="text-2xl font-bold mt-1 text-emerald-600 dark:text-emerald-400">0</p>
+        </div>
+        <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+          <i data-lucide="bookmark-check" class="w-5 h-5"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters & Keyword Radar Panel -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-4">
+      <!-- Search + Quick Toggles + Sort -->
+      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="inputSearch" type="text" placeholder="ابحث في العناوين، المناطق، المصادر أو الكلمات..." class="w-full pr-10 pl-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="btnToggleUrgent" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-rose-400 transition cursor-pointer">
+            <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+            <span>العاجل فقط</span>
+          </button>
+
+          <button id="btnToggleSaved" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-400 transition cursor-pointer">
+            <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            <span>المحفوظة فقط</span>
+          </button>
+
+          <select id="selectSort" aria-label="ترتيب الأخبار" class="px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500 cursor-pointer">
+            <option value="newest">الترتيب: الأحدث أولاً</option>
+            <option value="sources">الترتيب: الأكثر تأكيداً (عدد المصادر)</option>
+          </select>
+
+          <button id="btnResetFilters" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl text-xs font-medium text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 transition cursor-pointer">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+            <span>إعادة ضبط</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Region Pills -->
+      <div class="space-y-1.5">
+        <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+          <span>النطاق الجغرافي:</span>
+        </div>
+        <div id="regionFilters" class="flex items-center gap-2 flex-wrap"></div>
+      </div>
+
+      <!-- Category Pills -->
+      <div class="space-y-1.5">
+        <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+          <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+          <span>التصنيف الموضوعي:</span>
+        </div>
+        <div id="categoryFilters" class="flex items-center gap-2 flex-wrap"></div>
+      </div>
+
+      <!-- Keyword Radar -->
+      <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 flex items-center gap-1 shrink-0">
+            <i data-lucide="radio" class="w-3.5 h-3.5"></i>
+            رادار الكلمات:
+          </span>
+          <div id="keywordChips" class="flex items-center gap-1.5 flex-wrap"></div>
+        </div>
+
+        <form id="formAddKeyword" class="flex items-center gap-1.5 shrink-0">
+          <input id="inputNewKeyword" type="text" placeholder="أضف كلمة للرصد..." class="w-36 sm:w-40 px-2.5 py-1.5 rounded-lg text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <button type="submit" class="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-800 dark:bg-emerald-600 text-white hover:opacity-90 transition cursor-pointer">إضافة</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Main Split Workspace: Feed + Map -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <!-- News Feed Column -->
+      <div class="lg:col-span-7 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold text-slate-700 dark:text-slate-200 flex items-center gap-2">
+            <span>تدفق الأخبار والفعاليات</span>
+            <span id="feedCountBadge" class="px-2 py-0.5 rounded-full text-xs bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">0</span>
+          </h2>
+          <span class="text-xs text-slate-500 dark:text-slate-400">اضغط على أي خبر لتحديده على الخريطة أو تحويله لأجندة</span>
+        </div>
+
+        <div id="newsFeed" class="space-y-3 max-h-[680px] overflow-y-auto pl-1 custom-scrollbar"></div>
+      </div>
+
+      <!-- Interactive Map Column -->
+      <div class="lg:col-span-5 lg:sticky lg:top-20 space-y-3">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+          <div class="px-4 py-3 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="map" class="w-4 h-4 text-emerald-600 dark:text-emerald-400"></i>
+              <h2 class="text-sm font-bold">خريطة الرصد الجغرافي</h2>
+            </div>
+            <button id="btnResetMapView" type="button" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition cursor-pointer">
+              عرض كامل النطاق
+            </button>
+          </div>
+
+          <div id="radarMap"></div>
+
+          <!-- Map Legend -->
+          <div class="px-4 py-2.5 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex items-center gap-3 flex-wrap text-xs text-slate-600 dark:text-slate-300">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>عاجل وميداني</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>فعاليات ودعوات</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>خدمات ومرافق</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>اقتصاد وأسواق</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-violet-500"></span>صحة وتعليم</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Agenda Draft Modal -->
+  <div id="modalAgenda" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-xl w-full shadow-xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="file-text" class="w-5 h-5 text-emerald-600"></i>
+          <h3 class="font-bold text-base">مسودة أجندة تغطية جاهزة</h3>
+        </div>
+        <button id="btnCloseAgenda" type="button" aria-label="إغلاق" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-5 space-y-3">
+        <p class="text-xs text-slate-500 dark:text-slate-400">يمكنك تعديل النص مباشرة ثم نسخه إلى الحافظة لاستخدامه في متابعتك الميدانية:</p>
+        <textarea id="textareaAgenda" rows="11" class="w-full p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+        <div class="flex items-center justify-end gap-2 pt-1">
+          <button id="btnCancelAgenda" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 cursor-pointer">إغلاق</button>
+          <button id="btnCopyAgenda" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>نسخ المسودة</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add News Modal -->
+  <div id="modalAddNews" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-lg w-full shadow-xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 class="font-bold text-base">إضافة خبر أو فعالية للرادار</h3>
+        <button id="btnCloseAddNews" type="button" aria-label="إغلاق" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="formAddNews" class="p-5 space-y-3.5">
+        <div>
+          <label for="newTitle" class="block text-xs font-semibold mb-1">عنوان الخبر</label>
+          <input id="newTitle" type="text" required placeholder="مثال: إعادة تشغيل محطة مياه في ريف الباب..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </div>
+        <div>
+          <label for="newSummary" class="block text-xs font-semibold mb-1">ملخص قصير</label>
+          <textarea id="newSummary" rows="3" required placeholder="أبرز التفاصيل الميدانية أو الخدمية..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="newRegion" class="block text-xs font-semibold mb-1">المنطقة</label>
+            <select id="newRegion" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm">
+              <option value="aleppo">مدينة حلب</option>
+              <option value="al_bab">الباب</option>
+              <option value="manbij">منبج</option>
+              <option value="deir_hafer">دير حافر</option>
+              <option value="jarabulus">جرابلس</option>
+              <option value="maskanah">مسكنة</option>
+              <option value="as_safira">السفيرة</option>
+            </select>
+          </div>
+          <div>
+            <label for="newCategory" class="block text-xs font-semibold mb-1">التصنيف</label>
+            <select id="newCategory" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm">
+              <option value="services">خدمات ومرافق</option>
+              <option value="events">فعاليات ودعوات</option>
+              <option value="economy">اقتصاد وأسواق</option>
+              <option value="health_edu">صحة وتعليم</option>
+              <option value="emergency">طوارئ وميداني</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="newUrgency" class="block text-xs font-semibold mb-1">درجة الأهمية</label>
+            <select id="newUrgency" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm">
+              <option value="normal">متابعة عادية</option>
+              <option value="important">مهم</option>
+              <option value="urgent">عاجل</option>
+            </select>
+          </div>
+          <div>
+            <label for="newSource" class="block text-xs font-semibold mb-1">المصدر (قناة أو موقع)</label>
+            <input id="newSource" type="text" required placeholder="مثال: قناة أخبار الباب" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button id="btnCancelAddNews" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 cursor-pointer">إلغاء</button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer">حفظ في الرادار</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Telegram Channels Manager Modal -->
+  <div id="modalChannels" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full shadow-xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2">
+          <i data-lucide="send" class="w-5 h-5 text-sky-600"></i>
+          <h3 class="font-bold text-base">إدارة قنوات تيليغرام للرصد</h3>
+        </div>
+        <button id="btnCloseChannels" type="button" aria-label="إغلاق" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 overflow-y-auto custom-scrollbar">
+        <div class="p-3 rounded-xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800/60 text-xs text-sky-900 dark:text-sky-200 leading-relaxed">
+          أضف معرّفات قنوات تيليغرام العامة (مثل <code class="font-mono bg-white/70 dark:bg-slate-800 px-1 rounded">@channel_name</code> أو رابط <code class="font-mono bg-white/70 dark:bg-slate-800 px-1 rounded">t.me/channel_name</code>). بعد إضافة قنواتك، يمكنك تحميل ملف <code class="font-mono">channels.json</code> أو نسخ سكربت Python الجاهز لتشغيل السحب التلقائي المجاني عبر GitHub Actions كل 15 دقيقة.
+        </div>
+
+        <form id="formAddChannel" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
+          <div class="sm:col-span-4">
+            <label for="inputChannelHandle" class="block text-xs font-semibold mb-1">معرّف القناة أو رابطها</label>
+            <input id="inputChannelHandle" type="text" required placeholder="@albab_news أو t.me/..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div class="sm:col-span-3">
+            <label for="inputChannelLabel" class="block text-xs font-semibold mb-1">اسم العرض (اختياري)</label>
+            <input id="inputChannelLabel" type="text" placeholder="أخبار الباب" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+          <div class="sm:col-span-3">
+            <label for="selectChannelRegion" class="block text-xs font-semibold mb-1">المنطقة الافتراضية</label>
+            <select id="selectChannelRegion" class="w-full px-2.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs">
+              <option value="auto">تلقائي حسب النص</option>
+              <option value="aleppo">مدينة حلب</option>
+              <option value="al_bab">الباب</option>
+              <option value="manbij">منبج</option>
+              <option value="deir_hafer">دير حافر</option>
+              <option value="jarabulus">جرابلس</option>
+              <option value="maskanah">مسكنة</option>
+              <option value="as_safira">السفيرة</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <button type="submit" class="w-full px-3 py-2 rounded-xl text-xs font-semibold bg-sky-600 hover:bg-sky-700 text-white transition cursor-pointer">إضافة</button>
+          </div>
+        </form>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-300">
+            <span>القنوات المضافة للرصد:</span>
+            <span id="activeChannelsSummary" class="text-sky-600 dark:text-sky-400">0 مفعّلة</span>
+          </div>
+          <div id="channelsList" class="space-y-2 max-h-56 overflow-y-auto custom-scrollbar pl-1"></div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap shrink-0">
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="btnDownloadChannelsJson" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-sky-400 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+            <i data-lucide="file-json" class="w-3.5 h-3.5"></i>
+            <span>تحميل channels.json</span>
+          </button>
+          <button id="btnCopyFetcherScript" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer">
+            <i data-lucide="code-2" class="w-3.5 h-3.5"></i>
+            <span>نسخ سكربت الجلب (Python)</span>
+          </button>
+        </div>
+        <button id="btnDoneChannels" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-100 cursor-pointer">تم</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white text-xs font-medium shadow-lg">
+    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+    <span id="toastText">تم</span>
+  </div>
+
+  <script>
+    const REGIONS = {
+      all: { id: 'all', name: 'الكل', lat: 36.32, lng: 37.58, zoom: 9 },
+      aleppo: { id: 'aleppo', name: 'مدينة حلب', lat: 36.2012, lng: 37.1612, zoom: 11 },
+      al_bab: { id: 'al_bab', name: 'الباب', lat: 36.3702, lng: 37.5173, zoom: 12 },
+      manbij: { id: 'manbij', name: 'منبج', lat: 36.5333, lng: 37.9500, zoom: 12 },
+      deir_hafer: { id: 'deir_hafer', name: 'دير حافر', lat: 36.1595, lng: 37.7221, zoom: 12 },
+      jarabulus: { id: 'jarabulus', name: 'جرابلس', lat: 36.8175, lng: 38.0111, zoom: 12 },
+      maskanah: { id: 'maskanah', name: 'مسكنة', lat: 35.9653, lng: 38.0367, zoom: 12 },
+      as_safira: { id: 'as_safira', name: 'السفيرة', lat: 36.0773, lng: 37.3868, zoom: 12 }
+    };
+
+    const CATEGORIES = {
+      all: { id: 'all', name: 'الكل', color: '#64748b' },
+      services: { id: 'services', name: 'خدمات ومرافق', color: '#3b82f6' },
+      events: { id: 'events', name: 'فعاليات ودعوات', color: '#f59e0b' },
+      economy: { id: 'economy', name: 'اقتصاد وأسواق', color: '#10b981' },
+      health_edu: { id: 'health_edu', name: 'صحة وتعليم', color: '#8b5cf6' },
+      emergency: { id: 'emergency', name: 'طوارئ وميداني', color: '#f43f5e' }
+    };
+
+    const INITIAL_NEWS = [
+      {
+        id: 'n1',
+        title: 'بدء أعمال تأهيل وصيانة خط الكهرباء الرئيسي المغذي لأحياء شرقي مدينة الباب',
+        summary: 'الورشات الفنية باشرت استبدال المحولات المتضررة بهدف تحسين ساعات التغذية الكهربائية خلال الأيام المقبلة.',
+        regionId: 'al_bab',
+        category: 'services',
+        urgency: 'important',
+        sourceName: 'قناة أخبار مدينة الباب (تيليغرام)',
+        sourceType: 'تيليغرام',
+        sourcesCount: 4,
+        timestampLabel: 'منذ 12 دقيقة',
+        createdAt: 1735035000,
+        saved: true
+      },
+      {
+        id: 'n2',
+        title: 'دعوة تغطية: ملتقى الصناعيين والحرفيين في المدينة الصناعية بالشيخ نجار صباح الغد',
+        summary: 'يناقش الملتقى تسهيلات التصدير وملف الطاقة الشمسية للمنشآت الصناعية بحضور ممثلين عن غرف التجارة والصناعة.',
+        regionId: 'aleppo',
+        category: 'events',
+        urgency: 'important',
+        sourceName: 'المكتب الإعلامي لغرفة الصناعة',
+        sourceType: 'بيان رسمي',
+        sourcesCount: 3,
+        timestampLabel: 'منذ 25 دقيقة',
+        createdAt: 1735034200,
+        saved: false
+      },
+      {
+        id: 'n3',
+        title: 'عاجل: إغلاق مؤقت لمقطع على طريق حلب - منبج بسبب أعمال صيانة طارئة للعبارات المطرية',
+        summary: 'تحويل حركة السير إلى طريق فرعي بديل لمدة 4 ساعات لضمان سلامة المسافرين والآليات الثقيلة.',
+        regionId: 'manbij',
+        category: 'emergency',
+        urgency: 'urgent',
+        sourceName: 'شبكة رصد ريف حلب الشرقي',
+        sourceType: 'تيليغرام',
+        sourcesCount: 5,
+        timestampLabel: 'منذ 38 دقيقة',
+        createdAt: 1735033400,
+        saved: false
+      },
+      {
+        id: 'n4',
+        title: 'افتتاح قسم إسعاف وعناية مركزة جديد في مشفى دير حافر لخدمة القرى المحيطة',
+        summary: 'القسم الجديد يضم 12 سريراً مجهزاً بالكامل لتخفيف الضغط عن التحويلات الطبية باتجاه مدينة حلب.',
+        regionId: 'deir_hafer',
+        category: 'health_edu',
+        urgency: 'important',
+        sourceName: 'مديرية الصحة — أخبار الريف الشرقي',
+        sourceType: 'بيان رسمي',
+        sourcesCount: 3,
+        timestampLabel: 'منذ ساعة',
+        createdAt: 1735032000,
+        saved: true
+      },
+      {
+        id: 'n5',
+        title: 'حركة نشطة في سوق المحاصيل الزراعية بمدينة جرابلس مع بدء توريد موسم الشتاء',
+        summary: 'تجار محليون يشيرون إلى استقرار نسبي في أسعار الخضار والحبوب مع تحسن حركة النقل بين جرابلس والباب.',
+        regionId: 'jarabulus',
+        category: 'economy',
+        urgency: 'normal',
+        sourceName: 'نشرة جرابلس الاقتصادية',
+        sourceType: 'موقع إخباري',
+        sourcesCount: 2,
+        timestampLabel: 'منذ ساعة ونصف',
+        createdAt: 1735030000,
+        saved: false
+      },
+      {
+        id: 'n6',
+        title: 'ضخ تجريبي لمحطة مياه مسكنة بعد استكمال صيانة المضخات الرئيسية',
+        summary: 'تهدف الخطة إلى إيصال مياه الشرب إلى التجمعات السكنية والأراضي الزراعية في سهل مسكنة بشكل منتظم.',
+        regionId: 'maskanah',
+        category: 'services',
+        urgency: 'normal',
+        sourceName: 'مرصد أخبار مسكنة (تيليغرام)',
+        sourceType: 'تيليغرام',
+        sourcesCount: 2,
+        timestampLabel: 'منذ ساعتين',
+        createdAt: 1735028000,
+        saved: false
+      },
+      {
+        id: 'n7',
+        title: 'بلدية السفيرة تطلق حملة نظافة وتأهيل للأرصفة والشوارع الرئيسية في مركز المدينة',
+        summary: 'الحملة تستمر أسبوعاً وتشمل إزالة الأنقاض وصيانة الإنارة العامة بالطاقة الشمسية في السوق المركزي.',
+        regionId: 'as_safira',
+        category: 'services',
+        urgency: 'normal',
+        sourceName: 'صفحة أخبار السفيرة المحلية',
+        sourceType: 'تيليغرام',
+        sourcesCount: 2,
+        timestampLabel: 'منذ 3 ساعات',
+        createdAt: 1735025000,
+        saved: false
+      },
+      {
+        id: 'n8',
+        title: 'افتتاح معرض فوتوغرافي وثقافي عن التراث المعماري في محيط قلعة حلب',
+        summary: 'يشارك في المعرض 25 مصوراً شاباً من حلب وريفها لتوثيق الأسواق القديمة والحرف التقليدية.',
+        regionId: 'aleppo',
+        category: 'events',
+        urgency: 'normal',
+        sourceName: 'أجندة فعاليات حلب الثقافية',
+        sourceType: 'موقع إخباري',
+        sourcesCount: 3,
+        timestampLabel: 'منذ 3 ساعات ونصف',
+        createdAt: 1735023000,
+        saved: false
+      },
+      {
+        id: 'n9',
+        title: 'عاجل: تحذير من تشكل ضباب كثيف وانخفاض الرؤية على طريق الباب - حلب الدولي فجر غد',
+        summary: 'الدفاع المدني وشرطة المرور يدعون السائقين لتخفيف السرعة وتجنب التجاوز على المقاطع المكشوفة.',
+        regionId: 'al_bab',
+        category: 'emergency',
+        urgency: 'urgent',
+        sourceName: 'تنبيهات الطرق والطقس — حلب',
+        sourceType: 'تيليغرام',
+        sourcesCount: 4,
+        timestampLabel: 'منذ 4 ساعات',
+        createdAt: 1735021000,
+        saved: false
+      },
+      {
+        id: 'n10',
+        title: 'اجتماع تنسيقي في منبج لبحث إعادة تأهيل 6 مدارس ابتدائية قبل الفصل الدراسي الثاني',
+        summary: 'الاجتماع ضم ممثلين عن مديرية التربية ولجان الأحياء لتحديد الأولويات العاجلة للمقاعد والتدفئة.',
+        regionId: 'manbij',
+        category: 'health_edu',
+        urgency: 'normal',
+        sourceName: 'أخبار التعليم في منبج',
+        sourceType: 'تيليغرام',
+        sourcesCount: 2,
+        timestampLabel: 'منذ 5 ساعات',
+        createdAt: 1735018000,
+        saved: false
+      }
+    ];
+
+    const state = {
+      items: INITIAL_NEWS.map((item) => ({ ...item })),
+      region: 'all',
+      category: 'all',
+      search: '',
+      onlyUrgent: false,
+      onlySaved: false,
+      activeKeyword: '',
+      sortBy: 'newest',
+      keywords: ['كهرباء', 'مياه', 'افتتاح', 'طريق', 'مشفى', 'بلدية'],
+      channels: [
+        { id: 'ch_1', handle: 'aleppo_news_example', label: 'مثال: قناة أخبار مدينة حلب', regionId: 'aleppo', enabled: true },
+        { id: 'ch_2', handle: 'albab_radar_example', label: 'مثال: قناة أخبار الباب والريف الشرقي', regionId: 'al_bab', enabled: true }
+      ],
+      theme: 'light'
+    };
+
+    let map = null;
+    let markerLayer = null;
+    const markersById = new Map();
+    let toastTimer = null;
+
+    function loadTheme() {
+      try {
+        const saved = localStorage.getItem('aleppo_radar_theme');
+        if (saved === 'dark' || saved === 'light') {
+          state.theme = saved;
+        }
+      } catch (e) {
+        // Ignore storage errors in sandboxed iframes
+      }
+      applyTheme();
+    }
+
+    function applyTheme() {
+      const root = document.documentElement;
+      const icon = document.getElementById('themeIcon');
+      if (state.theme === 'dark') {
+        root.classList.add('dark');
+        if (icon) icon.setAttribute('data-lucide', 'sun');
+      } else {
+        root.classList.remove('dark');
+        if (icon) icon.setAttribute('data-lucide', 'moon');
+      }
+      refreshIcons();
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toastText');
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getMatchingKeywords(item) {
+      const haystack = (item.title + ' ' + item.summary).toLowerCase();
+      return state.keywords.filter((kw) => kw && haystack.includes(kw.toLowerCase()));
+    }
+
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      const activeKw = state.activeKeyword.trim().toLowerCase();
+
+      const filtered = state.items.filter((item) => {
+        if (state.region !== 'all' && item.regionId !== state.region) return false;
+        if (state.category !== 'all' && item.category !== state.category) return false;
+        if (state.onlyUrgent && item.urgency !== 'urgent') return false;
+        if (state.onlySaved && !item.saved) return false;
+        if (activeKw) {
+          const text = (item.title + ' ' + item.summary).toLowerCase();
+          if (!text.includes(activeKw)) return false;
+        }
+        if (q) {
+          const regionName = (REGIONS[item.regionId] || REGIONS.aleppo).name;
+          const catName = (CATEGORIES[item.category] || CATEGORIES.services).name;
+          const haystack = [item.title, item.summary, item.sourceName, regionName, catName].join(' ').toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sortBy === 'sources') {
+        filtered.sort((a, b) => (b.sourcesCount - a.sourcesCount) || (b.createdAt - a.createdAt));
+      } else {
+        filtered.sort((a, b) => b.createdAt - a.createdAt);
+      }
+      return filtered;
+    }
+
+    function initMap() {
+      map = L.map('radarMap', {
+        center: [REGIONS.all.lat, REGIONS.all.lng],
+        zoom: REGIONS.all.zoom,
+        zoomControl: true
+      });
+
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Tiles &copy; Esri &mdash; World Street Map',
+        maxZoom: 18
+      }).addTo(map);
+
+      markerLayer = L.layerGroup().addTo(map);
+
+      setTimeout(() => {
+        if (map) map.invalidateSize();
+      }, 200);
+    }
+
+    function getMarkerCoords(item, indexInRegion) {
+      const reg = REGIONS[item.regionId] || REGIONS.aleppo;
+      const baseLat = typeof item.lat === 'number' ? item.lat : reg.lat;
+      const baseLng = typeof item.lng === 'number' ? item.lng : reg.lng;
+      if (indexInRegion === 0) return [baseLat, baseLng];
+      const angle = (indexInRegion * 137.5) * (Math.PI / 180);
+      const radius = 0.012 + Math.floor(indexInRegion / 6) * 0.008;
+      return [
+        Number((baseLat + Math.cos(angle) * radius).toFixed(5)),
+        Number((baseLng + Math.sin(angle) * radius).toFixed(5))
+      ];
+    }
+
+    function getMarkerColor(item) {
+      if (item.urgency === 'urgent') return '#f43f5e';
+      return (CATEGORIES[item.category] || CATEGORIES.services).color;
+    }
+
+    function renderMapMarkers(items) {
+      if (!map || !markerLayer) return;
+      markerLayer.clearLayers();
+      markersById.clear();
+
+      const countsPerRegion = {};
+      items.forEach((item) => {
+        const idx = countsPerRegion[item.regionId] || 0;
+        countsPerRegion[item.regionId] = idx + 1;
+
+        const [lat, lng] = getMarkerCoords(item, idx);
+        const color = getMarkerColor(item);
+        const regionName = (REGIONS[item.regionId] || REGIONS.aleppo).name;
+        const catName = (CATEGORIES[item.category] || CATEGORIES.services).name;
+
+        const marker = L.circleMarker([lat, lng], {
+          radius: item.urgency === 'urgent' ? 10 : 8,
+          fillColor: color,
+          color: '#ffffff',
+          weight: 2.5,
+          opacity: 1,
+          fillOpacity: 0.92
+        });
+
+        const popupHtml = `
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between gap-2 text-[11px] font-semibold">
+              <span style="color:${color}">${escapeHtml(catName)}</span>
+              <span class="opacity-70">${escapeHtml(regionName)}</span>
+            </div>
+            <div class="font-bold text-xs leading-snug">${escapeHtml(item.title)}</div>
+            <div class="text-[11px] opacity-80 leading-relaxed">${escapeHtml(item.summary)}</div>
+            <div class="pt-1.5 flex items-center justify-between border-t border-slate-200 dark:border-slate-700 text-[11px]">
+              <span class="opacity-75">${escapeHtml(item.sourcesCount)} مصادر • ${escapeHtml(item.timestampLabel)}</span>
+              <button type="button" data-popup-agenda="${escapeHtml(item.id)}" class="px-2 py-1 rounded bg-emerald-600 text-white font-medium cursor-pointer">مسودة أجندة</button>
+            </div>
+          </div>
+        `;
+
+        marker.bindPopup(popupHtml);
+        marker.on('popupopen', () => {
+          setTimeout(() => {
+            const btn = document.querySelector(`[data-popup-agenda="${item.id}"]`);
+            if (btn) {
+              btn.addEventListener('click', () => openAgendaModal(item.id));
+            }
+          }, 0);
+        });
+
+        marker.addTo(markerLayer);
+        markersById.set(item.id, { marker, lat, lng });
+      });
+    }
+
+    function renderKPIs(filteredItems) {
+      document.getElementById('kpiTotal').textContent = String(filteredItems.length);
+      document.getElementById('kpiUrgent').textContent = String(filteredItems.filter((i) => i.urgency === 'urgent').length);
+      document.getElementById('kpiEvents').textContent = String(filteredItems.filter((i) => i.category === 'events').length);
+      document.getElementById('kpiSaved').textContent = String(state.items.filter((i) => i.saved).length);
+      document.getElementById('feedCountBadge').textContent = String(filteredItems.length);
+    }
+
+    function renderRegionFilters() {
+      const container = document.getElementById('regionFilters');
+      const regionCounts = {};
+      state.items.forEach((item) => {
+        regionCounts[item.regionId] = (regionCounts[item.regionId] || 0) + 1;
+      });
+
+      container.innerHTML = Object.values(REGIONS).map((reg) => {
+        const count = reg.id === 'all' ? state.items.length : (regionCounts[reg.id] || 0);
+        const active = state.region === reg.id;
+        const cls = active
+          ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+          : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-emerald-400';
+        return `
+          <button type="button" data-region="${reg.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${cls}">
+            <span>${escapeHtml(reg.name)}</span>
+            <span class="px-1.5 py-0.2 rounded-full text-[10px] ${active ? 'bg-white/20 text-white' : 'bg-slate-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300'}">${count}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderCategoryFilters() {
+      const container = document.getElementById('categoryFilters');
+      container.innerHTML = Object.values(CATEGORIES).map((cat) => {
+        const active = state.category === cat.id;
+        const cls = active
+          ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-slate-900 dark:border-white'
+          : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-400';
+        return `
+          <button type="button" data-category="${cat.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${cls}">
+            ${cat.id !== 'all' ? `<span class="w-2 h-2 rounded-full" style="background:${cat.color}"></span>` : ''}
+            <span>${escapeHtml(cat.name)}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderKeywordChips() {
+      const container = document.getElementById('keywordChips');
+      if (state.keywords.length === 0) {
+        container.innerHTML = '<span class="text-xs text-slate-400">لا توجد كلمات مراقبة</span>';
+        return;
+      }
+      container.innerHTML = state.keywords.map((kw) => {
+        const active = state.activeKeyword === kw;
+        const cls = active
+          ? 'bg-emerald-600 text-white border-emerald-600'
+          : 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/40';
+        return `
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border transition ${cls}">
+            <button type="button" data-kw-select="${escapeHtml(kw)}" class="cursor-pointer">${escapeHtml(kw)}</button>
+            <button type="button" data-kw-remove="${escapeHtml(kw)}" aria-label="حذف الكلمة" class="opacity-70 hover:opacity-100 mr-0.5 cursor-pointer">&times;</button>
+          </span>
+        `;
+      }).join('');
+    }
+
+    function renderToggleButtons() {
+      const urgentBtn = document.getElementById('btnToggleUrgent');
+      const savedBtn = document.getElementById('btnToggleSaved');
+
+      if (state.onlyUrgent) {
+        urgentBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-rose-500 bg-rose-50 dark:bg-rose-900/30 text-rose-700 dark:text-rose-300 transition cursor-pointer';
+      } else {
+        urgentBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-rose-400 transition cursor-pointer';
+      }
+
+      if (state.onlySaved) {
+        savedBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-emerald-500 bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 transition cursor-pointer';
+      } else {
+        savedBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:border-emerald-400 transition cursor-pointer';
+      }
+    }
+
+    function renderNewsFeed(items) {
+      const container = document.getElementById('newsFeed');
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2">
+            <p class="text-sm font-semibold text-slate-700 dark:text-slate-200">لا توجد أخبار تطابق الفلاتر الحالية</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">جرّب إزالة بعض الفلاتر أو اختيار "الكل" من النطاق الجغرافي.</p>
+            <button type="button" id="btnEmptyReset" class="mt-2 px-4 py-2 rounded-xl text-xs font-medium bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer">عرض جميع الأخبار</button>
+          </div>
+        `;
+        const btnEmptyReset = document.getElementById('btnEmptyReset');
+        if (btnEmptyReset) btnEmptyReset.addEventListener('click', resetAllFilters);
+        return;
+      }
+
+      container.innerHTML = items.map((item) => {
+        const reg = REGIONS[item.regionId] || REGIONS.aleppo;
+        const cat = CATEGORIES[item.category] || CATEGORIES.services;
+        const matchedKws = getMatchingKeywords(item);
+
+        const urgencyBadge = item.urgency === 'urgent'
+          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300">عاجل</span>'
+          : item.urgency === 'important'
+          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">مهم</span>'
+          : '';
+
+        const kwHtml = matchedKws.length > 0
+          ? `<div class="flex items-center gap-1 flex-wrap pt-1">${matchedKws.map((k) => `<span class="px-2 py-0.5 rounded text-[10px] font-medium bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60">رادار: ${escapeHtml(k)}</span>`).join('')}</div>`
+          : '';
+
+        return `
+          <article class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 hover:border-emerald-400/70 dark:hover:border-emerald-600/60 transition shadow-sm space-y-2.5">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                ${urgencyBadge}
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                  <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600"></i>
+                  ${escapeHtml(reg.name)}
+                </span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  <span class="w-2 h-2 rounded-full" style="background:${cat.color}"></span>
+                  ${escapeHtml(cat.name)}
+                </span>
+              </div>
+              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.timestampLabel)}</span>
+            </div>
+
+            <h3 class="text-sm sm:text-base font-bold leading-snug text-slate-900 dark:text-slate-100">${escapeHtml(item.title)}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.summary)}</p>
+
+            ${kwHtml}
+
+            <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+                <span class="font-medium text-slate-700 dark:text-slate-300">${escapeHtml(item.sourceName)}</span>
+                <span>•</span>
+                <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 font-medium">
+                  ${escapeHtml(item.sourcesCount)} مصادر
+                </span>
+              </div>
+
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button type="button" data-action="locate" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+                  <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                  <span>على الخريطة</span>
+                </button>
+                <button type="button" data-action="save" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${item.saved ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'}">
+                  <i data-lucide="${item.saved ? 'bookmark-check' : 'bookmark'}" class="w-3.5 h-3.5"></i>
+                  <span>${item.saved ? 'محفوظ' : 'متابعة'}</span>
+                </button>
+                <button type="button" data-action="agenda" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer">
+                  <i data-lucide="file-plus-2" class="w-3.5 h-3.5"></i>
+                  <span>مسودة أجندة</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      refreshIcons();
+    }
+
+    function loadSavedChannels() {
+      try {
+        const raw = localStorage.getItem('aleppo_radar_channels');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            state.channels = parsed;
+          }
+        }
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function saveChannels() {
+      try {
+        localStorage.setItem('aleppo_radar_channels', JSON.stringify(state.channels));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function normalizeTelegramHandle(rawInput) {
+      let val = String(rawInput || '').trim();
+      val = val.replace(/^https?:\/\//i, '');
+      val = val.replace(/^(www\.)?(t\.me|telegram\.me)\//i, '');
+      val = val.replace(/^s\//i, '');
+      val = val.replace(/^@+/, '');
+      val = val.split(/[/?#]/)[0].trim();
+      return val;
+    }
+
+    function renderChannelsList() {
+      const list = document.getElementById('channelsList');
+      const badge = document.getElementById('channelsCountBadge');
+      const summary = document.getElementById('activeChannelsSummary');
+      const activeCount = state.channels.filter((c) => c.enabled).length;
+
+      if (badge) badge.textContent = String(activeCount);
+      if (summary) summary.textContent = `${activeCount} مفعّلة من أصل ${state.channels.length}`;
+      if (!list) return;
+
+      if (state.channels.length === 0) {
+        list.innerHTML = '<p class="text-xs text-slate-400 text-center py-4 border border-dashed border-slate-200 dark:border-slate-700 rounded-xl">لم تُضف أي قناة بعد. أضف أول قناة تيليغرام من النموذج أعلاه.</p>';
+        return;
+      }
+
+      list.innerHTML = state.channels.map((ch) => {
+        const regName = ch.regionId === 'auto' ? 'تلقائي حسب النص' : (REGIONS[ch.regionId] || REGIONS.aleppo).name;
+        return `
+          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl border ${ch.enabled ? 'bg-white dark:bg-slate-800/80 border-slate-200 dark:border-slate-700' : 'bg-slate-50 dark:bg-slate-900/50 border-slate-200/60 dark:border-slate-800 opacity-65'}">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-bold truncate">${escapeHtml(ch.label || '@' + ch.handle)}</span>
+                <span class="font-mono text-[11px] px-1.5 py-0.5 rounded bg-sky-50 dark:bg-sky-900/40 text-sky-700 dark:text-sky-300">@${escapeHtml(ch.handle)}</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${escapeHtml(regName)}</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-ch-toggle="${escapeHtml(ch.id)}" class="px-2.5 py-1 rounded-lg text-[11px] font-medium cursor-pointer transition ${ch.enabled ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300'}">${ch.enabled ? 'مفعّلة' : 'متوقفة'}</button>
+              <button type="button" data-ch-remove="${escapeHtml(ch.id)}" aria-label="حذف القناة" class="p-1.5 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/30 cursor-pointer">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      refreshIcons();
+    }
+
+    function openChannelsModal() {
+      renderChannelsList();
+      const modal = document.getElementById('modalChannels');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      refreshIcons();
+    }
+
+    function closeChannelsModal() {
+      const modal = document.getElementById('modalChannels');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function buildPythonFetcherScript() {
+      const activeChannels = state.channels.filter((c) => c.enabled);
+      const chJson = JSON.stringify(activeChannels.map((c) => ({
+        handle: c.handle,
+        label: c.label || '@' + c.handle,
+        regionId: c.regionId
+      })), null, 2);
+
+      return [
+        '# fetch_telegram.py — يجلب أحدث منشورات قنوات تيليغرام العامة ويحفظها في news.json مجاناً',
+        '# المتطلبات: pip install requests beautifulsoup4',
+        'import json, re, time',
+        'import requests',
+        'from bs4 import BeautifulSoup',
+        '',
+        'CHANNELS = ' + chJson,
+        '',
+        'REGION_KEYWORDS = {',
+        '    "al_bab": ["الباب", "قباسين", "بزاعة", "تادف"],',
+        '    "manbij": ["منبج", "تشرين", "الخفسة"],',
+        '    "deir_hafer": ["دير حافر", "كويرس"],',
+        '    "jarabulus": ["جرابلس", "غندورة"],',
+        '    "maskanah": ["مسكنة", "دبسي"],',
+        '    "as_safira": ["السفيرة", "خناصر"],',
+        '    "aleppo": ["حلب", "الشيخ نجار", "القلعة", "الحمدانية"]',
+        '}',
+        '',
+        'def detect_region(text, fallback):',
+        '    for rid, words in REGION_KEYWORDS.items():',
+        '        if any(w in text for w in words):',
+        '            return rid',
+        '    return fallback if fallback != "auto" else "aleppo"',
+        '',
+        'def detect_category(text):',
+        '    if any(w in text for w in ["عاجل", "إغلاق", "تحذير", "حادث", "حريق", "طوارئ"]): return "emergency"',
+        '    if any(w in text for w in ["دعوة", "افتتاح", "معرض", "ملتقى", "فعالية", "مؤتمر"]): return "events"',
+        '    if any(w in text for w in ["مشفى", "صحة", "مدرسة", "جامعة", "تربية", "إسعاف"]): return "health_edu"',
+        '    if any(w in text for w in ["أسعار", "سوق", "صناعة", "تجارة", "محاصيل", "زراعة"]): return "economy"',
+        '    return "services"',
+        '',
+        'items = []',
+        'headers = {"User-Agent": "Mozilla/5.0"}',
+        'for ch in CHANNELS:',
+'    url = "https://t.me/s/" + ch["handle"]',,
+        '    resp = requests.get(url, headers=headers, timeout=15)',
+        '    if resp.status_code != 200: continue',
+        '    soup = BeautifulSoup(resp.text, "html.parser")',
+        '    for msg in soup.select(".tgme_widget_message_wrap")[-10:]:',
+        '        text_el = msg.select_one(".tgme_widget_message_text")',
+        '        if not text_el: continue',
+        '        raw = text_el.get_text(" ", strip=True)',
+        '        if len(raw) < 20: continue',
+        '        lines = [l.strip() for l in raw.split(".") if l.strip()]',
+        '        title = (lines[0] if lines else raw)[:120]',
+        '        summary = raw[:240]',
+        '        items.append({',
+        '            "id": "tg_" + ch["handle"] + "_" + str(abs(hash(raw)) % 1000000),',
+        '            "title": title,',
+        '            "summary": summary,',
+        '            "regionId": detect_region(raw, ch["regionId"]),',
+        '            "category": detect_category(raw),',
+        '            "urgency": "urgent" if "عاجل" in raw else "normal",',
+        '            "sourceName": ch["label"] + " (تيليغرام)",',
+        '            "sourceType": "تيليغرام",',
+        '            "sourcesCount": 1,',
+        '            "timestampLabel": "محدّث تلقائياً",',
+        '            "createdAt": int(time.time()),',
+        '            "saved": False',
+        '        })',
+        '',
+        'with open("news.json", "w", encoding="utf-8") as f:',
+        '    json.dump(items, f, ensure_ascii=False, indent=2)',
+        'print(f"Saved {len(items)} items to news.json")'
+      ].join('\n');
+    }
+
+    function openAgendaModal(itemId) {
+      const item = state.items.find((i) => i.id === itemId);
+      if (!item) return;
+      const reg = (REGIONS[item.regionId] || REGIONS.aleppo).name;
+      const cat = (CATEGORIES[item.category] || CATEGORIES.services).name;
+
+      const draft = [
+        'أجندة عمل مقترحة — متابعة ميدانية',
+        '────────────────────',
+        `عنوان المادة: ${item.title}`,
+        `المنطقة: ${reg}`,
+        `التصنيف: ${cat}`,
+        `المصدر الأولي المرصود: ${item.sourceName} (منقول عن ${item.sourcesCount} مصادر)`,
+        '',
+        `وصف المادة:\n${item.summary}`,
+        '',
+        'زاوية المعالجة المقترحة:',
+        `- رصد ميداني مباشر لأثر الحدث على الأهالي في ${reg} مع توثيق بصري وشهادات من الجهات المعنية والمستفيدين.`,
+        '',
+        'أسئلة أساسية للتحقق الميداني:',
+        '1- ما الحجم الفعلي للمشروع أو الحدث وما الجدول الزمني المحدد؟',
+        '2- من الجهة المشرفة وما أبرز التحديات الفنية أو اللوجستية؟',
+        '3- ما الأرقام الرسمية الدقيقة (عدد المستفيدين / التكلفة / الطاقة الإنتاجية)؟'
+      ].join('\n');
+
+      document.getElementById('textareaAgenda').value = draft;
+      const modal = document.getElementById('modalAgenda');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      refreshIcons();
+    }
+
+    function closeAgendaModal() {
+      const modal = document.getElementById('modalAgenda');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openAddNewsModal() {
+      const modal = document.getElementById('modalAddNews');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      refreshIcons();
+    }
+
+    function closeAddNewsModal() {
+      const modal = document.getElementById('modalAddNews');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function resetAllFilters() {
+      state.region = 'all';
+      state.category = 'all';
+      state.search = '';
+      state.onlyUrgent = false;
+      state.onlySaved = false;
+      state.activeKeyword = '';
+      state.sortBy = 'newest';
+      document.getElementById('inputSearch').value = '';
+      document.getElementById('selectSort').value = 'newest';
+      if (map) {
+        map.flyTo([REGIONS.all.lat, REGIONS.all.lng], REGIONS.all.zoom, { duration: 0.6 });
+      }
+      renderAll();
+    }
+
+    function renderAll() {
+      const filtered = getFilteredItems();
+      renderKPIs(filtered);
+      renderRegionFilters();
+      renderCategoryFilters();
+      renderKeywordChips();
+      renderToggleButtons();
+      renderNewsFeed(filtered);
+      renderMapMarkers(filtered);
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('تم نسخ مسودة الأجندة إلى الحافظة');
+        }).catch(() => {
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.getElementById('textareaAgenda');
+      if (!ta) return;
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('تم نسخ مسودة الأجندة إلى الحافظة');
+      } catch (e) {
+        showToast('تعذّر النسخ التلقائي — يمكنك التحديد والنسخ يدوياً');
+      }
+    }
+
+    function setupEventListeners() {
+      document.getElementById('btnThemeToggle').addEventListener('click', () => {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem('aleppo_radar_theme', state.theme);
+        } catch (e) {
+          // Ignore storage errors
+        }
+        applyTheme();
+      });
+
+      document.getElementById('inputSearch').addEventListener('input', (e) => {
+        state.search = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById('selectSort').addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById('btnToggleUrgent').addEventListener('click', () => {
+        state.onlyUrgent = !state.onlyUrgent;
+        renderAll();
+      });
+
+      document.getElementById('btnToggleSaved').addEventListener('click', () => {
+        state.onlySaved = !state.onlySaved;
+        renderAll();
+      });
+
+      document.getElementById('btnResetFilters').addEventListener('click', resetAllFilters);
+
+      document.getElementById('btnResetMapView').addEventListener('click', () => {
+        if (map) {
+          map.flyTo([REGIONS.all.lat, REGIONS.all.lng], REGIONS.all.zoom, { duration: 0.6 });
+        }
+      });
+
+      document.getElementById('regionFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-region]');
+        if (!btn) return;
+        const regId = btn.getAttribute('data-region');
+        state.region = regId;
+        const reg = REGIONS[regId] || REGIONS.all;
+        if (map) {
+          map.flyTo([reg.lat, reg.lng], reg.zoom, { duration: 0.6 });
+        }
+        renderAll();
+      });
+
+      document.getElementById('categoryFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-category]');
+        if (!btn) return;
+        state.category = btn.getAttribute('data-category');
+        renderAll();
+      });
+
+      document.getElementById('keywordChips').addEventListener('click', (e) => {
+        const removeBtn = e.target.closest('[data-kw-remove]');
+        if (removeBtn) {
+          const kw = removeBtn.getAttribute('data-kw-remove');
+          state.keywords = state.keywords.filter((k) => k !== kw);
+          if (state.activeKeyword === kw) state.activeKeyword = '';
+          renderAll();
+          return;
+        }
+        const selectBtn = e.target.closest('[data-kw-select]');
+        if (selectBtn) {
+          const kw = selectBtn.getAttribute('data-kw-select');
+          state.activeKeyword = state.activeKeyword === kw ? '' : kw;
+          renderAll();
+        }
+      });
+
+      document.getElementById('formAddKeyword').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('inputNewKeyword');
+        const kw = input.value.trim();
+        if (!kw) return;
+        if (!state.keywords.includes(kw)) {
+          state.keywords.push(kw);
+          showToast(`تمت إضافة "${kw}" إلى رادار الكلمات`);
+        }
+        input.value = '';
+        renderAll();
+      });
+
+      document.getElementById('newsFeed').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+
+        if (action === 'save') {
+          const item = state.items.find((i) => i.id === id);
+          if (item) {
+            item.saved = !item.saved;
+            showToast(item.saved ? 'تم حفظ الخبر للمتابعة' : 'تمت إزالة الخبر من المحفوظات');
+            renderAll();
+          }
+        } else if (action === 'locate') {
+          const entry = markersById.get(id);
+          if (entry && map) {
+            map.flyTo([entry.lat, entry.lng], 13, { duration: 0.65 });
+            entry.marker.openPopup();
+            document.getElementById('radarMap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        } else if (action === 'agenda') {
+          openAgendaModal(id);
+        }
+      });
+
+      // Agenda Modal
+      document.getElementById('btnCloseAgenda').addEventListener('click', closeAgendaModal);
+      document.getElementById('btnCancelAgenda').addEventListener('click', closeAgendaModal);
+      document.getElementById('btnCopyAgenda').addEventListener('click', () => {
+        copyTextToClipboard(document.getElementById('textareaAgenda').value);
+      });
+      document.getElementById('modalAgenda').addEventListener('click', (e) => {
+        if (e.target.id === 'modalAgenda') closeAgendaModal();
+      });
+
+      // Telegram Channels Modal
+      document.getElementById('btnManageChannels').addEventListener('click', openChannelsModal);
+      document.getElementById('btnCloseChannels').addEventListener('click', closeChannelsModal);
+      document.getElementById('btnDoneChannels').addEventListener('click', closeChannelsModal);
+      document.getElementById('modalChannels').addEventListener('click', (e) => {
+        if (e.target.id === 'modalChannels') closeChannelsModal();
+      });
+
+      document.getElementById('formAddChannel').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const handleInput = document.getElementById('inputChannelHandle');
+        const labelInput = document.getElementById('inputChannelLabel');
+        const regionSelect = document.getElementById('selectChannelRegion');
+        const handle = normalizeTelegramHandle(handleInput.value);
+        if (!handle || !/^[A-Za-z0-9_]{3,}$/.test(handle)) {
+          showToast('أدخل معرّف قناة تيليغرام صالح (أحرف إنجليزية وأرقام فقط)');
+          return;
+        }
+        if (state.channels.some((c) => c.handle.toLowerCase() === handle.toLowerCase())) {
+          showToast('هذه القناة مضافة مسبقاً');
+          return;
+        }
+        state.channels.unshift({
+          id: 'ch_' + Date.now(),
+          handle,
+          label: labelInput.value.trim() || ('@' + handle),
+          regionId: regionSelect.value,
+          enabled: true
+        });
+        saveChannels();
+        renderChannelsList();
+        e.target.reset();
+        showToast(`تمت إضافة قناة @${handle} إلى قائمة الرصد`);
+      });
+
+      document.getElementById('channelsList').addEventListener('click', (e) => {
+        const toggleBtn = e.target.closest('[data-ch-toggle]');
+        if (toggleBtn) {
+          const id = toggleBtn.getAttribute('data-ch-toggle');
+          const ch = state.channels.find((c) => c.id === id);
+          if (ch) {
+            ch.enabled = !ch.enabled;
+            saveChannels();
+            renderChannelsList();
+          }
+          return;
+        }
+        const removeBtn = e.target.closest('[data-ch-remove]');
+        if (removeBtn) {
+          const id = removeBtn.getAttribute('data-ch-remove');
+          state.channels = state.channels.filter((c) => c.id !== id);
+          saveChannels();
+          renderChannelsList();
+          showToast('تمت إزالة القناة من القائمة');
+        }
+      });
+
+      document.getElementById('btnDownloadChannelsJson').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state.channels, null, 2)], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'channels.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('تم تحميل ملف channels.json');
+      });
+
+      document.getElementById('btnCopyFetcherScript').addEventListener('click', () => {
+        const scriptText = buildPythonFetcherScript();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(scriptText).then(() => {
+            showToast('تم نسخ سكربت الجلب التلقائي (Python) بقنواتك');
+          }).catch(() => {
+            const temp = document.createElement('textarea');
+            temp.value = scriptText;
+            document.body.appendChild(temp);
+            temp.select();
+            try { document.execCommand('copy'); showToast('تم نسخ سكربت الجلب التلقائي (Python) بقنواتك'); } catch (err) { showToast('تعذّر النسخ التلقائي'); }
+            temp.remove();
+          });
+        } else {
+          const temp = document.createElement('textarea');
+          temp.value = scriptText;
+          document.body.appendChild(temp);
+          temp.select();
+          try { document.execCommand('copy'); showToast('تم نسخ سكربت الجلب التلقائي (Python) بقنواتك'); } catch (err) { showToast('تعذّر النسخ التلقائي'); }
+          temp.remove();
+        }
+      });
+
+      // Add News Modal
+      document.getElementById('btnAddNews').addEventListener('click', openAddNewsModal);
+      document.getElementById('btnCloseAddNews').addEventListener('click', closeAddNewsModal);
+      document.getElementById('btnCancelAddNews').addEventListener('click', closeAddNewsModal);
+      document.getElementById('modalAddNews').addEventListener('click', (e) => {
+        if (e.target.id === 'modalAddNews') closeAddNewsModal();
+      });
+
+      document.getElementById('formAddNews').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('newTitle').value.trim();
+        const summary = document.getElementById('newSummary').value.trim();
+        const regionId = document.getElementById('newRegion').value;
+        const category = document.getElementById('newCategory').value;
+        const urgency = document.getElementById('newUrgency').value;
+        const sourceName = document.getElementById('newSource').value.trim();
+        if (!title || !summary || !sourceName) return;
+
+        const newItem = {
+          id: 'n_' + Date.now(),
+          title,
+          summary,
+          regionId: REGIONS[regionId] ? regionId : 'aleppo',
+          category: CATEGORIES[category] ? category : 'services',
+          urgency,
+          sourceName,
+          sourceType: 'إدخال يدوي',
+          sourcesCount: 1,
+          timestampLabel: 'الآن',
+          createdAt: Math.floor(Date.now() / 1000) + 100000,
+          saved: false
+        };
+
+        state.items.unshift(newItem);
+        e.target.reset();
+        closeAddNewsModal();
+        renderAll();
+        const entry = markersById.get(newItem.id);
+        if (entry && map) {
+          map.flyTo([entry.lat, entry.lng], 12, { duration: 0.6 });
+          entry.marker.openPopup();
+        }
+        showToast('تمت إضافة الخبر وتحديث الخريطة');
+      });
+
+      // Export JSON
+      document.getElementById('btnExportJson').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state.items, null, 2)], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'aleppo_radar_news.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('تم تصدير ملف الأخبار بصيغة JSON');
+      });
+
+      // Import JSON
+      document.getElementById('fileImportJson').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || '[]'));
+            if (!Array.isArray(parsed) || parsed.length === 0) {
+              showToast('الملف لا يحتوي على قائمة أخبار صالحة');
+              return;
+            }
+            const normalized = parsed.map((row, idx) => ({
+              id: String(row.id || ('imp_' + Date.now() + '_' + idx)),
+              title: String(row.title || 'خبر بدون عنوان'),
+              summary: String(row.summary || ''),
+              regionId: REGIONS[row.regionId] ? row.regionId : 'aleppo',
+              category: CATEGORIES[row.category] ? row.category : 'services',
+              urgency: ['urgent', 'important', 'normal'].includes(row.urgency) ? row.urgency : 'normal',
+              sourceName: String(row.sourceName || 'مصدر مستورد'),
+              sourceType: String(row.sourceType || 'JSON'),
+              sourcesCount: Math.max(1, Number(row.sourcesCount) || 1),
+              timestampLabel: String(row.timestampLabel || 'حديثاً'),
+              createdAt: Number(row.createdAt) || (Math.floor(Date.now() / 1000) - idx * 60),
+              lat: typeof row.lat === 'number' ? row.lat : undefined,
+              lng: typeof row.lng === 'number' ? row.lng : undefined,
+              saved: Boolean(row.saved)
+            }));
+            state.items = normalized;
+            renderAll();
+            showToast(`تم استيراد ${normalized.length} خبراً بنجاح`);
+          } catch (err) {
+            showToast('تعذّر قراءة ملف JSON — تأكد من سلامة الصيغة');
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+        e.target.value = '';
+      });
+
+      window.addEventListener('resize', () => {
+        if (map) map.invalidateSize();
+      });
+    }
+
+    async function loadLiveNewsFromFile(manual = false) {
+      const badge = document.getElementById('liveStatusBadge');
+      const statusText = document.getElementById('liveStatusText');
+      try {
+        const res = await fetch('./news.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const payload = await res.json();
+        const rawList = Array.isArray(payload) ? payload : (Array.isArray(payload.items) ? payload.items : []);
+        if (rawList.length > 0) {
+          state.items = rawList.map((row, idx) => ({
+            id: String(row.id || ('live_' + idx)),
+            title: String(row.title || 'خبر بدون عنوان'),
+            summary: String(row.summary || ''),
+            regionId: REGIONS[row.regionId] ? row.regionId : 'aleppo',
+            category: CATEGORIES[row.category] ? row.category : 'services',
+            urgency: ['urgent', 'important', 'normal'].includes(row.urgency) ? row.urgency : 'normal',
+            sourceName: String(row.sourceName || 'مصدر تلقائي'),
+            sourceType: String(row.sourceType || 'تيليغرام'),
+            sourcesCount: Math.max(1, Number(row.sourcesCount) || 1),
+            timestampLabel: String(row.timestampLabel || 'محدّث تلقائياً'),
+            createdAt: Number(row.createdAt) || (Math.floor(Date.now() / 1000) - idx * 60),
+            lat: typeof row.lat === 'number' ? row.lat : undefined,
+            lng: typeof row.lng === 'number' ? row.lng : undefined,
+            saved: Boolean(row.saved)
+          }));
+          renderAll();
+          if (badge && statusText) {
+            badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300';
+            statusText.textContent = payload.updatedAtLabel ? ('رصد تلقائي • ' + payload.updatedAtLabel) : 'رصد تلقائي نشط';
+          }
+          if (manual) showToast(`تم تحديث ${state.items.length} خبراً من news.json`);
+        }
+      } catch (err) {
+        if (statusText) statusText.textContent = 'وضع العرض التجريبي';
+        if (manual) showToast('لم يتم العثور على news.json بعد — شغّل GitHub Actions أولاً');
+      }
+    }
+
+    async function loadChannelsFromRepo() {
+      try {
+        const res = await fetch('./channels.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const list = Array.isArray(data) ? data : (Array.isArray(data.telegram_channels) ? data.telegram_channels : []);
+        if (list.length > 0 && !localStorage.getItem('aleppo_radar_channels')) {
+          state.channels = list;
+          renderChannelsList();
+        }
+      } catch (e) {
+        // Fallback to default/local channels
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadTheme();
+      loadSavedChannels();
+      initMap();
+      setupEventListeners();
+      const refreshBtn = document.getElementById('btnRefreshLive');
+      if (refreshBtn) refreshBtn.addEventListener('click', () => loadLiveNewsFromFile(true));
+      renderChannelsList();
+      renderAll();
+      refreshIcons();
+      loadChannelsFromRepo();
+      loadLiveNewsFromFile(false);
+    });
+  </script>
+</body>
+</html>
