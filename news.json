@@ -1,10 +1,25 @@
 {
-  "updatedAt": "2026-12-24T18:41:40.543599+03:00",
-  "updatedAtLabel": "2026-12-24 18:41",
-  "count": 97,
+  "updatedAt": "2026-12-24T18:48:59.458382+03:00",
+  "updatedAtLabel": "2026-12-24 18:48",
+  "count": 96,
   "aiAnalyzedCount": 0,
   "aiModel": "",
   "items": [
+    {
+      "id": "tg_HalabTodayTV_56f308e7c9",
+      "title": "#عاجل | وزارة العدل: استكمال إجراءات الإفراج بحق 64 من المحكومين السوريين ضمن اتفاقية نقل المحكومين السوريين من لبنان لمتابعة أحدث",
+      "summary": "#عاجل | وزارة العدل: استكمال إجراءات الإفراج بحق 64 من المحكومين السوريين ضمن اتفاقية نقل المحكومين السوريين من لبنان لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
+      "regionId": "aleppo",
+      "category": "emergency",
+      "urgency": "urgent",
+      "sourceName": "حلب اليوم (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 4 دقيقة",
+      "createdAt": 1798126974,
+      "url": "https://t.me/HalabTodayTV/144335",
+      "saved": false
+    },
     {
       "id": "gn_190e2fdf2c",
       "title": "جولة علمية لأكثر من 300 طالب من حلب في آثار إدلب",
@@ -15,7 +30,7 @@
       "sourceName": "سانا",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 دقيقة",
+      "timestampLabel": "منذ 25 دقيقة",
       "createdAt": 1798125703,
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tSnktYmhNM1BvanNCMnN4QkdNRmp0eHZ3MExRbU4weHAwUXR5VmE3a3MwMXdHZ1VPWEhUMEROS3RCSks5VFQzb09n?oc=5",
       "saved": false
@@ -30,7 +45,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 47 دقيقة",
+      "timestampLabel": "منذ 52 دقيقة",
       "createdAt": 1798124067,
       "url": "https://t.me/MCAG1/16464",
       "saved": false
@@ -186,21 +201,6 @@
       "saved": false
     },
     {
-      "id": "tg_HalabTodayTV_1fea3deb7b",
-      "title": "مدير الإدارة العامة في وزارة الدفاع العميد حسين الطالب: 📌 مع تأسيس وزارة الدفاع وضعت الوزارة رعاية عوائل الشهداء العسكريين والجرحى",
-      "summary": "مدير الإدارة العامة في وزارة الدفاع العميد حسين الطالب: 📌 مع تأسيس وزارة الدفاع وضعت الوزارة رعاية عوائل الشهداء العسكريين والجرحى ضمن أولوياتها وحصرت شهداء الفصائل السابقة 📌 تتولى وزارة الدفاع رعاية أكثر من 30 ألف عائلة من عوائل الشهداء العسكريين الذين ارتقوا",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "urgent",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
-      "createdAt": 1798107154,
-      "url": "https://t.me/HalabTodayTV/144315",
-      "saved": false
-    },
-    {
       "id": "tg_MCAG1_cd7b68137f",
       "title": "تنبيه صادر عن قيادة الأمن الداخلي في محافظة حلب، بشأن تنفيذ تفـ",
       "summary": "تنبيه صادر عن قيادة الأمن الداخلي في محافظة حلب، بشأن تنفيذ تفـ.ـجير محكم لذخـ.ـائر غير منــ.ـفجرة بالقرب من طريق الكاستيلو اليوم عند الساعة 1:00 ظهراً. #مركز_حلب_للإعلام",
@@ -345,7 +345,7 @@
       "sourceName": "SYRIA.NEWS أخبار",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798040840,
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNY19QbzZEVjFtbmFZX1BHc1BVZHllWnU3Nm5JVkVWSXR5Q24wZGxmeldZenRsQk1yeW1PbWtERWpQdWdHSmYxOVkxOEtSbzVHMExaNTA5c1ExVzZHejZSSV9JRTdfRGlJQVdTLWtsOWwwX0VHSXREa2FOdzBvaDJwOWR4bUpveUpHTnBGSkV0R2lHaTRWVmh6eGNTY29Ed05pcXJLVFNXSHV6Q1pJanNNMkdGYUNlYUpPbzhpM1FUN3hDMTRGTTIza2tPRFMxMTB0VXJ3WWVoQVNYcUpzX3pPVXZ2cXYxN19PVW5Ic3QtSE00WW5EcHNmWUNzOUNzczdtWlU0SEJYR2s3WHA3OXRDb1FPeUdXeFBEczc4Y0kteWdmQVFPVlo4anRCVjYtUFJBVlBjZ0pmeFE4TEhvbWlGUV9TS2lpSzY5OE9SMlFRckU1cXl0QTNua01wa294VlREajlveFJ5X1Y5ZTh6RFN1QzZ1cDJNYjl3d2RJZGVFRlk0SkZxLWIyNDV6VHZmNE0?oc=5",
       "saved": false
@@ -1443,21 +1443,6 @@
       "timestampLabel": "منذ 750 أيام",
       "createdAt": 1733299200,
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOS0JsQ1VTem1ZWlpWZW12SV9sMzNkc294VnA0enMyYW9zNWduYVQwUmJuTGlHZVpfcW4xNVVqNm1WTHNZRnUwZHk4alhNQVNTNzZUVi0ybERvUF8yRllUUFNoWnNySFQ3QlFzaGtRZXFYU0JnNTMtci1lUGxGendTbDZhVUdiVHpQTjVjaWk2cDR2X0JZeE8tMDdDV09oRHdTS1BxVGdjdXVqYTBJajctN3RlbGhSTFk2ZW9kTTY2RmtnUF9QdDlRNE5saXl5MERmeC1KQUY2UjZVeVF1MnJ2VGJVYkRQOHh2VVVsN2ZoU0NXNEdiXzhLbDRncnpWektWRGNfUDVUeWlRNHlzVFE0QnhCZnd2QlhUX0owWm9nNnRFcHFTR2hLNTJuelFjUWY3WnJPcUJNOVhLSFBH?oc=5",
-      "saved": false
-    },
-    {
-      "id": "gn_ea2ac714c0",
-      "title": "بالصور .. \"الكهل والحثال والهمل\".. مشغولات يدوية يستخدمها أهالى حلايب وشلاتين فى حياتهم اليومية.. الأول إناء من السعف يحلب فيه اللبن.. والحث",
-      "summary": "خبر مرصود عبر اليوم السابع (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "stories",
-      "urgency": "normal",
-      "sourceName": "اليوم السابع",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 3525 أيام",
-      "createdAt": 1493535600,
-      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNMktjTWJMZXF1Vnlra1JRWkJLZk5MUmRJcnk4NHBxYjFTbGI0UzVuT1FjTDE5X2tJVU40RmMydGVTQUdIYUJmZ2tzYkcyeWFPZHF6VGpFOXFqbkhGaEpoYWhUTElSa1hWU0FNV24xMmJ6d2dVbG5YRS1rNVNYbnU4TnA5a211UnV0Q2JySDVWeEJSTVlDejd6dWtBX29uRGtFVC1scEFBVHRpbWhGTXVsUnZyRldMY25yOHRPYVl2U1ppeGl5VFBaVG4xX2J5dGc5Z1oxSndpdkIwbmpnMk9ieERBUksyZ2g3dkJmUVg2NVE3OFJQMlAzSlVnWFExdG9FS3o3NmI2ZkdKd2ZVcXUzUm5tbTFjX3lkNlVoN0Y1ZmlZX2xZRGI1Z052YlRIOHZhZ0xwWW1ET1pzOXUzMWFMeU90UmhuOHR3MjBqWUdJMFd3bzN2Y3FKZW02YmgySWN2Wll1aFRHbWtpNXhZcUVKazBZUjdUREhfRXN5TVNhdm9PZzFkVElwODh6REdHNGl2MWotMExqZzBnYVpQek9WYUhvUEFGQlNWUmx5WnZ3Mlc1ZUtIWVZjWVYtQXNYRWFUQ2VYTk9jb1k5akhOc2ZkVXZWdGxPT1ZrYUhRS284bUNRWFhBNDNDQ3BMdGl3VE1EcFNNck54RlotZmNLVWRoZVBSejJPaUt0OU1rSmQ1NHpaTi1iRm5ZTFkybnRvaks2YlNDcjExcU5rN1ZaZ2VvNjFKN2FrSTNETU9wYjQzNnZLYXhBNjk0RTZuZ1Zkd9IByARBVV95cUxPOHctSTMyd2g2VTl5Y3ZwSlA4Q3lJSFMwQm1hbS1TdDM5cE1HMW9faWpydVN2YW5JY0piSTZDdXd4ZzlhMWhCTVlZaE8wZUxLUW83UFpzRUhMM3VTa205VHo1MmdYd1NMYlF5T0JIQzRGM21wWDB0MTQ0UFFuNHQ0a3FtLWlsc25vX0JTa09qRkhsa21QMFFPcFFTWmdQM3lSR0V5QWhCck1wZ2VpSEtmZG9ob09XQ2xfUHA5cFRRWUxjZV9KbDhOelFLbWJtRGtlSm9rMlJuY2Zkcnlhb2FuMUFGeENYVUpCS1VwdVBhUFplQ1lmYU90N2lOV01SSHBnVjItSTE2TWo3bk1vNE0yVjhsclpkMUdCMnE0MkdkNDB4c2xSWWRPb0F1WFNtbENBUW82Y2tGR3pOWERITlQ4NkgtLUJGZUVaajlpQW41U1picWZ6amxuM2k4Qk02M05ZamRqWjA2eGw3dEkwdTFhQ2wyMWVrWDJNTFpUYVJpdURHekVrZlB1X3FCRGlVRk9tckhiZ3NKZ2xfZGJrOXZsT0plY29XSy1tUk5sdG4tT3dzNHhQSGNjdmU3WDlfN0d6SDUwQlZWXzJNQU0xZDlSRXlHdENhZlV5YkVOdzItdGlWdWJuZVhRRi0wdEFkRkkwRmtVdTJlcjNyRGJLWE5xZVhRdjVIZUpPNVRvN3J5RW52R3dhOER4eTlxcTYzMzZuNkstZTlvZDA2Z1ZpQllnZGF2SUF6NmplUG4ybUJKb0dWV2FER0dEaQ?oc=5",
       "saved": false
     }
   ]
