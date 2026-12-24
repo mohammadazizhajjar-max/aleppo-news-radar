@@ -128,6 +128,11 @@
           <span>قنوات تيليغرام</span>
           <span id="channelsCountBadge" class="px-1.5 py-0.5 rounded-full text-[10px] bg-white/20 text-white">0</span>
         </button>
+        <button id="btnFacebookPages" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition cursor-pointer">
+          <i data-lucide="globe" class="w-4 h-4"></i>
+          <span>صفحات فيسبوك</span>
+          <span id="fbCountBadge" class="px-1.5 py-0.5 rounded-full text-[10px] bg-white/20 text-white">0</span>
+        </button>
         <button id="btnAddNews" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer">
           <i data-lucide="plus" class="w-4 h-4"></i>
           <span>إضافة خبر</span>
@@ -504,6 +509,78 @@
     </div>
   </div>
 
+  <!-- Facebook Pages Quick-Access Modal -->
+  <div id="modalFacebook" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full shadow-xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2">
+          <i data-lucide="globe" class="w-5 h-5 text-indigo-600"></i>
+          <h3 class="font-bold text-base">صفحات فيسبوك المهمة للرصد السريع</h3>
+        </div>
+        <button id="btnCloseFacebook" type="button" aria-label="إغلاق" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 overflow-y-auto custom-scrollbar">
+        <div class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 text-xs text-indigo-900 dark:text-indigo-200 leading-relaxed">
+          أضف هنا روابط صفحات فيسبوك التي تتابعها (بلديات، مديريات، صفحات محلية). افتح أي صفحة بضغطة زر، وعندما تجد منشوراً مهماً انسخه واضغط <strong>«لصق وتحليل خبر»</strong> بجانب اسم الصفحة ليحلّله الموقع ويقترح عليك قالب التصوير وخطة اللقطات فوراً.
+        </div>
+
+        <form id="formAddFbPage" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
+          <div class="sm:col-span-4">
+            <label for="inputFbName" class="block text-xs font-semibold mb-1">اسم الصفحة</label>
+            <input id="inputFbName" type="text" required placeholder="مثال: بلدية مدينة الباب" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="sm:col-span-4">
+            <label for="inputFbUrl" class="block text-xs font-semibold mb-1">رابط صفحة فيسبوك</label>
+            <input id="inputFbUrl" type="url" required placeholder="https://www.facebook.com/..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="sm:col-span-2">
+            <label for="selectFbRegion" class="block text-xs font-semibold mb-1">المنطقة</label>
+            <select id="selectFbRegion" class="w-full px-2 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs">
+              <option value="aleppo">مدينة حلب</option>
+              <option value="al_bab">الباب</option>
+              <option value="manbij">منبج</option>
+              <option value="deir_hafer">دير حافر</option>
+              <option value="jarabulus">جرابلس</option>
+              <option value="maskanah">مسكنة</option>
+              <option value="as_safira">السفيرة</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <button type="submit" class="w-full px-3 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition cursor-pointer">إضافة</button>
+          </div>
+        </form>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span class="text-xs font-semibold text-slate-600 dark:text-slate-300">الصفحات المحفوظة على جهازك:</span>
+            <select id="filterFbRegion" aria-label="تصفية صفحات فيسبوك حسب المنطقة" class="px-2.5 py-1 rounded-lg text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+              <option value="all">جميع المناطق</option>
+              <option value="aleppo">مدينة حلب</option>
+              <option value="al_bab">الباب</option>
+              <option value="manbij">منبج</option>
+              <option value="deir_hafer">دير حافر</option>
+              <option value="jarabulus">جرابلس</option>
+              <option value="maskanah">مسكنة</option>
+              <option value="as_safira">السفيرة</option>
+            </select>
+          </div>
+          <div id="fbPagesList" class="space-y-2 max-h-64 overflow-y-auto custom-scrollbar pl-1"></div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap shrink-0">
+        <button id="btnQuickPasteFb" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-emerald-600 hover:bg-emerald-700 text-white transition cursor-pointer">
+          <i data-lucide="clipboard-paste" class="w-3.5 h-3.5"></i>
+          <span>لصق منشور فيسبوك وتحليله الآن</span>
+        </button>
+        <button id="btnDoneFacebook" type="button" class="px-4 py-2 rounded-xl text-xs font-medium bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-100 cursor-pointer">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 left-5 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-emerald-600 text-white text-xs font-medium shadow-lg">
     <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
@@ -691,6 +768,8 @@
         { id: 'ch_1', handle: 'aleppo_news_example', label: 'مثال: قناة أخبار مدينة حلب', regionId: 'aleppo', enabled: true },
         { id: 'ch_2', handle: 'albab_radar_example', label: 'مثال: قناة أخبار الباب والريف الشرقي', regionId: 'al_bab', enabled: true }
       ],
+      fbPages: [],
+      fbFilterRegion: 'all',
       theme: 'light'
     };
 
@@ -1478,6 +1557,84 @@
       ].join('\n');
     }
 
+    const FB_STORAGE_KEY = 'aleppo_radar_fb_pages_v1';
+
+    function loadSavedFbPages() {
+      try {
+        const raw = localStorage.getItem(FB_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) state.fbPages = parsed;
+        }
+      } catch (e) {}
+    }
+
+    function saveFbPages() {
+      try {
+        localStorage.setItem(FB_STORAGE_KEY, JSON.stringify(state.fbPages));
+      } catch (e) {}
+    }
+
+    function renderFbPagesList() {
+      const list = document.getElementById('fbPagesList');
+      const badge = document.getElementById('fbCountBadge');
+      if (badge) badge.textContent = String(state.fbPages.length);
+      if (!list) return;
+
+      const shown = state.fbFilterRegion === 'all'
+        ? state.fbPages
+        : state.fbPages.filter((p) => p.regionId === state.fbFilterRegion);
+
+      if (shown.length === 0) {
+        list.innerHTML = '<p class="text-xs text-slate-400 text-center py-5 border border-dashed border-slate-200 dark:border-slate-700 rounded-xl">لم تُضف صفحات فيسبوك بعد. الصق رابط أي صفحة في النموذج أعلاه واضغط «إضافة».</p>';
+        return;
+      }
+
+      list.innerHTML = shown.map((pg) => {
+        const regName = (REGIONS[pg.regionId] || REGIONS.aleppo).name;
+        const safeUrl = /^https?:\/\//i.test(pg.url) ? pg.url : ('https://' + pg.url);
+        return `
+          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl border bg-white dark:bg-slate-800/80 border-slate-200 dark:border-slate-700 flex-wrap">
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-bold truncate">${escapeHtml(pg.name)}</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">${escapeHtml(regName)}</span>
+              </div>
+              <p class="text-[11px] text-slate-400 truncate mt-0.5" dir="ltr">${escapeHtml(safeUrl)}</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-medium bg-indigo-600 hover:bg-indigo-700 text-white transition">
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+                <span>فتح</span>
+              </a>
+              <button type="button" data-fb-analyze="${escapeHtml(pg.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-medium bg-emerald-100 hover:bg-emerald-200 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-300 cursor-pointer">
+                <i data-lucide="sparkles" class="w-3 h-3"></i>
+                <span>تحليل خبر</span>
+              </button>
+              <button type="button" data-fb-remove="${escapeHtml(pg.id)}" aria-label="حذف الصفحة" class="p-1.5 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/30 cursor-pointer">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      refreshIcons();
+    }
+
+    function openFacebookModal() {
+      renderFbPagesList();
+      const modal = document.getElementById('modalFacebook');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      refreshIcons();
+    }
+
+    function closeFacebookModal() {
+      const modal = document.getElementById('modalFacebook');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
     function openAgendaModal(itemId) {
       const item = state.items.find((i) => i.id === itemId);
       if (!item) return;
@@ -1743,6 +1900,70 @@
       });
       document.getElementById('modalAgenda').addEventListener('click', (e) => {
         if (e.target.id === 'modalAgenda') closeAgendaModal();
+      });
+
+      // Facebook Pages Modal
+      document.getElementById('btnFacebookPages').addEventListener('click', openFacebookModal);
+      document.getElementById('btnCloseFacebook').addEventListener('click', closeFacebookModal);
+      document.getElementById('btnDoneFacebook').addEventListener('click', closeFacebookModal);
+      document.getElementById('modalFacebook').addEventListener('click', (e) => {
+        if (e.target.id === 'modalFacebook') closeFacebookModal();
+      });
+
+      document.getElementById('filterFbRegion').addEventListener('change', (e) => {
+        state.fbFilterRegion = e.target.value;
+        renderFbPagesList();
+      });
+
+      document.getElementById('formAddFbPage').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('inputFbName').value.trim();
+        let url = document.getElementById('inputFbUrl').value.trim();
+        const regionId = document.getElementById('selectFbRegion').value;
+        if (!name || !url) return;
+        if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+        state.fbPages.unshift({
+          id: 'fb_' + Date.now(),
+          name,
+          url,
+          regionId: REGIONS[regionId] ? regionId : 'aleppo'
+        });
+        saveFbPages();
+        renderFbPagesList();
+        e.target.reset();
+        showToast(`تمت إضافة صفحة "${name}" إلى قائمة فيسبوك`);
+      });
+
+      document.getElementById('fbPagesList').addEventListener('click', (e) => {
+        const removeBtn = e.target.closest('[data-fb-remove]');
+        if (removeBtn) {
+          const id = removeBtn.getAttribute('data-fb-remove');
+          state.fbPages = state.fbPages.filter((p) => p.id !== id);
+          saveFbPages();
+          renderFbPagesList();
+          showToast('تمت إزالة الصفحة');
+          return;
+        }
+        const analyzeBtn = e.target.closest('[data-fb-analyze]');
+        if (analyzeBtn) {
+          const id = analyzeBtn.getAttribute('data-fb-analyze');
+          const pg = state.fbPages.find((p) => p.id === id);
+          closeFacebookModal();
+          openAddNewsModal();
+          if (pg) {
+            const srcInput = document.getElementById('newSource');
+            const regSelect = document.getElementById('newRegion');
+            if (srcInput) srcInput.value = pg.name + ' (فيسبوك)';
+            if (regSelect && REGIONS[pg.regionId]) regSelect.value = pg.regionId;
+          }
+        }
+      });
+
+      document.getElementById('btnQuickPasteFb').addEventListener('click', () => {
+        closeFacebookModal();
+        openAddNewsModal();
+        const srcInput = document.getElementById('newSource');
+        if (srcInput && !srcInput.value) srcInput.value = 'صفحة فيسبوك محلية';
       });
 
       // Telegram Channels Modal
@@ -2020,6 +2241,7 @@
       if (!appInitialized) {
         appInitialized = true;
         loadSavedChannels();
+        loadSavedFbPages();
         initMap();
         setupEventListeners();
         const refreshBtn = document.getElementById('btnRefreshLive');
@@ -2038,6 +2260,7 @@
           });
         }
         renderChannelsList();
+        renderFbPagesList();
         renderAll();
         refreshIcons();
         loadChannelsFromRepo();
