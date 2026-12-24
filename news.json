@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T17:59:38.850648+03:00",
-  "updatedAtLabel": "2026-12-24 17:59",
-  "count": 99,
+  "updatedAt": "2026-12-24T18:07:33.376404+03:00",
+  "updatedAtLabel": "2026-12-24 18:07",
+  "count": 100,
   "items": [
     {
       "id": "tg_MCAG1_173974f26c",
@@ -13,8 +13,9 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 دقيقة",
+      "timestampLabel": "منذ 13 دقيقة",
       "createdAt": 1798124067,
+      "url": "https://t.me/MCAG1/16464",
       "saved": false
     },
     {
@@ -27,8 +28,9 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 42 دقيقة",
+      "timestampLabel": "منذ 50 دقيقة",
       "createdAt": 1798121821,
+      "url": "https://t.me/HalabTodayTV/144326",
       "saved": false
     },
     {
@@ -43,6 +45,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ ساعة",
       "createdAt": 1798118382,
+      "url": "https://t.me/HalabTodayTV/144324",
       "saved": false
     },
     {
@@ -55,8 +58,9 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798117505,
+      "url": "https://t.me/aliqtisadiya/3635",
       "saved": false
     },
     {
@@ -69,8 +73,9 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798117186,
+      "url": "https://t.me/HalabTodayTV/144319",
       "saved": false
     },
     {
@@ -85,6 +90,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798115609,
+      "url": "https://t.me/TelevisionSyria/100671",
       "saved": false
     },
     {
@@ -99,6 +105,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798115477,
+      "url": "https://t.me/jrabluscv/2323",
       "saved": false
     },
     {
@@ -113,6 +120,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798114998,
+      "url": "https://t.me/jrabluscv/2319",
       "saved": false
     },
     {
@@ -127,6 +135,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798112997,
+      "url": "https://t.me/minbij_region/3024",
       "saved": false
     },
     {
@@ -141,6 +150,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798112061,
+      "url": "https://t.me/HalabTodayTV/144316",
       "saved": false
     },
     {
@@ -155,6 +165,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798111906,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVEdiVkdtcHltN1FwR05BVzFwZ0JGOXhGNmdZbkd0bS1XN3BzWGdIZWlzbTllVi03a2s1NC05ak1iMXBrUXdEYkV5Y2Z2M1UyUm1WY0M1ZDdFQTFncTljWjdQQ0JOM3JWZVU1ZG5lNXlvZEpPZjhiaGF0VlROS2IxNGpZV2ZaUmExMmpLS0U2SGU5ZFFjaEZlbGJSUkJvb08wY3dQNkpPSHA3YzJfRmNyVzNRcThwTFpYWmpYYXJMTHdiWlNSbUQxcEF3UmdIZVA3QThjTTlnN1ZtSkdsX3lvRnZZNVNkYjU3SUcwdnBqYk5wLWJNUTBSdUlYc0RVeUtuVTdPbkNSdlFPaC03Q1RhaW5yMElpZDVOTjRuT1dQc2J3Vm9zRWpBTmFNOW16T3JpV3BGT0djdXRpclAtcGcyYmxDblVPdw?oc=5",
       "saved": false
     },
     {
@@ -169,6 +180,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798107154,
+      "url": "https://t.me/HalabTodayTV/144315",
       "saved": false
     },
     {
@@ -183,6 +195,7 @@
       "sourcesCount": 2,
       "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798104223,
+      "url": "https://t.me/MCAG1/16463",
       "saved": false
     },
     {
@@ -197,20 +210,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798103654,
-      "saved": false
-    },
-    {
-      "id": "tg_HalabTodayTV_741fbb649c",
-      "title": "إدارة الحج والعمرة في وزارة الأوقاف تحذّر من الغش والسمسرة وتؤكد قرب إعلان قوائم الأفواج المعتمدة لموسم حج 1448هـ لمتابعة أحدث الأ",
-      "summary": "إدارة الحج والعمرة في وزارة الأوقاف تحذّر من الغش والسمسرة وتؤكد قرب إعلان قوائم الأفواج المعتمدة لموسم حج 1448هـ لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
-      "createdAt": 1798103520,
+      "url": "https://t.me/HalabTodayTV/144314",
       "saved": false
     },
     {
@@ -225,6 +225,7 @@
       "sourcesCount": 3,
       "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798102122,
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOMk9aaGc4UFdpVzhqeUl2a0RLanJMamdfNWx1QkgyclRLelBKUmFaTjd5UzVqVUlPM180elEtSmhCWjZjemhFel9CdGNuZUZfa09ORkpVOGh2VmZBVFVHNFNJRFNndEJFd3Z5cml6THNVRDRhT1ZpSjZDc3Nxc3dRdTUwWmI1M3pJWlh1VEM5Umg4eDNDVm9iSGdqaW5UaUxmNEJITzJ2V0I2UklFTjRPck0zLWZXSUt6QXQzMkdmZ0NZcDhRV2o5MW5BbG5iZ2JnOExxRUtsNzFTWW04RlNLdVZta3Nhb3dwUU8wTXpJRFdabHlFQk5SbVl5enFqOTlPOVZGd3VJSGplSjhnVnlhYU9qZVRNWGVrdTFFTzhwdmRKNnN3cldQeW5JSVRCR2dTOHVWQXY3WFVjb3lYYXNkTjBTOGhXYXF2YnlDUXZjTjFWWkFLRlZCTlJpaWhncXFPSFhwN3h2NXNMLXpsNl9oclhtREpfeDlUdmdNRUdvQXE1OXBXb21vMXl2NVJ1ekYySFc3ZjI3RdIBnANBVV95cUxNNXlDbWFPU2JmVE95VFhURElpU19nbWIxTVczQ2x0eEtTUzhJME9RcTRhYVV1SDFPQnNZcEtFbjBYMXQwQjVVdWVuU2JQUkF5d0hKcUJkeEkwc1ZLQThUTVkwZWxnX2QwUEZib2dlNGFmLWdKUm9LU2VMWDBZQklqRjNqSmcteXgyYWtlWWk0U2diazRMY1htQ3FPOHYtVEttR3Z3dzVJX3lEZkhEdU91ME5sQmRKYzRqUVJ1UkxVdnhPRjN3Y2ZyR1NqM0hFczJORW5nRFhqR2dVb0JsYUdISHkzRlNTWVRsbG1ISnJrVHhELTdoMXlJR25rNjhjYTVZREhOTkRWY0dyTFBFQnVFcUVZN2E1SG5aVmc2RDVnYzRTeEx6N0hXMnhiUmdSYnBHZlJJaUR5NXkwVy1QVWNUa19BS1dxUkxYeTZtQ0tUbWg4YUJVUGpUd0tWTU5GMHVmenRJMWUwT19BdkYzUHBaNC14RU1Nb2FudFFZQnp0OG5vakNNcXlFU2RsTl9PLUZNMHpWZ2w5Q2ROUlJX?oc=5",
       "saved": false
     },
     {
@@ -239,6 +240,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798099703,
+      "url": "https://t.me/derhafer/1684",
       "saved": false
     },
     {
@@ -253,6 +255,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798055824,
+      "url": "https://t.me/jrabluscv/2314",
       "saved": false
     },
     {
@@ -267,6 +270,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798053747,
+      "url": "https://t.me/albaldfm/6941",
       "saved": false
     },
     {
@@ -281,6 +285,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798050836,
+      "url": "https://t.me/RadioAlthawra/33368",
       "saved": false
     },
     {
@@ -295,6 +300,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798043762,
+      "url": "https://t.me/albaldfm/6940",
       "saved": false
     },
     {
@@ -309,6 +315,7 @@
       "sourcesCount": 2,
       "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798043179,
+      "url": "https://t.me/MCAG1/16458",
       "saved": false
     },
     {
@@ -323,6 +330,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798041392,
+      "url": "https://t.me/minbij_region/3019",
       "saved": false
     },
     {
@@ -337,6 +345,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798040840,
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNY19QbzZEVjFtbmFZX1BHc1BVZHllWnU3Nm5JVkVWSXR5Q24wZGxmeldZenRsQk1yeW1PbWtERWpQdWdHSmYxOVkxOEtSbzVHMExaNTA5c1ExVzZHejZSSV9JRTdfRGlJQVdTLWtsOWwwX0VHSXREa2FOdzBvaDJwOWR4bUpveUpHTnBGSkV0R2lHaTRWVmh6eGNTY29Ed05pcXJLVFNXSHV6Q1pJanNNMkdGYUNlYUpPbzhpM1FUN3hDMTRGTTIza2tPRFMxMTB0VXJ3WWVoQVNYcUpzX3pPVXZ2cXYxN19PVW5Ic3QtSE00WW5EcHNmWUNzOUNzczdtWlU0SEJYR2s3WHA3OXRDb1FPeUdXeFBEczc4Y0kteWdmQVFPVlo4anRCVjYtUFJBVlBjZ0pmeFE4TEhvbWlGUV9TS2lpSzY5OE9SMlFRckU1cXl0QTNua01wa294VlREajlveFJ5X1Y5ZTh6RFN1QzZ1cDJNYjl3d2RJZGVFRlk0SkZxLWIyNDV6VHZmNE0?oc=5",
       "saved": false
     },
     {
@@ -349,8 +358,9 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798038368,
+      "url": "https://t.me/derhafer/1675",
       "saved": false
     },
     {
@@ -363,8 +373,9 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798038145,
+      "url": "https://t.me/MCAG1/16454",
       "saved": false
     },
     {
@@ -379,6 +390,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798036201,
+      "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQMmJBd2ZoTE94TjFwdnJ2ZjNOMms2Y3pTanJBVUs0X3gtREtkQkxGUTdYa2x3MkFJWHRjMDBMellQVUdFd3NDWEk1UG5sSGpWb2k4dnR6WFZOa28wWDNwTDZFSVlJNVFBZ3I3bkcwZFVTRWZrNGtMMGxuZnNWeDh0SUZEQlZUU0MwczNXcGxtR2s2N19Vb0FhZ2x3a1gyakJ5LXdGSlBja1JPcG9TbnlBOV9ZMTJpM1hBYTdOVUtuODFZZ1U1MEhpSXFseHpGcW4ydVJWVVY3Rm1pNVBnYTQydVZ5eC1aMXVRTENqY1A5OS1aN0thZVAtczZ6MmNoSjM5aGY5U3M4bHU1dTJUSmljQ2hsb3ZSVGJqai1jeWtBWjhpUmVscFRja1B4cXNOLThqQk9mdnRGakFWOGtoMWw4TktMNlljTGZ4T1FaVjBRTjd3UlJxR2syNmZIeFhodGdNZlJZZUIyMkdlSUZ3OVhUcVViLWw1MHpEcDlORHRLa1BEZVpKNGFaUzczNkkzbXRPOWFRdUplb1ZVRVE0VG9GdkhQeTg1UlNvUWFpYU5NSVVOd3JpRXNubF9pVlM5TEh1T1ZtOUlTbVV6cERRSi13UjlMeE5XczJZZ2hscDdLTm5nZFQzai1VTUtSQ1A5Y2U4aGJZdHBRdDZfOFEwMnZ4QmgwU29QeDF6V1VBT0VJSFJnYjg5UWM2TElfTHlDOWVzTG5sRE9xQ0p1NXB2bXRCcy1xZGFlNnAxUVpNa082Q3BDelpXeTkzVDNoWG5rdmhsZHNaSW9pN3pxT3BhRlJz?oc=5",
       "saved": false
     },
     {
@@ -393,6 +405,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798035527,
+      "url": "https://t.me/albaldfm/6939",
       "saved": false
     },
     {
@@ -407,6 +420,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798035105,
+      "url": "https://t.me/RadioAlthawra/33359",
       "saved": false
     },
     {
@@ -421,6 +435,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798034341,
+      "url": "https://t.me/jrabluscv/2309",
       "saved": false
     },
     {
@@ -435,6 +450,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798031541,
+      "url": "https://t.me/jrabluscv/2306",
       "saved": false
     },
     {
@@ -449,6 +465,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798030637,
+      "url": "https://t.me/albaldfm/6938",
       "saved": false
     },
     {
@@ -463,6 +480,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798027335,
+      "url": "https://t.me/MCAG1/16453",
       "saved": false
     },
     {
@@ -477,6 +495,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798024531,
+      "url": "https://t.me/albaldfm/6937",
       "saved": false
     },
     {
@@ -491,6 +510,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798022462,
+      "url": "https://t.me/albaldfm/6936",
       "saved": false
     },
     {
@@ -505,6 +525,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798019562,
+      "url": "https://t.me/albaldfm/6935",
       "saved": false
     },
     {
@@ -519,6 +540,7 @@
       "sourcesCount": 2,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798016934,
+      "url": "https://t.me/MCAG1/16445",
       "saved": false
     },
     {
@@ -533,6 +555,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1797980928,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM0oxX3BKRkZNTmNxZWJLQ0h3eGhiYWtBTFhQbzczNGJ2OVpkWEFva3V2cjk2RGlHUHRGanU5ZGxuNmlLSTNCenF2cEE1cHFEV1ViWFkzQ2g2NldEdE1MOERnZXkwSkx5eG5Jc0xBWkVYeHczc01NWURFUk5sNjJMMVQxN2lRRW53WThPdWlUR2FKdmREYU1FaVVubVhxcUc2LV9kMVdwWF9ySi1DOHNQT1BVd2ZoX28wRmRqRTFDb3FXaHkzcXdqRjVlS0ZxZlNwZHNtYlBEV0lneTkyb2Vhc0hvWTFNeGpVeTl5R0I1eUgyTk55ZUlxN09Ha3hVVmgxZHc?oc=5",
       "saved": false
     },
     {
@@ -547,6 +570,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1797973939,
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNVzFjR1h0T1RzY3NiWFgxQk5BNi1BTU9pY3pNNWdzMkxULWd3WEJXT2Y4d2FmQmU4UF9BOV9ldjZNQ1Zkd1hkcXcyNWthc3J6Q2tnTExTVVY1ejJURkUzSmFSUm56M21rWENFMGhCU3dtZy1NdF9kOFlqVFVVNndsUDFTbXlKQWtJRkV1Z2RETzBFRE1tcUZRcl9DUzdtS3hwX1dVSEN2MHFFS1BDakJLNFhYcXNiQmNBaFJjZnVqWmJQeU45YU0xdzh3anpPSVZDZ3R0VFA1d2tRRXktWHVBbERmMC1VNmtVSHNObkJtaWJ0ZjQxdUlNcEFOX0lhUG9RWldXSGJlVlBLTzItSVpuM0c2SnJWVTAtMi1Yd3N5eWd4Mzl3OVJNdmZKbmxtSHZoMXRpQ2V5c0MtbHRHMHNFSjFJcVNvU3ZKbW5YX0R3VmdRQjdyZzhGR1JWeEdoQm5NM18wRE5TWHRvay03RWdjT1VEYTlXeEcwM3JOUVl0eHJkOENJVVRwckZBYzFpVjdaZmhHeTJyN0Y1Q3hZTURoOFhobzNORGVrallmU2ZkUU1ZRWJwbG52TWh1TTVKUGdWNDdlQkJlMDFEZlQ4R0tLNGtteUQwTmg1aWp2TEtwVWs1aVRuRXZZb2JDMA?oc=5",
       "saved": false
     },
     {
@@ -561,6 +585,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1797964695,
+      "url": "https://t.me/albaldfm/6926",
       "saved": false
     },
     {
@@ -575,6 +600,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ يوم",
       "createdAt": 1797963406,
+      "url": "https://t.me/albaldfm/6925",
       "saved": false
     },
     {
@@ -589,6 +615,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797950756,
+      "url": "https://t.me/jrabluscv/2299",
       "saved": false
     },
     {
@@ -603,6 +630,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797943002,
+      "url": "https://t.me/AleppoGov1/15638",
       "saved": false
     },
     {
@@ -617,6 +645,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797940976,
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUFRnSjV6Nzk3SzR0RXROQzFidFBhUmRfbU1RZEtqT3pZTFF5b2wzUHRFUkJTRE8wdURyaU1FdzZGX0N3VnEwc1ozbm5feWZRbkg3aXNfUVpwSzhHYXI2RWVibmZneVBwdFZtMWF0QXBPak9qdHNvOHBtemVUNElER1d4SjlvZ2lFNzBxZ1h6OUpYbXlBZnlCdFBKcHUwU3BpY3VMc19BaHFZOFhQUzAtVEJFNHFNM1BGWW9TSjVldnJhVERxLVA0al9uOW85VEFfam5UTkNiQk82enJjc2VpRVdJZmxaOEItWUd0UldycFJGazJ4ZC1WY0I4MTItT0hfcVVUeHZrWUVXZTFIRXcxRjI3RkhDYmo3djdRMXluWms3LTdnOXhkQUpFRWVicEt2cUk4aWx5Qy1IdG8wZ2NsUUtzc3AwUWl2VHVN?oc=5",
       "saved": false
     },
     {
@@ -631,6 +660,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797938034,
+      "url": "https://t.me/AleppoGov1/15630",
       "saved": false
     },
     {
@@ -645,6 +675,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797899580,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3JyV3JyeWdrVXZUS2dvMUdkbGxvZ3ZwMlhHUng1X0MzTDBxSXZ1VGtBRnBMaE42c3NxaTlNb3JNaFJER2RlTXR3aWFIaC14UG1NZVZwSmQ5Y2ItWTQwbFF3OHhuYnhETThiVkd2N1E4eFYzdnFIRXRKbWNCU09KRWtWQUstbkFXcGlsZmpzWk1fODhTblhDMi1VcWNwSzZVV0RwM3Y1QkNEcUpMd2VKOThpQTJnblVfVWV0bWhpbmxhYzRsNmhZ?oc=5",
       "saved": false
     },
     {
@@ -659,6 +690,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797880248,
+      "url": "https://t.me/AlbabRmedia/6961",
       "saved": false
     },
     {
@@ -673,6 +705,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797878810,
+      "url": "https://t.me/minbij_region/3018",
       "saved": false
     },
     {
@@ -687,6 +720,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797870164,
+      "url": "https://t.me/derhafer/1671",
       "saved": false
     },
     {
@@ -701,6 +735,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797867160,
+      "url": "https://t.me/AlbabRmedia/6960",
       "saved": false
     },
     {
@@ -715,6 +750,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797866730,
+      "url": "https://t.me/minbij_region/3017",
       "saved": false
     },
     {
@@ -729,6 +765,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797861974,
+      "url": "https://t.me/AlbabRmedia/6959",
       "saved": false
     },
     {
@@ -743,6 +780,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797847497,
+      "url": "https://t.me/AlbabRmedia/6958",
       "saved": false
     },
     {
@@ -757,6 +795,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797837086,
+      "url": "https://t.me/derhafer/1668",
       "saved": false
     },
     {
@@ -771,6 +810,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797797248,
+      "url": "https://t.me/AlbabRmedia/6957",
       "saved": false
     },
     {
@@ -785,6 +825,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797793215,
+      "url": "https://t.me/minbij_region/3012",
       "saved": false
     },
     {
@@ -799,6 +840,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797780508,
+      "url": "https://t.me/minbij_region/3011",
       "saved": false
     },
     {
@@ -813,6 +855,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797780481,
+      "url": "https://t.me/minbij_region/3010",
       "saved": false
     },
     {
@@ -827,6 +870,7 @@
       "sourcesCount": 2,
       "timestampLabel": "منذ 4 أيام",
       "createdAt": 1797706831,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSVVoeGlhNkItRXZSQ1VLbDNMWGE4VEt0SUthclhKczJhd3BMQ2N6dUw0NWJESzBuR1FXcjZnMkozRWhNRHpqSU5ib1NNOFlrTy1wLUJobXUzamt0emZWYnpnVzhSdE9vWk5oS3p4OEItblBZd3QwaExVVERiQXU0d2dreTRIZHZQVExzYkNIOVJMbVFsZ2xzLTA1WmdFc1JsQjREdmxsS2RKTFBuZllnR3NpUUJraVQ0ZGVsRmFZZmtwNVJDejlYUWZhUXpWUTVUSGYyN0FISFRtWHRGLVc2b1hYRnJQQmlQckZ3enY4UENRdkRLc1piZ3IwWDVDOXlQUjB2UHVwMGUzN1lDSjF6bzZlRmJzM2VOdkY5WlM2OGJ5ekg3UjByem5KZWlXYUNmRGxrTmgxa2VhT1paZmZhVjhGYjNjQQ?oc=5",
       "saved": false
     },
     {
@@ -841,6 +885,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 5 أيام",
       "createdAt": 1797673363,
+      "url": "https://t.me/derhafer/1663",
       "saved": false
     },
     {
@@ -855,20 +900,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 5 أيام",
       "createdAt": 1797625383,
-      "saved": false
-    },
-    {
-      "id": "gn_98a882d240",
-      "title": "تستفيد منه 60 قرية..هيئة إغاثية تجهّز مجففاً للذرة في منطقة السفيرة شرقي حلب",
-      "summary": "خبر مرصود عبر صحيفة الوطن السورية (حلب وريفها).",
-      "regionId": "as_safira",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "صحيفة الوطن السورية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 6 أيام",
-      "createdAt": 1797537599,
+      "url": "https://t.me/AlbabRmedia/6956",
       "saved": false
     },
     {
@@ -883,6 +915,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 6 أيام",
       "createdAt": 1797533132,
+      "url": "https://t.me/AlbabRmedia/6955",
       "saved": false
     },
     {
@@ -897,6 +930,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 6 أيام",
       "createdAt": 1797528480,
+      "url": "https://t.me/AlbabRmedia/6954",
       "saved": false
     },
     {
@@ -911,6 +945,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 6 أيام",
       "createdAt": 1797522452,
+      "url": "https://t.me/AlbabRmedia/6953",
       "saved": false
     },
     {
@@ -925,6 +960,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 7 أيام",
       "createdAt": 1797513819,
+      "url": "https://t.me/AlbabRmedia/6952",
       "saved": false
     },
     {
@@ -939,6 +975,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 8 أيام",
       "createdAt": 1797409116,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yME93cmU1V28xek14UXhmaTEwTkw4OU92MEJjbXZNMFFzbGttODJzQjJTb05oYzdQd01zT2syclBYNWphbjYzaUl6bVo?oc=5",
       "saved": false
     },
     {
@@ -953,6 +990,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 11 أيام",
       "createdAt": 1797148800,
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPUnh5amN5N2ltM3MtSVJHZVNRNUU5WHlsSGlnMU1UdEdHX2V6TmljcXE5NnhsYjFjR3M1a3ZyZXNKNzVQZERsQWcwR1FGVkN4ZWdYOFBsSUxlUDRKZ2pkT1AzbmVESWdYb3lFRUhnVmxnRzd4S3UtTEc3YmE2WHpMT2x4c2FheldxcElqcVl1bnB1YU9aeElxRHBaR1BxMUxjTUVDdDZhU1F6NXp4VVhtekU5Z21EVU9DRFZTMVViUVd1SlhsRnNwUFk4ZFdhRVZPTDVZZGhEemtQUHlPZmp0ZEUwRHgzajBZU19TZ3FJcFVxWjhtcGFxM3p5LXBCX0s2LVJOVnlOdjZZc0lvTnhTYjd0UWNFTFhRUjFxOHBkLXpZYWJUUXRUbnVIcnpteS1Gem1HTEwyMlhzRDVpTTZvTWRVOEZZZGNSYm5HLWgtZXE2REotUjllX0lzVHd2TTVvRTZJZWFLWTJnbHFJSzJPbzNJRTNpOWJQTHBB0gGAA0FVX3lxTE1iOHotZFNWYnpURngyZ2xjYTF5RFZ2RXV5Q1RQZXpHUF9sSDgtTFlmWHJyOWotUVFBNDROc0hkT3RTVlpOT2NLODJ1eE5zeWE0MTBVbTRTWEFyMlJBbjRQeUhzNmdKQ1lfQVZnLWNmUG1GbVRlRWVtUVB4MWhrRVNIb1FwU3R3OE5qLXJNZFFLNG44U1lPS1NDVXZtbVhucTdib1U4RHBPM1JwRzdPRnRENnpKSHU2M0RGN2hwMFlGeHBPeUZNTVhSUDlfWTNaQVdYY1poYTQ1Z1dtWkg4RTFZcHRwNmlVSlIyZURCNU5MN05BVzNCd0RLS3pxWWJiYUI4b3NQMktXUE4zb2k5VUhldUo5b3lNc25NZjNqWEJ5S2FrcU5LUThkNU5jV0Q2aGh4d1Z1U0Z3d09RN0RFbUl0UHRpc2p0SUZDSV82MC1GemppTE0ybl9QcmhIcGZndXdpOTNweWs0TEFIZ3FPdjVfM2VNUnh0OGVmS1EtcjZXWA?oc=5",
       "saved": false
     },
     {
@@ -967,6 +1005,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 11 أيام",
       "createdAt": 1797148800,
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNY21aaHQ5eGo1S2MtRndCRDc2QlNQT2VuVGJUT04xRUhSUFhuTmhjZG1oSTM4bjVrYTJURDFRNE8tLVJrZVMza2NlUm9lc0RyUmE0R29pd0NuOFJlbTVkUzZrMmFQM0lzekZ2STNHSHVVU1k4ZGN2MGJwaElBMFE4Q3U2SWprbXZpT2RMalBvcFdJUGNHTS1JZXVpVmNwbGVvMm1lUjFsZlRRR0FER0RqcmEzUWMwb25UM1ZNLWNhM0VLZHBqTzVFTGlpOWFpLXlfREd3QjhVZXc5MnF6LVVUVHFEdHJQcWdhLUpUU1lVX2JWU1ZHbXNmSmswVTNFc215dS1OQmF0TndmN1VpVDBEQ21RY2tuMDVsaS1yamlfS0NaV0JESTZnS2hDNDZmOVZSbXdRRzBRN0RjQlpBdU5lY0xmZmhEYndpTktZajVCNXBURlRJczhzTWZmTGFKa0RtMmFpN3hmcktiQk55ak0yR2k1TktFblhpci1aNlBHOG9SUFRVVmE3TWZPOURrSS1WNEEtWFBkT251ckpHUkZyWDhobHA2elQ3eTM2VHlaTUV4UXktZ2VPMjBQTV9ONkhCb044RHYtZUVlUy1TaE5DOWw1eEM0LXlVZm1YWDVEYXpsTUplbURTS1VCWkNkVHlKT3k0LXdhWHhRWU9PVFNPMA?oc=5",
       "saved": false
     },
     {
@@ -981,6 +1020,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 11 أيام",
       "createdAt": 1797112072,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vdWNQQTBVb0s1dVU4eHhRSWN0cTEyWER3WTlTYThBd0pzbktPREc0OWZtZEJQVUJ1Rk9zdF96dmNUUG5SV0JnZFBNY0NqX2t6TVFn?oc=5",
       "saved": false
     },
     {
@@ -995,6 +1035,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 17 أيام",
       "createdAt": 1796630400,
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQcjFlUHlTVllCX25nRXItOFVhVFNJcWNkWWRoZFdxTk9id0FHMGY2OF9Dbm1LdDZuWE5vYm9QYjR4OUdabTZUMGlNa2t3aS1LZ2xpdmlaMjVqcnp3aU9Ud0VoZktXbndfWGtYMXJpd2gtdnFHejBWd00xVmRRZzJzWG4ydnF5UG4yVF8tbEk3V0xiWENmMVNoczFneFdvenl5RFE1SFF3T2hrMWM4cVh1RUJGVkFOaFdMMWpScm9tMUpnelZ4TnVzNUVHLUtGTFV1SWZ0dk5vVldUejY5Z3JNdXVNUG1EYlpoVDFMcmN2RXpmNkxoTVZ5RlNvbkk5MUk2cU5WU0xQYWE5N2dyM1gxWlQ4VmJTTGNWcXhKZFZ0cnYyaGJ2Yi1pcGRLNWFjb2M4bFBVU3ZYSGhzSW9SUVFtcjdTeUw?oc=5",
       "saved": false
     },
     {
@@ -1009,6 +1050,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 18 أيام",
       "createdAt": 1796567447,
+      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPZ0puZWR1bEJOTF9WYzQxZHZqbDU5NkhYR3hJcnJDR0doRWRGaDhNMnc3b0QweU0xd1hFZkRTUWJyVklNeG1qdjBfSmd6b1lhWmhCQlRudUpYUUx5Y3dBSjFJaDdPR0tqTVQ4VHVpcXZzbkgwU2RDWFBqT2x1a0x0RDV4ZU5OMzBMZDhmUU5LQVJsMk55M0trQ0JNYmVCeDd1OV9XUEZRT3F1SFNWT2hBOGhXcWcwOFhYZzFPY1pQUmE1ZHBHRG5EbFpMcEVXdzJtRXpXR01BRTZSc3lPS3dlZVUtMW8wdGRtTE9IelJCUTBXZUxUeWhQSE5pbUdXZGZEZmQtMk41OUQzVVQwc2FHU0huWlJhUjBISFhoTEtwOTFHZmp5Qk0ySGFUQU9md1RFM0lnWGg4ajR0allJQ3RkTTJkTUlqcGQzSG1zTlFRcHQ4Zmo3UDEwajJBZ3d1aEp2SDV3MlYydXdud0lmdmVyWkxuUFJNc2pUY1RqMEtDQkR0SFhvOW9NS3Y5TlFIWmpaTC1LVWFYMHZJSlVpdGdGd1FrcHRyTGRiRm45ZHB2ZC1LdkhsTlk5azQzNVdjODZCVENQLWJEY3NyTldJbkFtM2o2SVo3UXlBNm5hTms1VEFTRDdGZnQ2M01qUVdvQ1djZHU0X0JLM1lYSVBtMUktdHMwMHY5RnZaRW5mVDV2aXhiOGRJek1fQmJRaWlVYnFSYXlLM2FrZnE4R3U3QU5PNEFMMXo?oc=5",
       "saved": false
     },
     {
@@ -1023,6 +1065,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 22 أيام",
       "createdAt": 1796198400,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQeGNXUm41MnBMXzVRQkFXTkdFQjNhd3JNSEhxdThVN0RVRHA0VTBrT0duaUZtVzdxS2ZjajR5b3JKenQ5WHRLNHU1NC1TUThtTEZneGl0ZmJRMGZCbnA5MXF2UTZyNHFwTHhZUXpuZDFpamFISnZZVi1Fb0t2SHBHWVRXTjhyQlJVWDFUWDZPZUItR3pSWlRIbXFpMHkxRFEtTS1MOUR1bERTODhxUDFOU3pqb3JjTXZOZXUxZmRsR2E3bi0xZVBtbURGbVU3cXd0UkxPOEd6R295MTU5Rk9mcHlweUYzTkJYSDdEUmcxUHhORktaOW9SbHQyZ01jMVJHVWpsdmUzM0ZFaGlEQU9COGhfV3dkZkNiNUhfblBrOHVobl9qOXg1U3I0MXU3RDJpZ0FERk9EX25yakt5UDAxck9jTVJ3Zw?oc=5",
       "saved": false
     },
     {
@@ -1037,6 +1080,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 28 أيام",
       "createdAt": 1795680000,
+      "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxNZEdjZTN1TWF0NWZ0VlZMS3piQjhBa25LZEI1SUpyVnNFaGU5Q2Q3R3VWQW1QVzd6ZTRBMjBjWXQybmhLTUNFVWl5NGlKYzJGTm1QUXBRZmVtTHdzREdKWUJ3a1Z2anZjdlBrcUVScDNsTVBJdk5WYmNsOG5ibi1HSG9neWlGZzNhb1Y4cGU5WU1ZN3NWRVNubDNkN2ozU0tVRS1FZkRIVG5iS0p4aUFEOHhoTFVYeDgwYlhnekpsNnZ2cFFfVU1sUkl6THE4QXp6TVZOYkQwWUl3OEEwNjRkMmFmT05STDVZRlJVS3ZoTnhETG4tdGl5ZTVoVVdXUXBrY0pVOVZxLWVtNm5fcGh3Y0h6Y0lXS3RkU2laTHlLMlE5VU9XYTU5YUdDeXR5Y0JDMGZ5ZDZVWm1QRW9CS2R2MG8tNmpjVUcwbHF0VXhQWGpHZTgySGxCaGpKMm1YWGZMbkt4emppdnBnTGhJbW52WlJRVTNfUEJFNkxCb2ItdU1URDNQWFFqV0p0ejd2NWZvSWFwRUthb1VNS1RUbXEzUGhFZE9RWWthR1ZjRTNENlVocDV0bVExUWRjWl9MZ1B5ckVBMkl6WnRoNTVWUnV4WXFSSWRJOWozUVd0WkNTV1VvQzhCUDVJamZSSUo2ZlN3azRWc0RhOEFVNWswLW5pNlp5SHRnRHlYVFk3QzZFTTF1Z1gtUlBjUVdkR0dFY2hWZFBzZ3FPczEtdmpCX1pTWjJUYjRYeGMzN0RNdjgtbzFpQTc1b2dVQVh5aW5WdzRWaE9iVy10ZkxFVDJjajdzc2hVZzl6LTI1S1pUazlBWlBtYjRxaWU4STROb2ZkSDJ4YXNuV0I3ZFZBZzNuOUJwRk9zRHVrM2NJbUp1ZlNCUFc4TE5DU1dWYmRhSVROODd1WXpidmF0blNKNGoydGFlY042SG92NWlCaUtNMlJvQWZXbktKaTl4elA4Z3pVM1J4QzRwNnl3Q0xSQXAzMmJidDZ2N2F3VDhWMGdfZU01WGY?oc=5",
       "saved": false
     },
     {
@@ -1051,6 +1095,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 39 أيام",
       "createdAt": 1794729600,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZE5saTl4NU1UbzFJck9lby1yMUpFcm1fVl9xNkF3d0xxX09pVFpYTzMwTWJwYm5ZS0Z3bGFjX0FoNFNJZWZvUTRXc21CcVJCU0dCQ0NUSGtHWkF4WjVmdi1Ka0dFanBvMnBIcmlRLWhydUxFZTFKTjM1U0RwdGExS2NoRGlSN1NXaUN3NVhIMDFPd0hMUEpMM2wxcktmYUhBUjZZUjVaTjEwX0EwYkstdDFDMF9sckcxdW5neTFpRDIyRlRUV0ctMTVEU3Jrc005RmxGUHJpUEVveFJ4RXFhZjJzUDcyVFI1VzZEZExWWGtZcHVnTzRERm0wMVM3bnE3S1FmMWcxTVMtM1ZwN19fMkxuZXlnbnU5eXFCcldmd1EwbzYzWUlrSjBUNXVud09aSnBSY1BBN09OTkhsTFJxOGdlcG5VUQ?oc=5",
       "saved": false
     },
     {
@@ -1065,6 +1110,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 40 أيام",
       "createdAt": 1794665597,
+      "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxPcGQ2SkFhcGRHdDhPZGc0amxaVkk0YWE2T0FTdkx2Z2JUWjBKUnlrZmlaelVKRXlvbnZyaXNnYjhDY1FHc1BIcFRGSWdxRHFRNjlIX25YYmZ2M3hnUEh0dG5RWWI3bVVkUFR2ZDBnZlp6VmxWdjNBd3g5ajB1X2J6RUlZaHBIbE1lLXhQWVA5eEFhbWFFNlZHdFMySGM2a3JNQ0RxclBrWXJPZGgxcHZWNlNwVXNOWkxPdU54cVhKSXZqT0EzS1B2VGpydjM3cEhScWhEQndaRUMyZTJ0VjlpSTE4bmVJRnBJUDFoTktxdTUtT1EwWlMxWjBiM0RsOFhMLTMzMGd3OGZOQUFoa2M0QnU1RHlFNHctbzhYWUZNaFNVckhTNndjOHJSelVrenRmZUJlQ0M1cktxSm44bVJFVklwTmZibVZUUmRwbnBDWlV4ZWRzaVlUSUZ5d1dsR3BKS29PVGxlaG9rb1VRWHNlSlNNbUp4SjZGUGZ4UGZkUllJamVjX1ZZMFgwTGh5MW1MMVYtNVN1MmxHUDlpYkNpbVZNdXkzMndRTDZieGtQbW8wQlB2VE5QdXRMVVVGOXZUNFZJWTB3Y2M2d3ZmQVZDUVNVSlh2VllSSTNzcTBsdHNrWkJDNk92ODFnVTJsSlhwODItYXBmNzZCZk1PYkNMaWR2TTVNb2xPSWU3V21LUVBWUTJ3eG4tUENlaWtmWndEaFJoX2daYnBuVG5nTFNvRlB4elhacE5Pay03ZlAyb25EaFdJcEtqbHpmVGt1bXB6bVJBeGRpMFJoYk15MFFlNG1FTTJIUjhpQWZiNHpOYXlxbVRoMExIVjZZd3pnVTFhM0V1Ul95c2pDTUVqM3Jkc2ZwczNyREQ3MzJ3TTN5RkI0cXVxUWltV1ZWT09DMHlkeHNZVkdPUFpSYTQ?oc=5",
       "saved": false
     },
     {
@@ -1079,6 +1125,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 40 أيام",
       "createdAt": 1794643200,
+      "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNeVE3RUFaY01od1lWM2RaWjJEc01TX00zNDhERW1TWWhEV0diTVllaFNOb0Q5RFNFcFlrN2cxd0tLT2hXVS1LajRSVV8tZkNqd1NHQ3FrVmQ3bVV2VkE0eDNTejhhMDR1aVlSbzM3bkk0OTN0akhHbEFkTmJnNVM2Z25Hb0JIbVdfaFREY3pLMGMya3JaSU1SWjROWEladUdyTmZsWDNWeGxCWDJocnVuSFhjaGl4bWNMeDMtRXktYzRtS2RhNmtqc2RYeFhoeWZEcDNZQU9XNkF6NnlaNmdkcHBLRFFGUGI1bjNacUY2cHl6SnZxelI2cnAzZEJGVWRaN0R5cGE5ZjNPQktPdzB2VkJ3VXZBV0I1c0lORldnVThHSm13a3JXbFRZWnBaSzNMVjBCTnNvLVBVaVV0OFJPWFAyeE5ZdG9WdlpoVV9WSnRfM3BIMmF2RkZBMWZkNS1DeXluWkNUNnoxTkpRYXd3el9NTFBHQ0N2V0h1YVBwc0JWNHNvZzBld1lPQTc0U2Z4ZDlMaFB6a21Edkw4RnhRaFFEZVNzRXoxSW9qbHNfWlZFNHk1WVpaV1BUa2xHMHRjSE8ycV9yV1k2OUJLb3dNWmJXTl8xR3NvUS1KV2Vzbzh0TkYybTBoV3E2dFlHSlBSTVQ2ZVhXRWY2MThTWDlXYy1TREZyNjNtekhFSGlTaFJzNjNoMjlPdVdkR1hubVRLS3NOeV90eWNVMl8wbGV3eEZxT1M1cDVuOWZhVmNHOFVJZTVLb2VleUJaR0FlLWxCVW5pUVFDWDR4b25zQVdFMjZIRGlLY2k4TExhNUt2UEx0M2d2Y3M4WEVjZUpRU0o1Qjhvd1JOT1hmNVJRbERCQXFCTnJ1ZkZSaFFITWQ4UW9saWR5Y01aXzFpeUdrdmRPakZj?oc=5",
       "saved": false
     },
     {
@@ -1093,6 +1140,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 44 أيام",
       "createdAt": 1794297600,
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNbmtjaUdnSDZjZU9pVnVkYm8wQnJibkRuLTRwRFhkbDRBR0otMFVmbXU3eFZtYktxdGp0OXBTT1RxTmRIc0Vva0NabWN3cmttalJid2VPRkw0Nm5FX015Z05tcHN5bmlmUTRscE1CVGZiVWN2RTF5OGFPY1J6Wnl5TDdGZXBNU2xqWEVacGhTMGI2Y25oM2NGcmNzbE1iai1UMURqcHZLZlppWHdyZVlpSWowN0hFWm1LLVdHQUZwcm9ETVBoSmI1WExIYzB4elF6MU43eUI5dW5IYVgtSkZ1SEZ5Q0c3NVBuZmZONExuaUFVelJjMUJuWFdXenlCVHhZLWhkSjdpWnVMUTRKQTR0ZXRHNU5tMnlEUmFVMWlDdHNnTWFwNjRKSXZLZ0lhUUQxdnhuOWt0Xy1wcXJyZnp3bXN6ZFoza2VnZkRFR3VyUVBVNll0ZFQ0UDZvT2VXVXc0bkkyZUV4cGN0NVFMNnpPT2xPQnBsR1J5cGE2SzdxYldZMl90SDdCR1pid1lTM1k0N3JZdF9wSWt6YjhVbjgzUWo1V3p0RmV5RExHMmUzMUdsVENBX3JpdHRidmlfOUNUV09XWHZNWFdGeHZKX09rbnBPY21LdTZ4VUN6V2hB0gHjA0FVX3lxTE5NSXZxU2luMTF5QTRCYzZGX2RVWlZRWlk5ZTRUc1pvbWtIUmVkZEZIZHZTLTV2TmkyNl9mYTFYUFpZMzhweFlXN25ZbHA0WXdNMGg4emFaZ1BEd3RGWlVHZFJhMWw5Rnd0RFloWmx0UGo1dXZJb1h1TVZhWUpoeDZfMmhpRHp1ck1VUXlmSFhfT3p5RzQ2N0psNHNiVGczREZ0cmRFVU9mc0RSZFJKRUx2Mk9SYXg3OHVMTmlhbnhiRmxUcnp4OTJFR0NIY3VmUFo2RGR4NFp5cDd0TmtxT3pkQTczNlJvSXptRU1ZT3FHNDJmd2VYbC12NzJndlM1YzVZak9FOW9JSlVzd3B1UmE5OGxZU3BrSEFlMnItRTIxUk9TYXlhb3ltMGZUUklTUnJYOUZ0SXp6c1BiNU1QUW5idWNIQWtTY0M1bHZETWxDM01SUHViZk5MUU5xZ3liYlRKaDV2SlBGaWRsTk1jLXRXVGZhZzRqckhQejlPdXZEQ0JMX0U2aHNxY0cyV1didjJnOVMxMWpQSzZPYld1NGNXd1VLemZGZURIZkYtdmpIZHYtWDRNZDlOQkxFYmNQbUUzNDN4c1BwWW93SFVJZ2RLcDlhRVkzU0RZa1VZMnJjR2Nsaw?oc=5",
       "saved": false
     },
     {
@@ -1107,6 +1155,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 45 أيام",
       "createdAt": 1794211200,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNZm5GYllEV1FfU2xValNSWlhtcFZWYjlVQlRRVXNycUFSQWxWOU1ZZlcybVFONFBBQzRRV3Noem0xWk5YSDFJTjg3VnUzd3VIejMzTGMyRVVQNEkwYVV4TElpNi1rbkc2WE55bUtHMi1NVnBGRVJtbktzdV9JbkhPSWdaSnJTUU5fSUQ1SjdRbGFmaVduYkhMQlM3ZGRzaUVzaFYyZk5DNDFycjJrMWYyS0Yyakk2Wlgxem13TjZITERENl8zMGo5b3ZNOUU3dE9vUzZLQmI0ZzBlNTNNVFpHWGVMdFQ1SWlYWTZ1eHBGUy0xaUNhX0p2UlZ5UUVnUm9PS0hfWm1aTUxxQy1XV01JZE9mcDVLY3ZGZVV3MVpZbXFXb2FOM2xkaUpZNi1jMkdVSFVSN2JEdF94eDBWMFh3THcxcGRIZw?oc=5",
       "saved": false
     },
     {
@@ -1121,6 +1170,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 48 أيام",
       "createdAt": 1793952000,
+      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxQdmxjRElNaE56TG5zQVZJV1E5RV9FSWtVSEZtQ1ZmMmw4eWU4cW5wTmtvb2ZiVFZvN0QteElvV2MyYnZwYVpmVlBpMkpjZ1VYYlkyZENMUExJeTA2RllHcF9NSDhWS3k3R0s2VnRGNUx6aW8tdmpjVzhhcEozbm9sYmhyZG5PLURRVGdkWFFreVV6NlZITXVzRWtkRFJJR1N5NFZaSHUyRUl3c2tFMnVGdjZTdE1ZZUJZcE5BRkVrX3MxZW9PNmJFOFMtYTRlSThMZTFzOTZRUXN0Y2ZxUGJYSjRLaElObkRnOTIySHdJQ1BYbnJlWnJiRUNxQjBEcVZ4Q1EyYkFiaEFWWkk4M2FkLUc0R2wyVkhFbWJLQUEyNWZENG1EckxzbmtpTDIzYzRpdkZDdW1YbW5oTTZvSU5lSlBwMFRMelhHWS1jb2c0Wk5iamoyTlc4QzQ2Mk53aHlUS1lnbTNaRlA3QXFjUU1Lc0UyNFc5YmRJazJhWWVRbHQ0Yy13WjhqRGxsY0ZxSkdBUjZOZGlNQ2FIenBONFlkVnd2LTNYRWJudHI4SnE1Z1hvY1QyV3J5bkNqWFpjYXBKYmFTdmhPT0NoZHVZYzEwMDJQbC1GTDF1akU3N0pYZFBoZEYyejg3Z3RRaWc2eWMza0k4ekRMVW1kSFQ1ZDF4ZEpFUlJFZE9OcVRoS0RxUUxMV1R3VVVEMkF4NHpIclJ5SW82Wk8wX3NrRWYwR2lVaHpyVXR3R1F4LThv?oc=5",
       "saved": false
     },
     {
@@ -1135,6 +1185,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 52 أيام",
       "createdAt": 1793606400,
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FdWFFNEhheUpDOXRQT0dXZU1OLURxTUt3OVVHUG41X2JzNzhldEExQURpMGZkMGk0V0VFVXZEcDlfdHJaaWhrcjVPUGg?oc=5",
       "saved": false
     },
     {
@@ -1149,6 +1200,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 59 أيام",
       "createdAt": 1792998000,
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQRXVWdU84YzdLU29BVmhVZXhNSUdlbnNTaU91d0hxbUE1MmwwTC04MnhGb3RFRmszd1R1bHluSU80ZkFIU19BLVVfMWc3aTF3NGM4RkxzRTJlUzVfTVhZbFN5UkZMdngzOXBrcm44emtKcE85SEIzQmhjM0NlaDhlUUVRMmhHenZoV1dUYm1VS0U0M2VLRHIzbTZnZ1FiZ1VsdHBjbWRocFhWNUxBQ0dtbHpYVWNyRTJWTXFoY3VYYVBaY0dnT1hQdXNrRTdmYXJKRTBvUktzdVNhX2FFZGtYWFU3ZG5qejVPcU56YVlsY184MVlsckNLSE4tVHZmMFZObV9uMjNQR0ZrblFaaEdSY2EzTmlkeVFpV1hpR0NaMkpOaThCWlo1SmVJQldLZmNfTGRfdUt3LXk?oc=5",
       "saved": false
     },
     {
@@ -1163,6 +1215,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 67 أيام",
       "createdAt": 1792306800,
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51ZVgtY3ViN0JZRFpGSVJOb3ZMaTlhQ1BXcWV4RlZtU3BLLWlETGozT0NJREM0TGFOWkFiaHBTaV9CM2RvcUlQZ3RB?oc=5",
       "saved": false
     },
     {
@@ -1177,6 +1230,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 75 أيام",
       "createdAt": 1791615600,
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTEVpOWFiSnVkeVl0d3NGbnlTdU9OQnNxaVQyT05iUW1acXJwdnowMDJIcWttQWNJNTVyVU4xWjRBVlh3Znh4T01EMTlPNWoxYTdCcDdqb2pNbVBJV0R0OElnZVl3YUY2UDd6VXFMelB6eXFHazJYSXowRklmM2YwTmF3SXdPQkNoYVFGay1vZk5ZTjZhOTUyU2xlSlZTTmlfYlJwZzE5a2FfYXRwTWl0amJzcEJYU0xtUHhoY3ZfNVRLdWxKeFItRHdBVkVtQkZ6c19XWnJ2T1o3T1FSUXJfZGlodmtMZnJFOHZ4ek1BYkhGWDJYcVpTakNLUW5xWElKdlVBUDJtMVBDVlFaNVpDT1lsdjBhd2d2ZmdMTUdyOFFwWE93RHc0cHhzNVRtQXBHRkNXdw?oc=5",
       "saved": false
     },
     {
@@ -1191,20 +1245,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 81 أيام",
       "createdAt": 1791097200,
-      "saved": false
-    },
-    {
-      "id": "gn_81465cf5d9",
-      "title": "خمسة قتلى إثر خلاف عائلي في دير حافر بريف حلب",
-      "summary": "خبر مرصود عبر عنب بلدي (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "عنب بلدي",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 92 أيام",
-      "createdAt": 1790146800,
+      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPUVJuWkdTeFRJS0lVdzA5T0FRR0tUY1ZTM3BQSjdFWG5kRzJwRjNKY1B1TlRTLXlaWHg2ZWlaZ1NTM1JBS0UwMkU4dkFhLTlGTlM5MDJfSFJ3Y2hHcHpMb3FBZE1ENTJPTnQzTllpRndZOFZ2QVY0TW1FdldFMlZOa2czS25mNVdvU2pZZ0ZxRzV4RkZrX0hvejJRcW5udUU0Z1h5ZDl3eTgxOXU0S0l4NDkteWs0dFZFNkh6dmRMRUo4bEFaU0tpSnlYUkpfQUQ1NVRPWnJfNDhHNHRqV2tIdDRZLVFtaFVOTmctQUoyNEp0SzhFSFFLOGE2YlRXTmJpSlNJUjdWbTFBVnpQeDBubWY2TldPWUFUWTdWankwUi1yMnFVS00tbk1Sb1FCV0xpWnprOXZXMVRIcEdFeFlSUE9iZjdsQkd0Z0Mza3lIbnREUWVqMzAzU1ptWVNKR2t4TzRyWHJPcGczQ1FBUnRIX0xLNDZzSmlJRE1kLUROVmxVUnZCRldLeDEtSHFDZnBfTTk4Zmpaal96WGcwWTN4SGRTU0hTU1dwQXQyb28wbVhxZ3FrZDRIUDRzMHBMR2RidFRPTm5pX2k0bnI5OGFLdTBuNF9rMmFCb09vOUhqcVhxUUpFMW5TMjZEdXR6WmQ0emFSMjFFNEdCcHM?oc=5",
       "saved": false
     },
     {
@@ -1219,20 +1260,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 92 أيام",
       "createdAt": 1790142161,
-      "saved": false
-    },
-    {
-      "id": "gn_e24d1839ac",
-      "title": "تزفيت جزء من طريق حلب – الرقة في دير حافر",
-      "summary": "خبر مرصود عبر سانا (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "سانا",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 93 أيام",
-      "createdAt": 1790060400,
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ITWMtdFJQTWZYQlkwZE5qc3NLRHdMajcwSWNxdWZBRHA2em55Mmt5VzcxRTdqbTBDNEZCZlZIc21kRnRNMHc?oc=5",
       "saved": false
     },
     {
@@ -1247,6 +1275,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 94 أيام",
       "createdAt": 1789974000,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObk1MQ3JwRklSQUJpdl9yeXgtUjdxZ0VCZWhETF91cGVVckJRcUJQRkFnekdzVnlKZkhHQ0xtTDV4VFFoMDdBcU9kU09DNU52RGVrcHRsTDR6MUNwdTRKTjB3UHdQN3F5bjd2VWRCMWphLTE0NTZEM0MxODFUbkl2QW5MZVo0VXhOYjRuV29tQ3Z0Q19kTDJZa3ZVTmVzM19oajg1N2FOakRSdHRIVTRrcFBuZVo5c1VqaXdBRUt1S2FNWWlHb3lMdWJLeklOMGdMdUtfaWM0bTh4aU5FVFRfNTZHX0NtYXFDTHg2alNRV1E1djE3MWZR?oc=5",
       "saved": false
     },
     {
@@ -1261,6 +1290,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 113 أيام",
       "createdAt": 1788332400,
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUWhpQ1UzWkczWkF0WmhYN3ZXTTZtT0dsbVFsRU51SUpFWHU4cmN1c3ZOUWFWUmJmV3J1a2UzVVpCejhpWU9rUndlaGlxMGRxWk01Slo0V3lxRHB5NmhPV2wyUUtwU0laSEhzTTNNUjJsUy1OM1M4c212X21LR0FHMU5MX3d0Wkk3ZFBFWXE1QkdVYnA5MEp0VDhhNnFBZ19wU1NXdWh4U19VbW1Vb25JdmFFYjV4enVpV0toRndtWUlDVnhfZVJ6bjhGdV9ONWlwa1dTdlI2czFKVnNkYmZBa0lOS3JiYVN6UGh5cWRhTzRQTEpxX19HSjBMOW9UeXFaVEdNTnU2YkR3M1dOOUtSYWFKRTBpVi02bVZlTGJMTzViR1NyX3ZsWGRsVEY3bWFMVi0zZjZtR3UwMlVGS01hSUJhRmp4aHNOZWtZVjRiVUJkRkFEZUp3aGYydktueVNhbVRMMEVJRUY1VEF2cFhWZS10NDVUekNFbHl2SU5YV0d2NzhOZlNr?oc=5",
       "saved": false
     },
     {
@@ -1275,6 +1305,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 141 أيام",
       "createdAt": 1785913200,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nNlNFU2VJRnhMZVFTUTlsMDRJYXhla0RXZWgtTXJhSENlblpZT2pfUlgzenZtV0hXZjJvcW1LZGRNNmVFM2s4ajctdlNabkprbnM2b1k4ZEN3WW8?oc=5",
       "saved": false
     },
     {
@@ -1289,6 +1320,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 144 أيام",
       "createdAt": 1785654000,
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNi1tZXRlVXN4YnJvOFFfRlRETEZ6bmd6c3hCbzVkTUY0ZFRoUlNOMF9Ha0pESFZqS0NlYmVLR1d1Tzk4cWNXRnIwREpCLU9YWmV5dnZRVnNZZnh4azFzOTgxRWMwU21rNG9TdWNqYUdnbXZzY2JVZDRpalEybktrNnNKWGVHMmpKSXV0ZXZScjhnUDZZeDZZOWVjUnJPZ2JMa21IeVlvVktDMU1aMWV6bTQ1dTg0RTA3c3JaaWtrdWlsdFBzVTJfd0dqU0lkWU5oNk1PWmF5aGctZDBIa2RRMVQzU1VJQm4yRDlzNWhCMjNvWUFCS0ltY1FnN0JOYnEtMjIxV2NLcjlRejFFX3lsU0dYRklWZWF1eFB3REJiS0FqdEJVSHRnRDhPZUotWVdodEVjRHUzbHN5bWRvZnc?oc=5",
       "saved": false
     },
     {
@@ -1303,6 +1335,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 155 أيام",
       "createdAt": 1784703600,
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNNmJXQlFyRHBIZ2JJZlNuYl9lbkc0V2tZQy12bXZvQkN6d2pOaGdmU0trMzlScDdSU3pVdDJiZlpMU05MaGNGN3lrMl9SNkFjVVVmUFRXWnUyWno1UDFVdy13SFB3bVU1TTdYLXRLZUhNaGNwbHpLSGd3QVhRc3l5QTVuWVA3R0hUZ2lfYlZVdjkyeGxEa0EyQnhOb2JuZS1XbjZTV0pFc2J3SzFnVDNZUkxnVHZRbklia2FPMU4yVnBVTWdCcW9GWVA2ekRWdlpZMUY3YlFnVllSeXA5UTBGQy1CWmI3QjdPMzNqMHZKMXR6cFNmazVvSlhiYXUyZ1BTUVNiNEpvakttZjdUQnR5b2lJeE5OMUo4d212YmNUVjNkMC1FMXBPWEF2ajZ5SVN0N3FCTFpmZ0p5V21qM29QeWppOXhvWmRhenc?oc=5",
       "saved": false
     },
     {
@@ -1317,6 +1350,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 168 أيام",
       "createdAt": 1783580400,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRzMEVLY1VFTWNvZFhxTjc4dk1VQ2psb3ZabzFfZnhJSGt4Y2VrcGp6LUVab0JXVHlDamJYaHJOaHhnZVZ2UTJ4T1lrOWFWWlBrdlpUUXNIeDQzYUNGNmFqOTVrSzhrS3l6MFF6V0Z0R0Y2RVNRdWhIWXlWVmk2MjdtR3hwVnk3QTBFaVhGMzlBOXg1dTczRkRxVXVGcmZKSkxUbmF2ck45T0JiS3JDX1U5TGNHdUVoeGFIS0JORWM5SlF0U0IteDJuWE1JcDg3bkR3?oc=5",
       "saved": false
     },
     {
@@ -1331,6 +1365,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 186 أيام",
       "createdAt": 1782025200,
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNemNFNmxZVUNxN2NVNDRPWEtxLXdVd3VmRXNsQUJsWDZUdlUzejhOZVhCc1d1UUdNc2lPV3M1SXE0dkpOYzRQZHV6LWpfOVhGZ3FXemw1c2pQVnB1UGVEWGJaQTY2SmJQU0FLOV9LamExUGlaN2ViT2wwX1d5XzdUdmxyTDhGaGJYekpCQjdwVVlheHRIVE1rSGxvZTcxSEEzTzFYVVBuQmZuNDVNeDNMR2djcWNGanJHV2k0RkhwY2xOQWpCcjg0MEF1YTNXcm1IWHRyRnNTcU1lV09qMElMODFDb1NyWTBsbjVMNFU3RDU0a1kzamx4cUdHU01PNXZRal9Va1hFMUNIU1I5eGJkUVhlM20xYnhpOW91cWt6X2hIZzBReWR3RnlGNExGTnlDVS1wdHFHWlQyS1FHUUFUQW1RenNSUWhfTDBHNUxzV2ZkeVE5VGg1c1plZndOSFdQdWVfVnVhXzg0Z0FNdWRCa0dxR0dIN1dSNVhTLVlKMzhiaUcwT1lya0FmMm9raTZpb24zYVJEN0hud1Z2UFRsV2tHRmhZaDUzV010ZEVVS1JOVlE0ejdqQnVBdHpVaGloZG9lMVZJMk1UTjZWaDJFRWJQcVNCLTNTbWNIZzBMQTluTjdTMXQ0?oc=5",
       "saved": false
     },
     {
@@ -1345,6 +1380,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 187 أيام",
       "createdAt": 1781938800,
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOOEZJdWZsT2J6TGlQVk9vUldxZXhpdmJvNWJET3Q3Y25YaWl5bnlCNXVhcWRDNkJaUExOVVQ3M0xlT0tUdTV6Um41VURFMXhGMllETjNXV2VXSG5TVC1hUGUycy1NUUJ4dE9xdGFqRHU2czdpTFlPODctRk81Qm1qMF9JQlY4UlR2T3NVRG94dm5SYnQtTjdLWFdKVDdjUTZRN2VmZWRjWjZNNDlQS3pLSGU1b25ZTWtBLWNXdThUNV9tanZaLTl2VHpuZ1FBcUJnbUh1VWI5ZGNqMEFJRk9saFZscEtFYnVZa24wVjFkcjBSbEJDRmJtaDgwSXlTVzB1cUxJVnM3NkVQLWFYR3I5b25kWlV3MjA3cDFzTTZfaXY5S0V0QnBuQk5lN0M2WlFrWVVHelM0cmNYcTkzWnRWZG1iOGx0N081Z3d1N09aMWs2Y3dSUERWcGM0VUZLb1FjNGNSQ0lBT0ozSE9wSTJ1eGJ4bFlDZUsxSVIxc2Zwa2ZmaVk1dFlGM0F0dUlLakxVNnI3NnVja9IBnANBVV95cUxPR05OMUN4Q0hRV01mUjVvV3BxYzFXak1YU1prR05EWmw3bGxpMFZ2NTU4OFJWR3JDZ3p5RjZwb2Y2SU5nS2x0Tk96cDAyNTU2dldaQ3J3M2JfbkxhU2sxWTY5RGtOX0g2UU5nY1JLVFNoamcxeTUyTjNkWkF1TkJ5eGQtNFVaRnl5U1U4N1Utc293UWw0OHVoakk2NDFEcGk2Z01QN2dXMHFmdjBfYkwyVmpFOXBQcVZJOFMwc0RrTmttZ0k1LTB1em03WW1BNkFPMUJyY190aHVsemdkV01tODF6YWVmR19xZE51b1o4Q2hHdXlRZEVneWlMU2dJSnZ4bHc5MjlUelIyVFg3SldvNGNoQ04ydnR0LXdPRHFZbGRmTlVhZHpLWkdXSVpFeGFmNDdGdlEtandfSnJ4aGlUcFJOYXJzSGNDNXFOOEpJeU1iaHZJckNtaV80cGt0Vm5MSWtkdmVNWHJYeDZBRVE1OHg4dzh2STE0UUI0WTN1TnYtem1zUUVBdTkzU1JaSGJlMXVtdFc2QnM0Q25i?oc=5",
       "saved": false
     },
     {
@@ -1359,6 +1395,67 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 187 أيام",
       "createdAt": 1781938800,
+      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPcVhEdFVqZlpKUFJjN2hLMWxlR05kX01hSDdCN0xaRF9fZGJWV2tzSExMWFoxWG0tbzlpRDBwU0NvYkd5ck5iQ1hGSjQ3bXRJeTE5WXp6bE5ibFhKSzBhTE9tSkRsdzFwYzBIN0UtU2lIRm9nY3FxU21ySm5zMmRUbHhpMm5kYi0yNWVZQ00tdEhqSW43cUx2bUc3bnFDcGVIRFlTalBscGhCeV9TQklfTFFhdFdxQnh6UkNVMmlka0FPenRXTFRDbVFqbzQ0cEkxcnl4czZUY3V4Yy1ncnkzTldmMmlyaXJ3aDRSY1M1ZFZFVFdiM1N2Vy1DeWZHTjQ3RDZzTzBlcnljZWh3RHh6dldnZUR1bkI4VnVsUkxkaEowZjdjU1FtU3NGVjVfM2VjSDNtbjFLS21XRFJhcVNDeElac1pWQ0t3LTFPSnBWd0hidkNDRmJjLTIxZUhzQ0FCa1pKdDBtYkNoZTJ6ZS1XS0V2NnlSbk01S09PMGd1aGR4aVlGcGFwOVppMXlBMnhwX1h2dTRpUE1JYzdtdTBaYXR6cTVMUTB4TWgwdEFtMnVfTXF6V2Z3S3VlcGNTeFNtTThOdmZNWUw2V2JORndjQnd1ZlNDS2JuX0VHQ1hfVUk?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_7358c7a295",
+      "title": "مشاهد حصرية.. الجيش السوري يؤمن انسحاب عناصر \"قسد\" من دير حافر",
+      "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "الجزيرة نت",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 341 أيام",
+      "createdAt": 1768636800,
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQYzNLS1IyXzJoNVV2TEtlaVRKU05lZEJneUxRRVNPT20yYXY1QlkzZTBQTV9ncDR2MXFjMlplUDhEdjRUQTFJMy1QUDk5Tk84b2VVNUNKVzFNeUowX2o0MDVkbzBBN3l5WWtKRkpDWmxmWHcwNmZkVUEyZ1ljMk90LTA4Ymt4cmpGYmtVUldrbWlZV2tQYVdKSXdrYlZVX1dHY1VRYUJFOF8tZ2NMd0l5VUcwNkhlcmZBcFFLTDdFeUs3aEtjelAwand0NFBRZ1pndU14REc3bjVNYmNPWVNqWk8wd1JyT20wVlJTOWZ3dy0wbEZRaVl5N1NpQUdzQjlBMEgzTk1yWXQ3YWZ6eDlyQzNlVlpPek5qWVU4ZjJtTGt6Q3JXaHplcU5aazNsaDRfRnN1dzNCYjFYQktGRzZ6dHMxZTlCRDZZdks4?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_9f0a2bf0b7",
+      "title": "الجيش السوري يدعو المدنيين لعدم الدخول إلى منطقة دير حافر",
+      "summary": "خبر مرصود عبر سكاي نيوز عربية (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 341 أيام",
+      "createdAt": 1768636800,
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOa0FuYlhJTXlQTWlUdEUzcnJydjEyNE5BQ3B3MDJaT0RYTS1QSGlBNWtvazExRVhBaUFpU25pbFlsMTBERDJ4NWFaTlNkelh6R3pleHFOYWdPQksySzB5VkhmV0dRVjNTRkpvb2JSTVJzV3ZvVllFR1RualFXRDVDbGdXRV9yU1ZmQzgzNEtCX3lJa01ybDZsUWlYYW1xNG1Sb2VzRWJWaXY0b05ZOWRCVkxqUUdTQTRfZHhQZ2licFNRSTdwcU1DdEJubnczUW9ZYzIyYkxlcnV0LXFGV2RLeF9EanF3bXc5V25LQ1dzcHR0OUYxaE1obFc3MDdCOGJTZUZrS1NfQWdJTGxRdjNaRnJUdXgwRnQzREF1Y2VGVFo3dWlBV0U1c01LcDFCZkdFS2NNUGtPVkVhY054VUpwVWMyVEVXeU9yOW5JeUdHamVOZ05RanlhcXZuOWJEb09mdVQ0QlRnaWp4M2E1d2lFdS1LQW9ZUTlGeWJPd2NpcHN3YXA4VFlWamJNa01tczBDNnJkYWtLcFBFR0NWRnFaTnlRRU45cnd3dU1LdjRMLVpsOEQyMUpmT3hfcFBIQjF0U1hzRFFVRmlZWi1CQ1JLZ1pR0gHXA0FVX3lxTE1VSENBa0FacmQ3aFViS1VWVGVybklBY29CSHNUZmRoUmNKOUY2U1oyNnVhMHFsOEhVbVplLVFUTFk3dVpEVXM1cmpDc0JaVk42ZV82REh1dHZmRW9MWW91STJHcnBBUW52ODFtQzExU3I3U2hlNUMwY1hiNmhCd3d0Znd4cGtldVQwbVlJME0zcWwxMVF2T1ZYdmJJSi1qdW9qVWxlc0lrcnRLSGFSMmNPV0ZlOW40M2xzcWNhTWprR2Q5OVBqeGRnNUpib3dBbElWbWdfTklaVTVxd0JTUzZsMGlNcjlVN2FlTmZmRDI2T1dGb1ZGOHVlQlh6SWhMc0lyeGxLNW0zUGpMNGtSc3N3dk56UkN4TkxSS0RKc1JMcm94MVZocFl0Y2Qtb0FwY2R2NDM3ZEkxcWYxSGV4ek9pUkRhUjEwT3ROT1hJa2h0REVnbEJNRmF4WFpERUI2MmlXaktPOHdLeUhsUGcxNVhKRlN1TGgwT1RCR094am5IbF85THdOWDMxNUZFUzBLa3hBdFAwWXNkeEJpT2ZfVU40cnUwd1hGMVczWW1NSV9SbGVqS2RPWTljY0EyWEk1VHdlSUFNSHJCZ0lrTS1HVXFmWUNZT2lNMA?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_4388275127",
+      "title": "القيادة المركزية الأميركية: قواتنا وصلت دير حافر لتقييم الوضع",
+      "summary": "خبر مرصود عبر العربية (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "العربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 342 أيام",
+      "createdAt": 1768550400,
+      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZ1RTVUhucnk5aFhpQ3N3QlU4MDA1STkxUU9FNGVKMzhDeXY3SUhoTEV0QzdhUEdvNldIUlJEYjJfcXB1bk82V2ZxUE5DekdIa3BmLUhEaXlsdGxudUVTa0ViY1doMnk1ZDMxQkpSVXJNWUY0bjJuRHNvQW54YTVmcDVIa0VzMjFFQ1dfUjliUzNvcG9WbmpsTTRrSng3d1lvanBzRnhMTzFtNXBLQUlyaXhwbFFlMzJDejVrZTIzQUZuSXB5N2pmMWY4dk1kRk5nSWItVmtYQTFsV0Z3T0dlclcyN3VHTm9qMlB5Ylg3eW1mMGYzTGhhdVdVU1U0ZXRBWV8xNF9qcURtUlI1cExvV1ZkNzhOVDYtaVVlUERfLUdhZWJQd201VEE3UUtQS1NGMUVCTV9NRGtQWWc5c0ZiMGVpYUpCLTRNZlpTRmZVakxvM0NDVGp1bXY5ME5Cc1JqNDBVbzM5SUowenpmMWxQdmN6NTE1NGlWX2xRWWctbTlFcWtZYnVMZ3lfQWdpYnVBWk0zZEwxa1pmTWRUS24xWGU1RkpwVVFWUUd2ODlfa0dSa3NBRkJXNWNWSjB4RTNlX0lIaEo3dFAydmN3RWY4RzRFZUdxaWJUMEtDTUp3TWJOT1J6U0pWS2x1MkFaenVTVFMwV2VsMFBRRG1QWU15cWJ2OUpYTzlmcE1JTl8telVEVGU40gGaBEFVX3lxTE5jTDJ5T053QVA4dC1zSkQzREItNWtabWFoYmppMjdXdklUSjlQWXpoQ3A0NUVTUGtUcmpuMk9TaEtvVTJrZmxpeVBYcWJDNG5xdGo1UnJEYnY0SVRlYnFZU20tNUxZbXZWeW4wcHJHTzdvN28yZTlseGtPLTlTYTVuSlBwSV8wczdwanN3SC1ZU2lYNjZCSnMwUUNjekw3a1dYSVVKU0V0b21XRUdwNEVYZUVyNTlSal9YSnlXSUYxeDViYm1CZnlNWTEwZGRBRmlpamdVRW52VjgtZFFERVliY0o3Y0JkSHN0N2dKQ01BbWRLbHM2SEljZUNfNVRlVTFkVzBCZTBjU2VSM2RnTzVPMUhxSFh3MnE5aEVtTnl3bVBqV0NqejdpQXNpVzEtMm0tbHBzdVJKWTl1bTlJT2lRMnVtVE9uWllqNmZtS09pVWo5MDlmdE8wZmw2Mi01bUxHMGUtdW9GODNxWUJvWDd0X0xuT0xyUHpGa0tzZlU5dlRGNENsU2RLX1ZtN3JFVzJkTjljUHZPWVdjcXgtc2lrdnJIVWJIZXFWdHNNUzh0eldiSnhxeU1KbXlPR0NndXlPa1J3ZUZsYzREX2pyeWxFMUI3enRiaXNnR05COG5lWVF0TmRCVk9UYVRNaUo1WjA0Tmd6MmNZcGktUGdZSWFIX21KdHQ5VzhOdjBiR0p4TjFKTUV4bHY4TWc?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_0419b74d6f",
+      "title": "الجيش السورى يحاصر مواقع ميليشيات «العمال الكردستاني» و«قسد» فى دير حافر",
+      "summary": "خبر مرصود عبر المصري اليوم (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "المصري اليوم",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 342 أيام",
+      "createdAt": 1768550400,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LaTdoQmJLeXJvRVJBODNFdmtPak9MM0dvUEw5ekxublhvRmo0YWxxOFl3eGhHa1R2MW4xbUZEcjBFbno3OV9JUUI5RHYyM2pTdEJacXBYTUY5Mk5WbWRZ?oc=5",
       "saved": false
     },
     {
@@ -1373,6 +1470,7 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 636 أيام",
       "createdAt": 1743145200,
+      "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxQSTB0QTJDTnB3dm90RUVLZkNWYXVUXzd3WlZJeFpELWFKLWVuc2I1SjFsSUVTT1VCdW9sWG1lRmRiMEhPaXFCY2dZMEM2aVp1b0dWR3BFdWt4ZmthWnZWd19xREUtVERkcmZNNUQ2SXpFVFU4YVhtYmpKUURob1pobnBLLTZ2OC1wYjRDbWczWFFNc2xtOW9LRmh2d1NucTFrcjZSc3pocUU0d25NRHFBUFFycFBldm9CRURHMG9UN2xDS3pMYW5ldFJIcS1wZUNLSHJFWWVGOGZHcTBDelE4YkliRm1vRDgxSTN0cXV1ZV9GXzBLeXBDeDVrdTV3NFgzdlRpSm9Fc19tM3VaSk54UUZZYTc5WE1ucnhqR3V6NURGS3BzczFEZEl4dlc3VldTR2UtdVBBb0doTUtYVTBtN2c3SEVuMGZVTlFmRlh4eVVFTGNVQ3pOT2Zic3FvUjlyVXZWM0E2U2Z6WWUyWFhaNFBPQTU2bF9rMVJpYWpBQXpZV1ZHS3dmVVd2YndFQVQ1dlRZRThhdzZyWVRxTkJXUFQ5MGlIU2dUcWVaZDUtR3hTbVg4VnkxXzQxbjJCeGhXZjI2NnpQQTBEOFJfNnR2OUtnQlhQWXNjUFZOOWYwUExCRzdCeGRfX3FWbGN6bTB0R1dSUXk4V0hGSWg0Rm93RFlQamV6Q2lOdjJZdGdjRFVrLU1yVFRNcGJVWmZqU1NJQk9odVQxckUxMWFPLWtPdVQ5MTBLb1dBcVZUTHV4ekdqN2t2MHdkOTFvY1Y?oc=5",
       "saved": false
     },
     {
@@ -1387,6 +1485,22 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 750 أيام",
       "createdAt": 1733299200,
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOS0JsQ1VTem1ZWlpWZW12SV9sMzNkc294VnA0enMyYW9zNWduYVQwUmJuTGlHZVpfcW4xNVVqNm1WTHNZRnUwZHk4alhNQVNTNzZUVi0ybERvUF8yRllUUFNoWnNySFQ3QlFzaGtRZXFYU0JnNTMtci1lUGxGendTbDZhVUdiVHpQTjVjaWk2cDR2X0JZeE8tMDdDV09oRHdTS1BxVGdjdXVqYTBJajctN3RlbGhSTFk2ZW9kTTY2RmtnUF9QdDlRNE5saXl5MERmeC1KQUY2UjZVeVF1MnJ2VGJVYkRQOHh2VVVsN2ZoU0NXNEdiXzhLbDRncnpWektWRGNfUDVUeWlRNHlzVFE0QnhCZnd2QlhUX0owWm9nNnRFcHFTR2hLNTJuelFjUWY3WnJPcUJNOVhLSFBH?oc=5",
+      "saved": false
+    },
+    {
+      "id": "gn_ea2ac714c0",
+      "title": "بالصور .. \"الكهل والحثال والهمل\".. مشغولات يدوية يستخدمها أهالى حلايب وشلاتين فى حياتهم اليومية.. الأول إناء من السعف يحلب فيه اللبن.. والحث",
+      "summary": "خبر مرصود عبر اليوم السابع (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "stories",
+      "urgency": "normal",
+      "sourceName": "اليوم السابع",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 3525 أيام",
+      "createdAt": 1493535600,
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNMktjTWJMZXF1Vnlra1JRWkJLZk5MUmRJcnk4NHBxYjFTbGI0UzVuT1FjTDE5X2tJVU40RmMydGVTQUdIYUJmZ2tzYkcyeWFPZHF6VGpFOXFqbkhGaEpoYWhUTElSa1hWU0FNV24xMmJ6d2dVbG5YRS1rNVNYbnU4TnA5a211UnV0Q2JySDVWeEJSTVlDejd6dWtBX29uRGtFVC1scEFBVHRpbWhGTXVsUnZyRldMY25yOHRPYVl2U1ppeGl5VFBaVG4xX2J5dGc5Z1oxSndpdkIwbmpnMk9ieERBUksyZ2g3dkJmUVg2NVE3OFJQMlAzSlVnWFExdG9FS3o3NmI2ZkdKd2ZVcXUzUm5tbTFjX3lkNlVoN0Y1ZmlZX2xZRGI1Z052YlRIOHZhZ0xwWW1ET1pzOXUzMWFMeU90UmhuOHR3MjBqWUdJMFd3bzN2Y3FKZW02YmgySWN2Wll1aFRHbWtpNXhZcUVKazBZUjdUREhfRXN5TVNhdm9PZzFkVElwODh6REdHNGl2MWotMExqZzBnYVpQek9WYUhvUEFGQlNWUmx5WnZ3Mlc1ZUtIWVZjWVYtQXNYRWFUQ2VYTk9jb1k5akhOc2ZkVXZWdGxPT1ZrYUhRS284bUNRWFhBNDNDQ3BMdGl3VE1EcFNNck54RlotZmNLVWRoZVBSejJPaUt0OU1rSmQ1NHpaTi1iRm5ZTFkybnRvaks2YlNDcjExcU5rN1ZaZ2VvNjFKN2FrSTNETU9wYjQzNnZLYXhBNjk0RTZuZ1Zkd9IByARBVV95cUxPOHctSTMyd2g2VTl5Y3ZwSlA4Q3lJSFMwQm1hbS1TdDM5cE1HMW9faWpydVN2YW5JY0piSTZDdXd4ZzlhMWhCTVlZaE8wZUxLUW83UFpzRUhMM3VTa205VHo1MmdYd1NMYlF5T0JIQzRGM21wWDB0MTQ0UFFuNHQ0a3FtLWlsc25vX0JTa09qRkhsa21QMFFPcFFTWmdQM3lSR0V5QWhCck1wZ2VpSEtmZG9ob09XQ2xfUHA5cFRRWUxjZV9KbDhOelFLbWJtRGtlSm9rMlJuY2Zkcnlhb2FuMUFGeENYVUpCS1VwdVBhUFplQ1lmYU90N2lOV01SSHBnVjItSTE2TWo3bk1vNE0yVjhsclpkMUdCMnE0MkdkNDB4c2xSWWRPb0F1WFNtbENBUW82Y2tGR3pOWERITlQ4NkgtLUJGZUVaajlpQW41U1picWZ6amxuM2k4Qk02M05ZamRqWjA2eGw3dEkwdTFhQ2wyMWVrWDJNTFpUYVJpdURHekVrZlB1X3FCRGlVRk9tckhiZ3NKZ2xfZGJrOXZsT0plY29XSy1tUk5sdG4tT3dzNHhQSGNjdmU3WDlfN0d6SDUwQlZWXzJNQU0xZDlSRXlHdENhZlV5YkVOdzItdGlWdWJuZVhRRi0wdEFkRkkwRmtVdTJlcjNyRGJLWE5xZVhRdjVIZUpPNVRvN3J5RW52R3dhOER4eTlxcTYzMzZuNkstZTlvZDA2Z1ZpQllnZGF2SUF6NmplUG4ybUJKb0dWV2FER0dEaQ?oc=5",
       "saved": false
     }
   ]
