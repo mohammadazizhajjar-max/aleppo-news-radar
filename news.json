@@ -1,8 +1,36 @@
 {
-  "updatedAt": "2026-12-24T16:31:34.992320+03:00",
-  "updatedAtLabel": "2026-12-24 16:31",
-  "count": 94,
+  "updatedAt": "2026-12-24T17:34:52.831306+03:00",
+  "updatedAtLabel": "2026-12-24 17:34",
+  "count": 100,
   "items": [
+    {
+      "id": "tg_HalabTodayTV_41cd67f3f0",
+      "title": "وزارة الصحة: 📌 نطلق الحملة الوطنية للتلقيح ضد شلل الأطفال في 3 كانون الثاني 2027 تحت شعار \"من بيت لبيت\" 📌 الحملة تستمر 4 أيام وتست",
+      "summary": "وزارة الصحة: 📌 نطلق الحملة الوطنية للتلقيح ضد شلل الأطفال في 3 كانون الثاني 2027 تحت شعار \"من بيت لبيت\" 📌 الحملة تستمر 4 أيام وتستهدف أكثر من 3.5 ملايين طفل في مختلف المحافظات من عمر يوم حتى 5 سنوات بغض النظر عن جرعات التلقيح السابقة لمتابعة أحدث الأخبار والتط",
+      "regionId": "aleppo",
+      "category": "health_edu",
+      "urgency": "normal",
+      "sourceName": "حلب اليوم (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 17 دقيقة",
+      "createdAt": 1798121821,
+      "saved": false
+    },
+    {
+      "id": "tg_HalabTodayTV_9debb1d206",
+      "title": "وزارة الخارجية: سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين لمتابعة أحدث",
+      "summary": "وزارة الخارجية: سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "حلب اليوم (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ ساعة",
+      "createdAt": 1798118382,
+      "saved": false
+    },
     {
       "id": "tg_aliqtisadiya_1a5a144c5c",
       "title": "35 طلباً لدخول سوق الدفع الإلكتروني في سوريا تلقى مصرف سورية المركزي نحو 35 طلباً من شركات محلية وأجنبية للحصول على تراخيص لمزاولة",
@@ -13,7 +41,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 26 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798117505,
       "saved": false
     },
@@ -27,7 +55,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 31 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798117186,
       "saved": false
     },
@@ -41,7 +69,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 57 دقيقة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798115609,
       "saved": false
     },
@@ -55,7 +83,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798115477,
       "saved": false
     },
@@ -69,7 +97,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798114998,
       "saved": false
     },
@@ -83,7 +111,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798112997,
       "saved": false
     },
@@ -97,7 +125,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798112061,
       "saved": false
     },
@@ -111,7 +139,7 @@
       "sourceName": "الحل نت",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798111906,
       "saved": false
     },
@@ -125,7 +153,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798107154,
       "saved": false
     },
@@ -139,7 +167,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798104223,
       "saved": false
     },
@@ -152,8 +180,8 @@
       "urgency": "normal",
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
-      "sourcesCount": 2,
-      "timestampLabel": "منذ 4 ساعات",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798103654,
       "saved": false
     },
@@ -167,7 +195,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798103520,
       "saved": false
     },
@@ -180,23 +208,9 @@
       "urgency": "normal",
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "sourcesCount": 2,
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798102122,
-      "saved": false
-    },
-    {
-      "id": "tg_TelevisionSyria_ea372c74a9",
-      "title": "خطأ خلال عملية الصب يؤدي إلى انسكاب خرسانة بناء داخل منزل مجاور في حلب 🔔 اشترك بقناة التيليجرام: t",
-      "summary": "خطأ خلال عملية الصب يؤدي إلى انسكاب خرسانة بناء داخل منزل مجاور في حلب 🔔 اشترك بقناة التيليجرام: t.me/televisionsyria",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "تلفزيون سوريا (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
-      "createdAt": 1798101886,
       "saved": false
     },
     {
@@ -209,7 +223,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798100329,
       "saved": false
     },
@@ -223,7 +237,7 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798099703,
       "saved": false
     },
@@ -237,50 +251,8 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798097768,
-      "saved": false
-    },
-    {
-      "id": "tg_HalabTodayTV_c13f7eccbc",
-      "title": "عدلية حلب: 📌 نستعد لإطلاق صالة النقل التي ستقدم في مرحلتها الأولى خدمة كشف الاطلاع ومطابقة الوكالات العدلية الخاصة بالسيارات بشكل ",
-      "summary": "عدلية حلب: 📌 نستعد لإطلاق صالة النقل التي ستقدم في مرحلتها الأولى خدمة كشف الاطلاع ومطابقة الوكالات العدلية الخاصة بالسيارات بشكل مباشر وفوري بعد أن كانت إجراءات المطابقة تستغرق أسبوعاً أو أكثر 📌 المرحلة الحالية ستتيح ربطًا متبادلًا مع دوائر كتاب العدل يمكّنهم",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 15 ساعات",
-      "createdAt": 1798062167,
-      "saved": false
-    },
-    {
-      "id": "tg_HalabTodayTV_2c42adb090",
-      "title": "وزارة الزراعة: 📌 إطلاق برنامج القرض الحسن لدعم مزارعي القمح ومساعدتهم على تأمين مستلزمات الموسم الزراعي من بذار وسماد ومحروقات 📌 ي",
-      "summary": "وزارة الزراعة: 📌 إطلاق برنامج القرض الحسن لدعم مزارعي القمح ومساعدتهم على تأمين مستلزمات الموسم الزراعي من بذار وسماد ومحروقات 📌 يبدأ استقبال الطلبات الأسبوع القادم عبر فروع المؤسسة العامة لإكثار البذار على أن تُعلن قريبًا شروط الاستفادة وآلية التقديم لمتابعة ",
-      "regionId": "aleppo",
-      "category": "economy",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 16 ساعات",
-      "createdAt": 1798058708,
-      "saved": false
-    },
-    {
-      "id": "gn_6437af0955",
-      "title": "ارتفاعات حادة في أسعار المواد الغذائية بإدلب وأريافها وأرياف حلب وسط اتهامات بالاحتكار والاستغلال",
-      "summary": "خبر مرصود عبر المرصد السوري لحقوق الإنسان (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "economy",
-      "urgency": "normal",
-      "sourceName": "المرصد السوري لحقوق الإنسان",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 16 ساعات",
-      "createdAt": 1798058012,
       "saved": false
     },
     {
@@ -293,7 +265,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798055824,
       "saved": false
     },
@@ -307,7 +279,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798053747,
       "saved": false
     },
@@ -321,7 +293,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798050836,
       "saved": false
     },
@@ -335,7 +307,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 20 ساعات",
+      "timestampLabel": "منذ 21 ساعات",
       "createdAt": 1798043762,
       "saved": false
     },
@@ -349,7 +321,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798043179,
       "saved": false
     },
@@ -363,7 +335,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798041392,
       "saved": false
     },
@@ -377,7 +349,7 @@
       "sourceName": "SYRIA.NEWS أخبار",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798040840,
       "saved": false
     },
@@ -391,7 +363,7 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
+      "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798038368,
       "saved": false
     },
@@ -405,7 +377,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
+      "timestampLabel": "منذ 23 ساعات",
       "createdAt": 1798038145,
       "saved": false
     },
@@ -419,7 +391,7 @@
       "sourceName": "الشرق الأوسط",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798036201,
       "saved": false
     },
@@ -433,7 +405,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798035527,
       "saved": false
     },
@@ -447,7 +419,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798035105,
       "saved": false
     },
@@ -461,7 +433,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798034341,
       "saved": false
     },
@@ -783,7 +755,7 @@
       "sourceName": "إعلام الباب (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 أيام",
+      "timestampLabel": "منذ 3 أيام",
       "createdAt": 1797861974,
       "saved": false
     },
@@ -914,6 +886,20 @@
       "saved": false
     },
     {
+      "id": "gn_98a882d240",
+      "title": "تستفيد منه 60 قرية..هيئة إغاثية تجهّز مجففاً للذرة في منطقة السفيرة شرقي حلب",
+      "summary": "خبر مرصود عبر صحيفة الوطن السورية (حلب وريفها).",
+      "regionId": "as_safira",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "صحيفة الوطن السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 6 أيام",
+      "createdAt": 1797537599,
+      "saved": false
+    },
+    {
       "id": "tg_AlbabRmedia_397db162ec",
       "title": "#ريل إنترنت يصل إلى كل منزل، وخط احتياطي للحدّ من انقطاع الخدمة",
       "summary": "#ريل إنترنت يصل إلى كل منزل، وخط احتياطي للحدّ من انقطاع الخدمة.. مشروعان تنفّذهما فرق اتصالات سوريا – حلب بالتوازي، لتوسعة شبكة الألياف الضوئية وتعزيز استقرار الإنترنت في منطقة الباب. تعرّفوا على تفاصيل المشروعين والمناطق التي ستشملها التوسعة.",
@@ -970,6 +956,20 @@
       "saved": false
     },
     {
+      "id": "gn_bbbdb5e4b7",
+      "title": "اعتقال ناشط من “الباب” بعد مشاركته في مظاهرة تندد بتقنين الكهرباء",
+      "summary": "خبر مرصود عبر Ronahi TV (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "Ronahi TV",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 8 أيام",
+      "createdAt": 1797409116,
+      "saved": false
+    },
+    {
       "id": "gn_050a69d6e6",
       "title": "حلب.. مقتل عنصر أمن خلال مداهمة وكر لـ\"داعش\"",
       "summary": "خبر مرصود عبر العربية (حلب وريفها).",
@@ -977,6 +977,20 @@
       "category": "services",
       "urgency": "normal",
       "sourceName": "العربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 11 أيام",
+      "createdAt": 1797148800,
+      "saved": false
+    },
+    {
+      "id": "gn_486cbb94da",
+      "title": "مقتل فرد أمن سوري إثر عملية استهدفت مخبأ لـ\"داعش\" في حلب",
+      "summary": "خبر مرصود عبر اندبندنت عربية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "اندبندنت عربية",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
       "timestampLabel": "منذ 11 أيام",
@@ -998,6 +1012,20 @@
       "saved": false
     },
     {
+      "id": "gn_e561227cb0",
+      "title": "احتجاجات شعبية في مدينة الباب تنديداً بتدهور خدمات الكهرباء والاتصالات",
+      "summary": "خبر مرصود عبر المرصد السوري لحقوق الإنسان (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "المرصد السوري لحقوق الإنسان",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 17 أيام",
+      "createdAt": 1796630400,
+      "saved": false
+    },
+    {
       "id": "gn_70c7633e4d",
       "title": "بعد 14 عاما من التوقف.. مصر للطيران تعود إلى حلب بـ4 رحلات أسبوعيا",
       "summary": "خبر مرصود عبر قناة الغد (حلب وريفها).",
@@ -1007,8 +1035,36 @@
       "sourceName": "قناة الغد",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 أيام",
+      "timestampLabel": "منذ 18 أيام",
       "createdAt": 1796567447,
+      "saved": false
+    },
+    {
+      "id": "gn_00be70f32b",
+      "title": "إهانة واعتقال تعسفي لمواطن في مدينة الباب بسبب دراجته النارية.. مطالبات بمحاسبة المسؤول الأمني وعزله من منصبه",
+      "summary": "خبر مرصود عبر المرصد السوري لحقوق الإنسان (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "المرصد السوري لحقوق الإنسان",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 أيام",
+      "createdAt": 1796198400,
+      "saved": false
+    },
+    {
+      "id": "gn_f288bfe7a5",
+      "title": "دمشق تدرس تعديلا لقانون الجنسية قد يفتح الباب لتجنيس أبناء سوريات من جهاديين أجانب",
+      "summary": "خبر مرصود عبر France 24 (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "France 24",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 28 أيام",
+      "createdAt": 1795680000,
       "saved": false
     },
     {
@@ -1035,7 +1091,7 @@
       "sourceName": "الشرق الأوسط",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 39 أيام",
+      "timestampLabel": "منذ 40 أيام",
       "createdAt": 1794665597,
       "saved": false
     },
@@ -1051,6 +1107,34 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 40 أيام",
       "createdAt": 1794643200,
+      "saved": false
+    },
+    {
+      "id": "gn_328f3c2243",
+      "title": "انطلاق المرحلة الأولى من مشروع كليات جامعة حلب في مدينة الباب | تلفزيون سوريا",
+      "summary": "خبر مرصود عبر تلفزيون سوريا (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "health_edu",
+      "urgency": "important",
+      "sourceName": "تلفزيون سوريا",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 44 أيام",
+      "createdAt": 1794297600,
+      "saved": false
+    },
+    {
+      "id": "gn_c12f989bec",
+      "title": "انطلاق أعمال إنشاء ثلاث كليات جامعية في مدينة الباب بريف حلب",
+      "summary": "خبر مرصود عبر صحيفة الثورة السورية (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "صحيفة الثورة السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 45 أيام",
+      "createdAt": 1794211200,
       "saved": false
     },
     {
@@ -1096,6 +1180,20 @@
       "saved": false
     },
     {
+      "id": "gn_7053116bee",
+      "title": "إعادة افتتاح كتلة مدارس في مدينة الباب بحلب بعد ترميمها لخدمة 1060 طالباً ‌‏وطالبة",
+      "summary": "خبر مرصود عبر سانا (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "events",
+      "urgency": "important",
+      "sourceName": "سانا",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 67 أيام",
+      "createdAt": 1792306800,
+      "saved": false
+    },
+    {
       "id": "gn_04043c9c4f",
       "title": "حرف حلب التراثية تقاوم الاندثار وتستعيد بريقها بلمسات معاصرة",
       "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
@@ -1124,6 +1222,20 @@
       "saved": false
     },
     {
+      "id": "gn_81465cf5d9",
+      "title": "خمسة قتلى إثر خلاف عائلي في دير حافر بريف حلب",
+      "summary": "خبر مرصود عبر عنب بلدي (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "عنب بلدي",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 92 أيام",
+      "createdAt": 1790146800,
+      "saved": false
+    },
+    {
       "id": "gn_11c8985da0",
       "title": "اشتباك مسلح بين عائلتين في ريف دير حافر يخلّف قتلى وجرحى",
       "summary": "خبر مرصود عبر ANHA (حلب وريفها).",
@@ -1138,6 +1250,20 @@
       "saved": false
     },
     {
+      "id": "gn_e24d1839ac",
+      "title": "تزفيت جزء من طريق حلب – الرقة في دير حافر",
+      "summary": "خبر مرصود عبر سانا (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "سانا",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 93 أيام",
+      "createdAt": 1790060400,
+      "saved": false
+    },
+    {
       "id": "gn_151443a19a",
       "title": "مقتل شخص بانفجار في حي الصناعة بمدينة منبج بريف حلب",
       "summary": "خبر مرصود عبر ANF | Articles (حلب وريفها).",
@@ -1149,6 +1275,20 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 94 أيام",
       "createdAt": 1789974000,
+      "saved": false
+    },
+    {
+      "id": "gn_f7eaa3733f",
+      "title": "غضب ضدّ الاعتداء على طفل في مدينة الباب السورية وسط مطالبات بالمحاسبة",
+      "summary": "خبر مرصود عبر العربي الجديد (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "العربي الجديد",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 113 أيام",
+      "createdAt": 1788332400,
       "saved": false
     },
     {
@@ -1177,6 +1317,20 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 144 أيام",
       "createdAt": 1785654000,
+      "saved": false
+    },
+    {
+      "id": "gn_2cfb304348",
+      "title": "حلب.. حجر الأساس لمدينة إدارية وكليات جامعية في مدينة الباب",
+      "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "الجزيرة نت",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 155 أيام",
+      "createdAt": 1784703600,
       "saved": false
     },
     {
@@ -1236,62 +1390,6 @@
       "saved": false
     },
     {
-      "id": "gn_7358c7a295",
-      "title": "مشاهد حصرية.. الجيش السوري يؤمن انسحاب عناصر \"قسد\" من دير حافر",
-      "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "الجزيرة نت",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 341 أيام",
-      "createdAt": 1768636800,
-      "saved": false
-    },
-    {
-      "id": "gn_9f0a2bf0b7",
-      "title": "الجيش السوري يدعو المدنيين لعدم الدخول إلى منطقة دير حافر",
-      "summary": "خبر مرصود عبر سكاي نيوز عربية (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "سكاي نيوز عربية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 341 أيام",
-      "createdAt": 1768636800,
-      "saved": false
-    },
-    {
-      "id": "gn_4388275127",
-      "title": "القيادة المركزية الأميركية: قواتنا وصلت دير حافر لتقييم الوضع",
-      "summary": "خبر مرصود عبر العربية (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "العربية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 342 أيام",
-      "createdAt": 1768550400,
-      "saved": false
-    },
-    {
-      "id": "gn_0419b74d6f",
-      "title": "الجيش السورى يحاصر مواقع ميليشيات «العمال الكردستاني» و«قسد» فى دير حافر",
-      "summary": "خبر مرصود عبر المصري اليوم (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "المصري اليوم",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 342 أيام",
-      "createdAt": 1768550400,
-      "saved": false
-    },
-    {
       "id": "gn_5a4d4cf3fe",
       "title": "ريبورتاج - افتتاح خان الشونة الأثري.. هل تعود حلب عاصمة الاقتصاد السوري",
       "summary": "خبر مرصود عبر مونت كارلو الدولية (حلب وريفها).",
@@ -1303,20 +1401,6 @@
       "sourcesCount": 1,
       "timestampLabel": "منذ 636 أيام",
       "createdAt": 1743145200,
-      "saved": false
-    },
-    {
-      "id": "gn_6fc01ac39f",
-      "title": "الحنة وصابون نابلس وحلب إلى قائمة التراث الثقافي غير المادي لليونسكو",
-      "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "stories",
-      "urgency": "normal",
-      "sourceName": "الجزيرة نت",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 750 أيام",
-      "createdAt": 1733299200,
       "saved": false
     }
   ]
