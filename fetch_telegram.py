@@ -197,6 +197,11 @@ def fetch_telegram_channel(ch: dict, limit: int = 12) -> list:
             title = (parts[0] if parts else raw)[:130]
             summary = raw[:260]
 
+            date_link = wrap.select_one("a.tgme_widget_message_date")
+            post_url = (date_link.get("href") or "").strip() if date_link else ""
+            if not post_url.startswith("http"):
+                post_url = f"https://t.me/{handle}"
+
             results.append({
                 "id": make_id(f"tg_{handle}", title),
                 "title": title,
@@ -209,6 +214,7 @@ def fetch_telegram_channel(ch: dict, limit: int = 12) -> list:
                 "sourcesCount": 1,
                 "timestampLabel": format_relative_time(ts),
                 "createdAt": ts,
+                "url": post_url,
                 "saved": False,
             })
             if len(results) >= limit:
@@ -250,6 +256,8 @@ def fetch_google_news_rss(queries: list, limit: int = 8) -> list:
                     except Exception:
                         pass
 
+                item_link = (item.findtext("link") or "").strip()
+
                 results.append({
                     "id": make_id("gn", clean_title),
                     "title": clean_title[:140],
@@ -262,6 +270,7 @@ def fetch_google_news_rss(queries: list, limit: int = 8) -> list:
                     "sourcesCount": 1,
                     "timestampLabel": format_relative_time(ts),
                     "createdAt": ts,
+                    "url": item_link,
                     "saved": False,
                 })
         except Exception as exc:
