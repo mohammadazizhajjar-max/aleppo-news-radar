@@ -2,17 +2,143 @@
   "telegram_channels": [
     {
       "id": "ch_1",
-      "handle": "PUT_CHANNEL_USERNAME_1",
-      "label": "ضع هنا اسم القناة الأولى (مثال: أخبار مدينة حلب)",
-      "regionId": "aleppo",
-      "enabled": false
+      "handle": "enabbaladi",
+      "label": "عنب بلدي",
+      "regionId": "auto",
+      "enabled": true
     },
     {
       "id": "ch_2",
-      "handle": "PUT_CHANNEL_USERNAME_2",
-      "label": "ضع هنا اسم القناة الثانية (مثال: أخبار مدينة الباب)",
+      "handle": "Radio_althawra_news",
+      "label": "راديو الثورة - أخبار",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_3",
+      "handle": "sana_gov",
+      "label": "وكالة سانا",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_4",
+      "handle": "AlekhbariahSY",
+      "label": "الإخبارية السورية",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_5",
+      "handle": "HalabTodayTV",
+      "label": "حلب اليوم",
+      "regionId": "aleppo",
+      "enabled": true
+    },
+    {
+      "id": "ch_6",
+      "handle": "minbij_region",
+      "label": "منطقة منبج",
+      "regionId": "manbij",
+      "enabled": true
+    },
+    {
+      "id": "ch_7",
+      "handle": "thawra_sy",
+      "label": "الثورة",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_8",
+      "handle": "alsouriyatv",
+      "label": "السورية TV",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_9",
+      "handle": "AlbabRmedia",
+      "label": "إعلام الباب",
       "regionId": "al_bab",
-      "enabled": false
+      "enabled": true
+    },
+    {
+      "id": "ch_10",
+      "handle": "albaldfm",
+      "label": "البلد FM",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_11",
+      "handle": "TelevisionSyria",
+      "label": "تلفزيون سوريا",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_12",
+      "handle": "RadioAlthawra",
+      "label": "راديو الثورة",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_13",
+      "handle": "guzelolalim",
+      "label": "guzelolalim",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_14",
+      "handle": "aliqtisadiya",
+      "label": "الاقتصادية",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_15",
+      "handle": "MCAG1",
+      "label": "MCAG1",
+      "regionId": "aleppo",
+      "enabled": true
+    },
+    {
+      "id": "ch_16",
+      "handle": "derhafer",
+      "label": "دير حافر",
+      "regionId": "deir_hafer",
+      "enabled": true
+    },
+    {
+      "id": "ch_17",
+      "handle": "SyriaDefence",
+      "label": "الدفاع السورية",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_18",
+      "handle": "jrabluscv",
+      "label": "جرابلس",
+      "regionId": "jarabulus",
+      "enabled": true
+    },
+    {
+      "id": "ch_19",
+      "handle": "AleppoGov1",
+      "label": "محافظة حلب",
+      "regionId": "aleppo",
+      "enabled": true
+    },
+    {
+      "id": "ch_20",
+      "handle": "murasil_amniun",
+      "label": "مراسل أمنيون",
+      "regionId": "auto",
+      "enabled": true
     }
   ],
   "google_news_rss": {
@@ -24,6 +150,6 @@
       "دير حافر OR جرابلس OR مسكنة OR السفيرة"
     ]
   },
-  "max_items_per_source": 12,
-  "max_total_items": 80
+  "max_items_per_source": 10,
+  "max_total_items": 120
 }
