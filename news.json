@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T22:44:59.453130+03:00",
-  "updatedAtLabel": "2026-12-24 22:44",
-  "count": 97,
-  "aiAnalyzedCount": 73,
-  "aiModel": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-24T23:33:54.177651+03:00",
+  "updatedAtLabel": "2026-12-24 23:33",
+  "count": 92,
+  "aiAnalyzedCount": 82,
+  "aiModel": "gemini-3.8-flash",
   "notifiedIds": [
     "tg_HalabTodayTV_41cd67f3f0",
     "tg_derhafer_cffff4e46f",
@@ -101,7 +101,9 @@
     "gn_a6bb81da62",
     "gn_e2a709ce0d",
     "gn_f7eaa3733f",
-    "gn_447c84c12b"
+    "gn_447c84c12b",
+    "gn_9f0a2bf0b7",
+    "gn_190e2fdf2c"
   ],
   "items": [
     {
@@ -114,7 +116,7 @@
       "sourceName": "مراسل أمنيون (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 44 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798138803,
       "url": "https://t.me/murasil_amniun/15634",
       "saved": false,
@@ -139,7 +141,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 50 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798138459,
       "url": "https://t.me/minbij_region/3029",
       "saved": false,
@@ -155,31 +157,6 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_thawra_sy_d94851ca76",
-      "title": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ #دمشق ماهر مروان إدلبي يتفقدان أوضاع مصابي تفجير المزة في مستشفى المواساة لل",
-      "summary": "وزير التعليم العالي والبحث العلمي مروان الحلبي ومحافظ #دمشق ماهر مروان إدلبي يتفقدان أوضاع مصابي تفجير المزة في مستشفى المواساة للمشاهدة على منصة فيسبوك على الرابط التالي: انضم الآن لقناة #صحيفة_الثورة_السورية على واتساب: 👇🏻",
-      "regionId": "aleppo",
-      "category": "health_edu",
-      "urgency": "urgent",
-      "sourceName": "الثورة (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
-      "createdAt": 1798135327,
-      "url": "https://t.me/thawra_sy/138280",
-      "saved": false,
-      "aiSummary": "وزير التعليم العالي ومحافظ دمشق يتفقدان أوضاع مصابي تفجير المزة في مستشفى المواساة.",
-      "aiFormat": "news_report",
-      "aiAngle": "تغطية رسمية لزيارة المسؤولين للاطمئنان على الحالة الصحية للجرحى.",
-      "aiShots": [
-        "لقطة واسعة لمدخل مستشفى المواساة الخارجي",
-        "لقطة متوسطة لوزير التعليم العالي ومحافظ دمشق خلال الزيارة",
-        "لقطة مقربة لسرير أحد المصابين مع إبراز الجهود الطبية"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "gn_bee3cdc5b3",
       "title": "زيارة مكتب القبائل والعشائر في حلب",
       "summary": "خبر مرصود عبر تيار المستقبل السوري (حلب وريفها).",
@@ -189,7 +166,7 @@
       "sourceName": "تيار المستقبل السوري",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798133490,
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHlQMzFfbW5xbmpILWZpc1RqNl9PaEpPckFCdTlLUmpRYVJXWjhMVDkxV2E2Uy1TNDlNMTZad0ZkVUhQcU9PZkpOTTNfQms1ckVBVFJYMUZVSnhsbW1nUnMzaW9tMjZCWFBHcFRrakZoSzQxaC1PSGRab2VhRUVLVUNwdWI?oc=5",
       "saved": false,
@@ -214,7 +191,7 @@
       "sourceName": "تلفزيون سوريا (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798131327,
       "url": "https://t.me/TelevisionSyria/100694",
       "saved": false,
@@ -239,7 +216,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798131115,
       "url": "https://t.me/minbij_region/3025",
       "saved": false,
@@ -289,7 +266,7 @@
       "sourceName": "Euronews.com",
       "sourceType": "موقع إخباري",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 3 ساعات",
+      "timestampLabel": "منذ 4 ساعات",
       "createdAt": 1798128049,
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLVNxc01Rc1J6ekRWMElRQk4zWUFud1dmeTZ5WVhHeHAtUXNaZ3RFa19XM0h0V293T2NtLV9nSXYyUFZxeXhxcHppQkZnWVAxbURJczdhSDkxaEUtQWhqZGI1ZnM2Z0tVeTV0a2xUZ2s3UkNxSW53UGEtRk55clIwVW9ON1RhY3p0MTZ6X0lGU0FkTHkwVDJkTlBBbGhtcDM1TmJXSlRoRnRsY0lrRVlfeV9XQkpRc1h3YlJ5dXlTTjdMZ2xtckxsQXE5RjFHUlk?oc=5",
       "saved": false,
@@ -305,29 +282,29 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_HalabTodayTV_56f308e7c9",
-      "title": "#عاجل | وزارة العدل: استكمال إجراءات الإفراج بحق 64 من المحكومين السوريين ضمن اتفاقية نقل المحكومين السوريين من لبنان لمتابعة أحدث",
-      "summary": "#عاجل | وزارة العدل: استكمال إجراءات الإفراج بحق 64 من المحكومين السوريين ضمن اتفاقية نقل المحكومين السوريين من لبنان لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
+      "id": "gn_190e2fdf2c",
+      "title": "جولة علمية لأكثر من 300 طالب من حلب في آثار إدلب",
+      "summary": "خبر مرصود عبر سانا (حلب وريفها).",
       "regionId": "aleppo",
-      "category": "emergency",
-      "urgency": "urgent",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
+      "category": "services",
+      "urgency": "important",
+      "sourceName": "سانا",
+      "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
-      "createdAt": 1798126974,
-      "url": "https://t.me/HalabTodayTV/144335",
+      "timestampLabel": "منذ 5 ساعات",
+      "createdAt": 1798125703,
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tSnktYmhNM1BvanNCMnN4QkdNRmp0eHZ3MExRbU4weHAwUXR5VmE3a3MwMXdHZ1VPWEhUMEROS3RCSks5VFQzb09n?oc=5",
       "saved": false,
-      "aiSummary": "وزارة العدل تستكمل إجراءات الإفراج عن 64 محكومًا سوريًا ضمن اتفاقية نقل المحكومين من لبنان.",
-      "aiFormat": "news_report",
-      "aiAngle": "تغطية قانونية لإجراءات الإفراج ولم شمل المفرج عنهم بعائلاتهم.",
+      "aiSummary": "أكثر من 300 طالب جامعي من حلب يشاركون في جولة استكشافية لآثار إدلب لربط الجيل الشاب بتاريخ وتراث الشمال السوري.",
+      "aiFormat": "aesthetic_reel",
+      "aiAngle": "شغف الشباب وانبهارهم بتفاصيل الآثار الحجرية القديمة في رحلة تعليمية جماعية.",
       "aiShots": [
-        "لقطة واسعة لبوابة مركز الإصلاح والتأهيل",
-        "لقطة متوسطة للمفرج عنهم أثناء إنهاء أوراقهم الرسمية",
-        "لقطة مقربة لتوقيع الأوراق واستلام الثبوتيات الشخصية"
+        "لقطة واسعة ومتحركة للطلبة وهم يتجولون بين الأعمدة الأثرية الرومانية",
+        "لقطة قريبة لطالب يدون ملاحظات ويلتقط صوراً بهاتفه لنقش أثري قديم",
+        "لقطة متوسطة للوجوه المبتسمة للطلبة أثناء استماعهم للمرشد الأثري"
       ],
       "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_MCAG1_173974f26c",
@@ -339,7 +316,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798124067,
       "url": "https://t.me/MCAG1/16464",
       "saved": false,
@@ -355,56 +332,6 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_HalabTodayTV_41cd67f3f0",
-      "title": "وزارة الصحة: 📌 نطلق الحملة الوطنية للتلقيح ضد شلل الأطفال في 3 كانون الثاني 2027 تحت شعار \"من بيت لبيت\" 📌 الحملة تستمر 4 أيام وتست",
-      "summary": "وزارة الصحة: 📌 نطلق الحملة الوطنية للتلقيح ضد شلل الأطفال في 3 كانون الثاني 2027 تحت شعار \"من بيت لبيت\" 📌 الحملة تستمر 4 أيام وتستهدف أكثر من 3.5 ملايين طفل في مختلف المحافظات من عمر يوم حتى 5 سنوات بغض النظر عن جرعات التلقيح السابقة لمتابعة أحدث الأخبار والتط",
-      "regionId": "aleppo",
-      "category": "health_edu",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
-      "createdAt": 1798121821,
-      "url": "https://t.me/HalabTodayTV/144326",
-      "saved": false,
-      "aiSummary": "انطلاق الحملة الوطنية للتلقيح ضد شلل الأطفال شعارها من بيت لبيت لتستهدف 3.5 ملايين طفل.",
-      "aiFormat": "service_report",
-      "aiAngle": "متابعة ميدانية لفرق التلقيح الطبي وهي تبدأ عملها في الأحياء السكنية.",
-      "aiShots": [
-        "لقطة واسعة لعنصر صحي يحمل حقيبة اللقاح ويدخل أحد المنازل",
-        "لقطة متوسطة لعاملة صحة وهي تعطي طفلاً جرعة اللقاح الفموية",
-        "لقطة مقربة لكرت التلقيح وسجلات الحملة الوطنية"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "tg_HalabTodayTV_9debb1d206",
-      "title": "وزارة الخارجية: سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين لمتابعة أحدث",
-      "summary": "وزارة الخارجية: سوريا تهنئ ليبيا بمناسبة عيد الاستقلال وتؤكد حرصها على تعزيز أواصر الأخوة ‏وتطوير التعاون بين البلدين لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
-      "createdAt": 1798118382,
-      "url": "https://t.me/HalabTodayTV/144324",
-      "saved": false,
-      "aiSummary": "وزارة الخارجية السورية تبرق بالتهنئة لدولة ليبيا بمناسبة عيد الاستقلال وتؤكد تعزيز التعاون.",
-      "aiFormat": "news_report",
-      "aiAngle": "إبراز العلاقات الدبلوماسية والرسائل الرسمية المتبادلة بين البلدين.",
-      "aiShots": [
-        "لقطة واسعة لمبنى وزارة الخارجية السورية",
-        "لقطة متوسطة لعلمي سوريا وليبيا مرفرفين معًا",
-        "لقطة مقربة لبيان التهنئة الرسمي الصادر عن الوزارة"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "tg_aliqtisadiya_1a5a144c5c",
       "title": "35 طلباً لدخول سوق الدفع الإلكتروني في سوريا تلقى مصرف سورية المركزي نحو 35 طلباً من شركات محلية وأجنبية للحصول على تراخيص لمزاولة",
       "summary": "35 طلباً لدخول سوق الدفع الإلكتروني في سوريا تلقى مصرف سورية المركزي نحو 35 طلباً من شركات محلية وأجنبية للحصول على تراخيص لمزاولة أنشطة الدفع والتحويل الإلكتروني في سوريا، وفق تصريح المدير المشرف عمر الحلبي لوكالة \"سانا\". وبدأ المصرف منح التراخيص المبدئية لشر",
@@ -414,7 +341,7 @@
       "sourceName": "الاقتصادية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798117505,
       "url": "https://t.me/aliqtisadiya/3635",
       "saved": false,
@@ -430,31 +357,6 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_HalabTodayTV_57dcaf530a",
-      "title": "الاتحاد السوري لكرة القدم يعلن فسخ العقد بالتراضي مع المدير الفني للمنتخب الأول خوسيه لانا وجهازه الفني لمتابعة أحدث الأخبار والتط",
-      "summary": "الاتحاد السوري لكرة القدم يعلن فسخ العقد بالتراضي مع المدير الفني للمنتخب الأول خوسيه لانا وجهازه الفني لمتابعة أحدث الأخبار والتطورات في سوريا انضموا إلينا 👇 @HalabTodayTV",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "حلب اليوم (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
-      "createdAt": 1798117186,
-      "url": "https://t.me/HalabTodayTV/144319",
-      "saved": false,
-      "aiSummary": "الاتحاد السوري لكرة القدم يفسخ عقده بالتراضي مع المدير الفني للمنتخب الأول خوسيه لانا.",
-      "aiFormat": "news_report",
-      "aiAngle": "تغطية رياضية لقرار الاتحاد وتأثيره على مستقبل المنتخب الوطني الأول.",
-      "aiShots": [
-        "لقطة واسعة لملعب كرة قدم رئيسي في سوريا",
-        "لقطة متوسطة لشعار الاتحاد السوري لكرة القدم",
-        "لقطة مقربة لبيان الاتحاد الرسمي الصادر بشأن فسخ العقد"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "tg_jrabluscv_92d698c83e",
       "title": "وزارة الزراعة: 📌 ندعو مزارعي الأراضي ضمن سرير نهر الفرات لاتخاذ احتياطات لحماية ممتلكاتهم إثر احتمال ارتفاع منسوب المياه 📌 الارتفا",
       "summary": "وزارة الزراعة: 📌 ندعو مزارعي الأراضي ضمن سرير نهر الفرات لاتخاذ احتياطات لحماية ممتلكاتهم إثر احتمال ارتفاع منسوب المياه 📌 الارتفاع المتوقع ناجم عن زيادة الواردات المائية التركية وفتح بوابة المفيض رقم 3 بسد الفرات 📌 ندعو لإخلاء الأراضي المنخفضة القريبة من النه",
@@ -464,7 +366,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 ساعات",
+      "timestampLabel": "منذ 8 ساعات",
       "createdAt": 1798115477,
       "url": "https://t.me/jrabluscv/2323",
       "saved": false,
@@ -489,7 +391,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 ساعات",
+      "timestampLabel": "منذ 8 ساعات",
       "createdAt": 1798114998,
       "url": "https://t.me/jrabluscv/2319",
       "saved": false,
@@ -514,7 +416,7 @@
       "sourceName": "منطقة منبج (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 ساعات",
+      "timestampLabel": "منذ 8 ساعات",
       "createdAt": 1798112997,
       "url": "https://t.me/minbij_region/3024",
       "saved": false,
@@ -539,7 +441,7 @@
       "sourceName": "الحل نت",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798111906,
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVEdiVkdtcHltN1FwR05BVzFwZ0JGOXhGNmdZbkd0bS1XN3BzWGdIZWlzbTllVi03a2s1NC05ak1iMXBrUXdEYkV5Y2Z2M1UyUm1WY0M1ZDdFQTFncTljWjdQQ0JOM3JWZVU1ZG5lNXlvZEpPZjhiaGF0VlROS2IxNGpZV2ZaUmExMmpLS0U2SGU5ZFFjaEZlbGJSUkJvb08wY3dQNkpPSHA3YzJfRmNyVzNRcThwTFpYWmpYYXJMTHdiWlNSbUQxcEF3UmdIZVA3QThjTTlnN1ZtSkdsX3lvRnZZNVNkYjU3SUcwdnBqYk5wLWJNUTBSdUlYc0RVeUtuVTdPbkNSdlFPaC03Q1RhaW5yMElpZDVOTjRuT1dQc2J3Vm9zRWpBTmFNOW16T3JpV3BGT0djdXRpclAtcGcyYmxDblVPdw?oc=5",
       "saved": false,
@@ -564,7 +466,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798111199,
       "url": "https://t.me/albaldfm/6943",
       "saved": false,
@@ -589,7 +491,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 10 ساعات",
+      "timestampLabel": "منذ 11 ساعات",
       "createdAt": 1798104223,
       "url": "https://t.me/MCAG1/16463",
       "saved": false,
@@ -614,7 +516,7 @@
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
       "sourcesCount": 3,
-      "timestampLabel": "منذ 10 ساعات",
+      "timestampLabel": "منذ 11 ساعات",
       "createdAt": 1798102122,
       "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOMk9aaGc4UFdpVzhqeUl2a0RLanJMamdfNWx1QkgyclRLelBKUmFaTjd5UzVqVUlPM180elEtSmhCWjZjemhFel9CdGNuZUZfa09ORkpVOGh2VmZBVFVHNFNJRFNndEJFd3Z5cml6THNVRDRhT1ZpSjZDc3Nxc3dRdTUwWmI1M3pJWlh1VEM5Umg4eDNDVm9iSGdqaW5UaUxmNEJITzJ2V0I2UklFTjRPck0zLWZXSUt6QXQzMkdmZ0NZcDhRV2o5MW5BbG5iZ2JnOExxRUtsNzFTWW04RlNLdVZta3Nhb3dwUU8wTXpJRFdabHlFQk5SbVl5enFqOTlPOVZGd3VJSGplSjhnVnlhYU9qZVRNWGVrdTFFTzhwdmRKNnN3cldQeW5JSVRCR2dTOHVWQXY3WFVjb3lYYXNkTjBTOGhXYXF2YnlDUXZjTjFWWkFLRlZCTlJpaWhncXFPSFhwN3h2NXNMLXpsNl9oclhtREpfeDlUdmdNRUdvQXE1OXBXb21vMXl2NVJ1ekYySFc3ZjI3RdIBnANBVV95cUxNNXlDbWFPU2JmVE95VFhURElpU19nbWIxTVczQ2x0eEtTUzhJME9RcTRhYVV1SDFPQnNZcEtFbjBYMXQwQjVVdWVuU2JQUkF5d0hKcUJkeEkwc1ZLQThUTVkwZWxnX2QwUEZib2dlNGFmLWdKUm9LU2VMWDBZQklqRjNqSmcteXgyYWtlWWk0U2diazRMY1htQ3FPOHYtVEttR3Z3dzVJX3lEZkhEdU91ME5sQmRKYzRqUVJ1UkxVdnhPRjN3Y2ZyR1NqM0hFczJORW5nRFhqR2dVb0JsYUdISHkzRlNTWVRsbG1ISnJrVHhELTdoMXlJR25rNjhjYTVZREhOTkRWY0dyTFBFQnVFcUVZN2E1SG5aVmc2RDVnYzRTeEx6N0hXMnhiUmdSYnBHZlJJaUR5NXkwVy1QVWNUa19BS1dxUkxYeTZtQ0tUbWg4YUJVUGpUd0tWTU5GMHVmenRJMWUwT19BdkYzUHBaNC14RU1Nb2FudFFZQnp0OG5vakNNcXlFU2RsTl9PLUZNMHpWZ2w5Q2ROUlJX?oc=5",
       "saved": false,
@@ -639,7 +541,7 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 11 ساعات",
+      "timestampLabel": "منذ 12 ساعات",
       "createdAt": 1798099703,
       "url": "https://t.me/derhafer/1684",
       "saved": false,
@@ -664,7 +566,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798055824,
       "url": "https://t.me/jrabluscv/2314",
       "saved": false,
@@ -692,7 +594,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798053747,
       "url": "https://t.me/albaldfm/6941",
-      "saved": false
+      "saved": false,
+      "aiSummary": "استعادة نوستالجيا الترامواي في ذاكرة حلب واستشراف دوره الغائب كحل بيئي وتراثي لحركة السير العصرية.",
+      "aiFormat": "aesthetic_reel",
+      "aiAngle": "المقارنة البصرية بين صخب حركة السير الحالية وسكينة مسار الترامواي التاريخي وسط المدينة.",
+      "aiShots": [
+        "لقطة متحركة لشارع التلل أو باب الفرج بزاوية منخفضة ترصد حركة المارة والسيارات الحالية",
+        "لقطة قريبة لصورة أرشيفية بالأبيض والأسود للترام في حلب معروضة على شاشة هاتف أمام المشهد الحقيقي",
+        "لقطة جمالية بتصوير بطيء لغروب الشمس ينعكس على أسفلت شوارع حلب العريقة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_RadioAlthawra_998e949b7d",
@@ -707,7 +619,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798050836,
       "url": "https://t.me/RadioAlthawra/33368",
-      "saved": false
+      "saved": false,
+      "aiSummary": "أطباء مغتربون قادمون من ألمانيا ينقلون خبراتهم الحديثة في جراحة المفاصل المعقدة بمشفى حلب الجامعي.",
+      "aiFormat": "human_report",
+      "aiAngle": "أمل المرضى بالشفاء وإنهاء معاناتهم مع الحركة بفضل مبادرة الأطباء المغتربين.",
+      "aiShots": [
+        "لقطة قريبة ليدي الجراح والأجهزة الحديثة تحت إضاءة غرفة العمليات المركزة",
+        "لقطة متوسطة لطبيب ألماني يشرح حالة سريرية لطلاب الطب المقيمين بالمشفى",
+        "لقطة إنسانية لمريض مسن يحاول الوقوف بابتسامة بعد نجاح العملية الجراحية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_albaldfm_e5b5d98074",
@@ -722,7 +644,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798043762,
       "url": "https://t.me/albaldfm/6940",
-      "saved": false
+      "saved": false,
+      "aiSummary": "وفود الأطباء المغتربين تواصل عملياتها النوعية وتدريب الكوادر المحلية في مشفى حلب الجامعي لتحسين الرعاية الصحية.",
+      "aiFormat": "service_report",
+      "aiAngle": "نقل المعرفة والتقنيات الطبية الحديثة لجيل الأطباء المقيمين لخدمة المرضى ذوي الدخل المحدود.",
+      "aiShots": [
+        "لقطة واسعة لرواق مشفى حلب الجامعي وازدحام المراجعين في انتظار دورهم",
+        "لقطة قريبة للشاشة الطبية ومراقبة الفريق للعملية الجراحية التخصصية",
+        "لقطة متوسطة لنقاش علمي دافئ بين طبيب مغترب ومقيمين حول تخطيط حالة مريض"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_MCAG1_8a0893459a",
@@ -737,7 +669,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798043179,
       "url": "https://t.me/MCAG1/16458",
-      "saved": false
+      "saved": false,
+      "aiSummary": "بدء مرحلة تركيب سقف صالة الحمدانية لكرة السلة في حلب ضمن مشروع تأهيل المنشآت الرياضية الكبرى.",
+      "aiFormat": "service_report",
+      "aiAngle": "عزيمة ورشات البناء وعودة النبض لأكبر صرح رياضي مغلق في سوريا.",
+      "aiShots": [
+        "لقطة واسعة من زاوية منخفضة لرافعة عملاقة ترفع الهيكل المعدني لسقف الصالة",
+        "لقطة قريبة لعمال البناء يرتدون الخوذات ويقومون بلحام وتثبيت العوارض الفولاذية",
+        "لقطة عامة لبقايا مدرجات الصالة الفسيحة بينما تتسلل خيوط الشمس من السقف المفتوح"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_minbij_region_fd45d076b2",
@@ -827,7 +769,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798038145,
       "url": "https://t.me/MCAG1/16454",
-      "saved": false
+      "saved": false,
+      "aiSummary": "مكافحة المخدرات بحلب تتلف كميات ضخمة من الحبوب المخدرة والمؤثرات العقلية بإشراف القضاء العسكري.",
+      "aiFormat": "news_report",
+      "aiAngle": "إجراءات حماية المجتمع والشباب من آفة المخدرات عبر إتلاف الضبطيات ميدانياً.",
+      "aiShots": [
+        "لقطة مقربة لأكياس الحبوب المخدرة والمواد المضبوطة المجهزة للإتلاف",
+        "لقطة متوسطة لضباط ولجنة الإتلاف أثناء مطابقة السجلات وتوثيق المحاضر",
+        "لقطة واسعة لألسنة اللهب والدخان أثناء عملية حرق وإتلاف الكميات في محرقة خاصة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "gn_525fe9c6fb",
@@ -842,7 +794,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798036201,
       "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQMmJBd2ZoTE94TjFwdnJ2ZjNOMms2Y3pTanJBVUs0X3gtREtkQkxGUTdYa2x3MkFJWHRjMDBMellQVUdFd3NDWEk1UG5sSGpWb2k4dnR6WFZOa28wWDNwTDZFSVlJNVFBZ3I3bkcwZFVTRWZrNGtMMGxuZnNWeDh0SUZEQlZUU0MwczNXcGxtR2s2N19Vb0FhZ2x3a1gyakJ5LXdGSlBja1JPcG9TbnlBOV9ZMTJpM1hBYTdOVUtuODFZZ1U1MEhpSXFseHpGcW4ydVJWVVY3Rm1pNVBnYTQydVZ5eC1aMXVRTENqY1A5OS1aN0thZVAtczZ6MmNoSjM5aGY5U3M4bHU1dTJUSmljQ2hsb3ZSVGJqai1jeWtBWjhpUmVscFRja1B4cXNOLThqQk9mdnRGakFWOGtoMWw4TktMNlljTGZ4T1FaVjBRTjd3UlJxR2syNmZIeFhodGdNZlJZZUIyMkdlSUZ3OVhUcVViLWw1MHpEcDlORHRLa1BEZVpKNGFaUzczNkkzbXRPOWFRdUplb1ZVRVE0VG9GdkhQeTg1UlNvUWFpYU5NSVVOd3JpRXNubF9pVlM5TEh1T1ZtOUlTbVV6cERRSi13UjlMeE5XczJZZ2hscDdLTm5nZFQzai1VTUtSQ1A5Y2U4aGJZdHBRdDZfOFEwMnZ4QmgwU29QeDF6V1VBT0VJSFJnYjg5UWM2TElfTHlDOWVzTG5sRE9xQ0p1NXB2bXRCcy1xZGFlNnAxUVpNa082Q3BDelpXeTkzVDNoWG5rdmhsZHNaSW9pN3pxT3BhRlJz?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "أسواق حلب القديمة تنبض مجدداً بالحياة مع عودة صناعة صابون الغار الحلبي العريق وحركة الزوار بين أزقتها.",
+      "aiFormat": "aesthetic_photos",
+      "aiAngle": "جماليات التراث الحلبي وتناغم رائحة الغار مع حجارة الأسواق التاريخية المرممة.",
+      "aiShots": [
+        "لقطة قريبة لمكعبات صابون الغار المكدسة بأهرامات هندسية مميزة وخاتمها التقليدي",
+        "لقطة فنية للضوء المتسلل من فتحات السقف الحجري لخان قديم على البضائع المعروضة",
+        "لقطة متوسطة لحرفي حلبي مسن يقطع الصابون اليدوي بحبل مخصص بحرفية عالية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_albaldfm_b8dbd837d0",
@@ -932,7 +894,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798030637,
       "url": "https://t.me/albaldfm/6938",
-      "saved": false
+      "saved": false,
+      "aiSummary": "إطلاق أعمال إزالة الركام والأنقاض في قرية بلنتا بريف حلب الغربي لتمهيد الطريق لعودة الحياة وفتح الشوارع.",
+      "aiFormat": "service_report",
+      "aiAngle": "عودة الأمل إلى شرايين القرية بفتح الأزقة المسدودة بالركام أمام حركة السكان.",
+      "aiShots": [
+        "لقطة واسعة لآلية تركس ترفع كتل الركام الكبيرة من شارع ضيق في قرية بلنتا",
+        "لقطة قريبة لشاحنة محملة بالأنقاض أثناء تحركها والغبار يتصاعد خلفها",
+        "لقطة متوسطة لأحد أهالي القرية يتابع العمل بارتياح أمام باحة منزله"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_MCAG1_88e87618d7",
@@ -947,7 +919,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798027335,
       "url": "https://t.me/MCAG1/16453",
-      "saved": false
+      "saved": false,
+      "aiSummary": "جولة تفقدية لمتابعة صيانة وترميم مراكز السجل المدني بجبل سمعان بريف حلب لتسهيل استخراج وثائق المواطنين.",
+      "aiFormat": "service_report",
+      "aiAngle": "تأهيل المراكز الحكومية لإنهاء مشقة سفر أهالي الريف إلى المدينة لإنجاز معاملاتهم.",
+      "aiShots": [
+        "لقطة متوسطة لوفد التفتيش داخل مبنى النفوس أثناء فحص أعمال الدهان والتجهيز",
+        "لقطة قريبة لعمال البناء أثناء تمديد الكابلات الكهربائية وشبكات الحواسيب",
+        "لقطة واسعة للمبنى من الخارج مع لافتة المركز وسط حركة الأهالي في المنطقة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_albaldfm_ae0d976c00",
@@ -962,7 +944,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798024531,
       "url": "https://t.me/albaldfm/6937",
-      "saved": false
+      "saved": false,
+      "aiSummary": "البريد والتأمينات يشددان على تثبيت وكالات قبض الرواتب التقاعدية لضمان صرفها دون انقطاع عبر المكاتب.",
+      "aiFormat": "service_report",
+      "aiAngle": "إرشاد المتقاعدين والوكلاء لكيفية تحديث بياناتهم لتفادي تأخير استلام مستحقاتهم.",
+      "aiShots": [
+        "لقطة مقربة لأوراق وكالة رسمية وبطاقة التأمينات في يد وكيل متقاعد",
+        "لقطة متوسطة لموظف البريد وهو يدقق البيانات على شاشة الحاسوب أمام نافذة الصرف",
+        "لقطة واسعة لطابور المتقاعدين المنتظم داخل صالة البريد المركزية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_albaldfm_115e21d52f",
@@ -1002,7 +994,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798019562,
       "url": "https://t.me/albaldfm/6935",
-      "saved": false
+      "saved": false,
+      "aiSummary": "حلب تعزف لحن البقاء والأصالة بلقطات بصرية تخلد هيبة قلعتها وتفاصيل أحيائها المفعمة بالحنين والجمال.",
+      "aiFormat": "aesthetic_photos",
+      "aiAngle": "الروح الشعرية لعاصمة الشمال بين عراقة الحجارة وسحر الغروب وتفاصيل الحياة اليومية.",
+      "aiShots": [
+        "لقطة بانورامية واسعة لقلعة حلب مع إضاءة الغروب الذهبية الدافئة",
+        "لقطة قريبة لفنجان قهوة وبجانبه ياسمينة على شرفة حلبية قديمة تطل على زقاق معتق",
+        "لقطة ليلية ساحرة لأضواء شوارع المدينة تنعكس على مآذن وأقواس العمارة القديمة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_MCAG1_7285bd6b34",
@@ -1017,7 +1019,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1798016934,
       "url": "https://t.me/MCAG1/16445",
-      "saved": false
+      "saved": false,
+      "aiSummary": "وقفة 'العودة والوفاء' في حي السكري بالذكرى العاشرة لتهجير أهالي حلب للتأكيد على التمسك بحق العودة وإعادة الإعمار.",
+      "aiFormat": "human_report",
+      "aiAngle": "مشاعر الوفاء والشوق لأحياء مهدمة يتمسك أبناؤها بحق العودة والحياة فيها.",
+      "aiShots": [
+        "لقطة قريبة لعينين تفيضان بالدموع لامرأة مسنة تحمل صورة منزلها المدمر بحي السكري",
+        "لقطة متوسطة لمجموعة أطفال وشبان يرفعون لافتات تطالب بإعادة إعمار الحي والعودة",
+        "لقطة عامة واسعة للمشاركين مجتمعين بين الأبنية المتضررة وسط أجواء وجدانية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "gn_398d0e63a2",
@@ -1032,7 +1044,17 @@
       "timestampLabel": "منذ يوم",
       "createdAt": 1797973939,
       "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNVzFjR1h0T1RzY3NiWFgxQk5BNi1BTU9pY3pNNWdzMkxULWd3WEJXT2Y4d2FmQmU4UF9BOV9ldjZNQ1Zkd1hkcXcyNWthc3J6Q2tnTExTVVY1ejJURkUzSmFSUm56M21rWENFMGhCU3dtZy1NdF9kOFlqVFVVNndsUDFTbXlKQWtJRkV1Z2RETzBFRE1tcUZRcl9DUzdtS3hwX1dVSEN2MHFFS1BDakJLNFhYcXNiQmNBaFJjZnVqWmJQeU45YU0xdzh3anpPSVZDZ3R0VFA1d2tRRXktWHVBbERmMC1VNmtVSHNObkJtaWJ0ZjQxdUlNcEFOX0lhUG9RWldXSGJlVlBLTzItSVpuM0c2SnJWVTAtMi1Yd3N5eWd4Mzl3OVJNdmZKbmxtSHZoMXRpQ2V5c0MtbHRHMHNFSjFJcVNvU3ZKbW5YX0R3VmdRQjdyZzhGR1JWeEdoQm5NM18wRE5TWHRvay03RWdjT1VEYTlXeEcwM3JOUVl0eHJkOENJVVRwckZBYzFpVjdaZmhHeTJyN0Y1Q3hZTURoOFhobzNORGVrallmU2ZkUU1ZRWJwbG52TWh1TTVKUGdWNDdlQkJlMDFEZlQ4R0tLNGtteUQwTmg1aWp2TEtwVWs1aVRuRXZZb2JDMA?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "نادي أهلي حلب يواصل زحفه القوي نحو صدارة الدوري السوري الممتاز متسلحاً بجماهيره في 3 مواجهات نارية.",
+      "aiFormat": "news_report",
+      "aiAngle": "شغف الجماهير الحلبية واستنفار الكتيبة الحمراء لحسم معركة لقب الدوري الممتاز.",
+      "aiShots": [
+        "لقطة مقربة لكرة القدم تلامس شباك المرمى أثناء تدريبات هجومية مكثفة",
+        "لقطة متوسطة لمدرب الفريق وهو يوجه التعليمات التكتيكية الصارمة للاعبين بالملعب",
+        "لقطة حماسية واسعة للمدرجات الممتلئة بأعلام نادي أهلي حلب وهتافات الجمهور"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_albaldfm_6aa5fb787f",
@@ -1097,7 +1119,17 @@
       "timestampLabel": "منذ 2 أيام",
       "createdAt": 1797940976,
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUFRnSjV6Nzk3SzR0RXROQzFidFBhUmRfbU1RZEtqT3pZTFF5b2wzUHRFUkJTRE8wdURyaU1FdzZGX0N3VnEwc1ozbm5feWZRbkg3aXNfUVpwSzhHYXI2RWVibmZneVBwdFZtMWF0QXBPak9qdHNvOHBtemVUNElER1d4SjlvZ2lFNzBxZ1h6OUpYbXlBZnlCdFBKcHUwU3BpY3VMc19BaHFZOFhQUzAtVEJFNHFNM1BGWW9TSjVldnJhVERxLVA0al9uOW85VEFfam5UTkNiQk82enJjc2VpRVdJZmxaOEItWUd0UldycFJGazJ4ZC1WY0I4MTItT0hfcVVUeHZrWUVXZTFIRXcxRjI3RkhDYmo3djdRMXluWms3LTdnOXhkQUpFRWVicEt2cUk4aWx5Qy1IdG8wZ2NsUUtzc3AwUWl2VHVN?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "توقيع عقد استثماري سوري قطري بقيمة 150 مليون دولار لإعادة تأهيل وصيانة طريق دمشق حلب الدولي الحيوي.",
+      "aiFormat": "service_report",
+      "aiAngle": "الأثر الاقتصادي الحيوي لترميم الشريان البري الأهم بين العاصمة دمشق وعاصمة الشمال حلب.",
+      "aiShots": [
+        "لقطة واسعة متحركة للشاحنات وقوافل البضائع السالكة لطريق دمشق حلب الدولي",
+        "لقطة قريبة لمهندس يدقق خرائط ومخططات تأهيل مسار الأوتوستراد في موقع العمل",
+        "لقطة بزاوية أرضية منخفضة لآليات رصف الأسفلت الحديثة وهي تبدأ تسوية الطريق"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "tg_AlbabRmedia_f63c97ef0c",
@@ -1349,7 +1381,7 @@
       "sourceName": "إعلام الباب (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 3 أيام",
+      "timestampLabel": "منذ 4 أيام",
       "createdAt": 1797797248,
       "url": "https://t.me/AlbabRmedia/6957",
       "saved": false,
@@ -1499,7 +1531,7 @@
       "sourceName": "إعلام الباب (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 أيام",
+      "timestampLabel": "منذ 6 أيام",
       "createdAt": 1797625383,
       "url": "https://t.me/AlbabRmedia/6956",
       "saved": false,
@@ -1653,21 +1685,6 @@
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "gn_70c7633e4d",
-      "title": "بعد 14 عاما من التوقف.. مصر للطيران تعود إلى حلب بـ4 رحلات أسبوعيا",
-      "summary": "خبر مرصود عبر قناة الغد (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "قناة الغد",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 18 أيام",
-      "createdAt": 1796567447,
-      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPZ0puZWR1bEJOTF9WYzQxZHZqbDU5NkhYR3hJcnJDR0doRWRGaDhNMnc3b0QweU0xd1hFZkRTUWJyVklNeG1qdjBfSmd6b1lhWmhCQlRudUpYUUx5Y3dBSjFJaDdPR0tqTVQ4VHVpcXZzbkgwU2RDWFBqT2x1a0x0RDV4ZU5OMzBMZDhmUU5LQVJsMk55M0trQ0JNYmVCeDd1OV9XUEZRT3F1SFNWT2hBOGhXcWcwOFhYZzFPY1pQUmE1ZHBHRG5EbFpMcEVXdzJtRXpXR01BRTZSc3lPS3dlZVUtMW8wdGRtTE9IelJCUTBXZUxUeWhQSE5pbUdXZGZEZmQtMk41OUQzVVQwc2FHU0huWlJhUjBISFhoTEtwOTFHZmp5Qk0ySGFUQU9md1RFM0lnWGg4ajR0allJQ3RkTTJkTUlqcGQzSG1zTlFRcHQ4Zmo3UDEwajJBZ3d1aEp2SDV3MlYydXdud0lmdmVyWkxuUFJNc2pUY1RqMEtDQkR0SFhvOW9NS3Y5TlFIWmpaTC1LVWFYMHZJSlVpdGdGd1FrcHRyTGRiRm45ZHB2ZC1LdkhsTlk5azQzNVdjODZCVENQLWJEY3NyTldJbkFtM2o2SVo3UXlBNm5hTms1VEFTRDdGZnQ2M01qUVdvQ1djZHU0X0JLM1lYSVBtMUktdHMwMHY5RnZaRW5mVDV2aXhiOGRJek1fQmJRaWlVYnFSYXlLM2FrZnE4R3U3QU5PNEFMMXo?oc=5",
-      "saved": false
     },
     {
       "id": "gn_00be70f32b",
@@ -2175,31 +2192,6 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "gn_b8189ba66b",
-      "title": "شهادات نازحين من دير حافر عادوا إلى ديارهم بعد انسحاب \"قسد\"",
-      "summary": "خبر مرصود عبر العربي الجديد (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "العربي الجديد",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 338 أيام",
-      "createdAt": 1768896000,
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPaGtqbHExbVBHUWM4WG5KTWR6NjUyMERJMTg4SllhY0NtN0tZSEFrVXdQNjNpTlRHWTVBTkswQlk3NWg3VHZIa2kwQmFhaXdsaE9RWTZ1U2RWNThWSlBHa0MtdUQtaHZSR1RQRGtNRnY3Ukw4MEhGUDJic2luS2tnZVVYdHNTNEk0ZFo2U2c5LWsxQ01Bekk5YldTVFBubWhsdk1xMWFuXzVscXNPTFYzNkltcm9EeU9maVJLcnRURTVRcmc2WHhJY25CdkZOUXlKMC1zamE0ZmlXdnBqSV9yZHR2LVNqcGlCN3FPclNnYXRlRVdaU09XMF9EbGFyTWd1ajNiQ240UnlsTkwwcXV6VEg0VDJSSi04WmI0X09nd3RuQzlJMjJGdW55S1d1Z3E2OU5Ebks3THlpZF9nYlpTaW5GNERZQWFlNFphN1pBMmdodVBJSnotY05VRXAzQmZWS08xemp4aEhtcWVST1RJODY2cjAzUWR2MDVBRFVvVjFlLXF5eXRWdW9uODNSQkx4ZlBTYVVidU9ZU1E2bWJ2Q2d0M01hMmZqYjhzTzJJaWpaT3lDZWVtdWhUcWtfcUwzclA5NDZfa1pGdw?oc=5",
-      "saved": false,
-      "aiSummary": "شهادات حية لنازحي دير حافر العائدين إلى منازلهم بعد انسحاب قوات سوريا الديمقراطية.",
-      "aiFormat": "human_report",
-      "aiAngle": "إنساني وثائقي ينقل مشاعر العودة والاستقرار للبلدات المحررة.",
-      "aiShots": [
-        "لقطة مقربة لمسن يقبل عتبة داره المدمرة جزئياً عند عودته.",
-        "لقطة واسعة لعائلات تتفقد منازلها المتاخمة للشارع الرئيسي.",
-        "لقطة متوسطة لأطفال يلعبون وسط الحارة بعد عودتهم مع أسرهم."
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "gn_7358c7a295",
       "title": "مشاهد حصرية.. الجيش السوري يؤمن انسحاب عناصر \"قسد\" من دير حافر",
       "summary": "خبر مرصود عبر الجزيرة نت (حلب وريفها).",
@@ -2223,6 +2215,31 @@
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gn_9f0a2bf0b7",
+      "title": "الجيش السوري يدعو المدنيين لعدم الدخول إلى منطقة دير حافر",
+      "summary": "خبر مرصود عبر سكاي نيوز عربية (حلب وريفها).",
+      "regionId": "deir_hafer",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "سكاي نيوز عربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 341 أيام",
+      "createdAt": 1768636800,
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOa0FuYlhJTXlQTWlUdEUzcnJydjEyNE5BQ3B3MDJaT0RYTS1QSGlBNWtvazExRVhBaUFpU25pbFlsMTBERDJ4NWFaTlNkelh6R3pleHFOYWdPQksySzB5VkhmV0dRVjNTRkpvb2JSTVJzV3ZvVllFR1RualFXRDVDbGdXRV9yU1ZmQzgzNEtCX3lJa01ybDZsUWlYYW1xNG1Sb2VzRWJWaXY0b05ZOWRCVkxqUUdTQTRfZHhQZ2licFNRSTdwcU1DdEJubnczUW9ZYzIyYkxlcnV0LXFGV2RLeF9EanF3bXc5V25LQ1dzcHR0OUYxaE1obFc3MDdCOGJTZUZrS1NfQWdJTGxRdjNaRnJUdXgwRnQzREF1Y2VGVFo3dWlBV0U1c01LcDFCZkdFS2NNUGtPVkVhY054VUpwVWMyVEVXeU9yOW5JeUdHamVOZ05RanlhcXZuOWJEb09mdVQ0QlRnaWp4M2E1d2lFdS1LQW9ZUTlGeWJPd2NpcHN3YXA4VFlWamJNa01tczBDNnJkYWtLcFBFR0NWRnFaTnlRRU45cnd3dU1LdjRMLVpsOEQyMUpmT3hfcFBIQjF0U1hzRFFVRmlZWi1CQ1JLZ1pR0gHXA0FVX3lxTE1VSENBa0FacmQ3aFViS1VWVGVybklBY29CSHNUZmRoUmNKOUY2U1oyNnVhMHFsOEhVbVplLVFUTFk3dVpEVXM1cmpDc0JaVk42ZV82REh1dHZmRW9MWW91STJHcnBBUW52ODFtQzExU3I3U2hlNUMwY1hiNmhCd3d0Znd4cGtldVQwbVlJME0zcWwxMVF2T1ZYdmJJSi1qdW9qVWxlc0lrcnRLSGFSMmNPV0ZlOW40M2xzcWNhTWprR2Q5OVBqeGRnNUpib3dBbElWbWdfTklaVTVxd0JTUzZsMGlNcjlVN2FlTmZmRDI2T1dGb1ZGOHVlQlh6SWhMc0lyeGxLNW0zUGpMNGtSc3N3dk56UkN4TkxSS0RKc1JMcm94MVZocFl0Y2Qtb0FwY2R2NDM3ZEkxcWYxSGV4ek9pUkRhUjEwT3ROT1hJa2h0REVnbEJNRmF4WFpERUI2MmlXaktPOHdLeUhsUGcxNVhKRlN1TGgwT1RCR094am5IbF85THdOWDMxNUZFUzBLa3hBdFAwWXNkeEJpT2ZfVU40cnUwd1hGMVczWW1NSV9SbGVqS2RPWTljY0EyWEk1VHdlSUFNSHJCZ0lrTS1HVXFmWUNZT2lNMA?oc=5",
+      "saved": false,
+      "aiSummary": "الجيش السوري يحذر المدنيين من الاقتراب من منطقة دير حافر بالريف الشرقي لحلب حفاظاً على سلامتهم وسط استمرار العمليات والتوترات الميدانية.",
+      "aiFormat": "news_report",
+      "aiAngle": "رصد الترقب الحذر للمدنيين على مشارف دير حافر وتأثير التحذيرات على تنقلات الأهالي وأرزاقهم.",
+      "aiShots": [
+        "لقطة عامة لحاجز عسكري يمنع مرور السيارات باتجاه مدخل دير حافر",
+        "لقطة متوسطة لسيارات مدنيين متوقفة على جانب الطريق الرئيسي وعيون السائقين المترقبة",
+        "لقطة قريبة للافتة تحذيرية أو إشارة إرشادية على مفرق الطريق وسط غبار الرياح"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.8-flash"
     },
     {
       "id": "gn_4388275127",
