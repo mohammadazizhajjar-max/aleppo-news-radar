@@ -1199,6 +1199,20 @@
         ? 'أولوية عالية'
         : 'مقترح جيد';
 
+      let aiPowered = false;
+      if (item && item.aiAnalyzed) {
+        if (item.aiFormat && SHOOTING_FORMATS[item.aiFormat]) {
+          formatId = item.aiFormat;
+        }
+        if (item.aiAngle && typeof item.aiAngle === 'string' && item.aiAngle.trim()) {
+          angle = item.aiAngle.trim();
+        }
+        if (Array.isArray(item.aiShots) && item.aiShots.length >= 2) {
+          shots = item.aiShots.slice(0, 4);
+        }
+        aiPowered = true;
+      }
+
       return {
         format: SHOOTING_FORMATS[formatId],
         reason,
@@ -1206,7 +1220,8 @@
         shots,
         score,
         priorityLabel,
-        isEast
+        isEast,
+        aiPowered
       };
     }
 
@@ -1377,6 +1392,7 @@
                     <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600"></i>
                     ${escapeHtml(reg.name)}
                   </span>
+                  ${analysis.aiPowered ? '<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-700/60"><i data-lucide="sparkles" class="w-3 h-3"></i>Gemini</span>' : ''}
                 </div>
                 <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${analysis.isEast ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'}">${escapeHtml(analysis.priorityLabel)} • ${analysis.score}%</span>
               </div>
@@ -1491,12 +1507,13 @@
                   <i data-lucide="${shooting.format.icon}" class="w-3 h-3"></i>
                   ${escapeHtml(shooting.format.name)}
                 </span>
+                ${item.aiAnalyzed ? '<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-700/60"><i data-lucide="sparkles" class="w-3 h-3"></i>تحليل Gemini</span>' : ''}
               </div>
               <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.timestampLabel)}</span>
             </div>
 
             <h3 class="text-sm sm:text-base font-bold leading-snug text-slate-900 dark:text-slate-100">${escapeHtml(item.title)}</h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.summary)}</p>
+            ${item.aiSummary ? `<div class="p-2.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200/60 dark:border-indigo-800/50 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed"><span class="font-bold text-indigo-700 dark:text-indigo-300 ml-1">ملخص ذكي:</span>${escapeHtml(item.aiSummary)}</div>` : `<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(item.summary)}</p>`}
 
             ${kwHtml}
 
@@ -2341,12 +2358,20 @@
             lat: typeof row.lat === 'number' ? row.lat : undefined,
             lng: typeof row.lng === 'number' ? row.lng : undefined,
             url: typeof row.url === 'string' ? row.url.trim() : '',
+            aiSummary: typeof row.aiSummary === 'string' ? row.aiSummary.trim() : '',
+            aiFormat: typeof row.aiFormat === 'string' ? row.aiFormat.trim() : '',
+            aiAngle: typeof row.aiAngle === 'string' ? row.aiAngle.trim() : '',
+            aiShots: Array.isArray(row.aiShots) ? row.aiShots.map(String) : [],
+            aiAnalyzed: Boolean(row.aiAnalyzed),
+            aiModel: typeof row.aiModel === 'string' ? row.aiModel.trim() : '',
             saved: Boolean(row.saved)
           }));
           renderAll();
           if (badge && statusText) {
             badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300';
-            statusText.textContent = payload.updatedAtLabel ? ('رصد تلقائي • ' + payload.updatedAtLabel) : 'رصد تلقائي نشط';
+            const aiActive = Number(payload.aiAnalyzedCount) > 0 || state.items.some((x) => x.aiAnalyzed);
+            const aiSuffix = aiActive ? ' • ✨ Gemini' : '';
+            statusText.textContent = (payload.updatedAtLabel ? ('رصد تلقائي • ' + payload.updatedAtLabel) : 'رصد تلقائي نشط') + aiSuffix;
           }
           if (manual) showToast(`تم تحديث ${state.items.length} خبراً من news.json`);
         }

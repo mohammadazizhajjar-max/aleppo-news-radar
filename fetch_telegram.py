@@ -298,6 +298,207 @@ def deduplicate_and_merge(items: list) -> list:
     return merged
 
 
+
+ALLOWED_AI_FORMATS = {
+    "service_report",
+    "human_report",
+    "news_report",
+    "aesthetic_reel",
+    "aesthetic_photos",
+}
+
+EASTERN_ALEPPO_REGIONS = {
+    "al_bab",
+    "manbij",
+    "deir_hafer",
+    "jarabulus",
+    "maskanah",
+    "as_safira",
+}
+
+DEFAULT_GEMINI_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-2.5-flash",
+]
+
+
+def load_existing_ai_cache(news_path: str = "news.json") -> dict:
+    cache = {}
+    if not os.path.exists(news_path):
+        return cache
+    try:
+        with open(news_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        raw_items = data.get("items", []) if isinstance(data, dict) else (data if isinstance(data, list) else [])
+        for row in raw_items:
+            if isinstance(row, dict) and row.get("id") and row.get("aiAnalyzed"):
+                cache[row["id"]] = {
+                    "aiSummary": row.get("aiSummary", ""),
+                    "aiFormat": row.get("aiFormat", ""),
+                    "aiAngle": row.get("aiAngle", ""),
+                    "aiShots": row.get("aiShots", []),
+                    "aiAnalyzed": True,
+                    "aiModel": row.get("aiModel", ""),
+                }
+    except Exception as exc:
+        print(f"[WARN] Could not load existing AI cache: {exc}")
+    return cache
+
+
+def _extract_json_array(text: str):
+    if not text:
+        return None
+    cleaned = text.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+    cleaned = re.sub(r"\s*```$", "", cleaned)
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, list):
+            return parsed
+        if isinstance(parsed, dict) and isinstance(parsed.get("items"), list):
+            return parsed["items"]
+    except Exception:
+        pass
+    m = re.search(r"\[.*\]", cleaned, flags=re.S)
+    if m:
+        try:
+            parsed = json.loads(m.group(0))
+            if isinstance(parsed, list):
+                return parsed
+        except Exception:
+            pass
+    return None
+
+
+def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
+    # 1. Reuse cached AI results to save quota
+    reused = 0
+    for item in items:
+        cached = ai_cache.get(item["id"])
+        if cached:
+            item.update(cached)
+            reused += 1
+    if reused:
+        print(f"[AI] Reused cached Gemini analysis for {reused} items.")
+
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("[AI] GEMINI_API_KEY not set — skipping Gemini analysis.")
+        return items, ""
+
+    max_batch = int(os.environ.get("GEMINI_MAX_ITEMS", "15"))
+    unanalyzed = [x for x in items if not x.get("aiAnalyzed")]
+    if not unanalyzed:
+        print("[AI] All items already have Gemini analysis.")
+        return items, ""
+
+    # Prioritize eastern countryside + newest items
+    unanalyzed.sort(
+        key=lambda x: (1 if x.get("regionId") in EASTERN_ALEPPO_REGIONS else 0, x.get("createdAt", 0)),
+        reverse=True,
+    )
+    batch = unanalyzed[:max_batch]
+
+    compact_input = [
+        {
+            "id": it["id"],
+            "region": it.get("regionId", "aleppo"),
+            "title": it.get("title", "")[:140],
+            "summary": it.get("summary", "")[:260],
+        }
+        for it in batch
+    ]
+
+    prompt = (
+        "أنت منتج ومخرج أخبار ومصوّر صحفي خبير تعمل في مدينة حلب وريفها الشرقي (الباب، منبج، دير حافر، جرابلس، مسكنة، السفيرة).\n"
+        "حلّل قائمة الأخبار التالية وأعد مصفوفة JSON فقط (بدون أي شرح إضافي) تحتوي على كائن لكل خبر بالحقول التالية:\n"
+        "- id: نفس معرف الخبر بالضبط\n"
+        "- aiSummary: ملخص صحفي عربي دقيق ومختصر بسطرين (بحد أقصى 170 حرفاً) يبرز المعلومة الأهم أو البعد الإنساني\n"
+        "- aiFormat: اختر قيمة واحدة فقط من القيم التالية: service_report (تقرير خدمي), human_report (تقرير إنساني), news_report (تقرير إخباري), aesthetic_reel (ريلز جمالي), aesthetic_photos (صور جمالية)\n"
+        "- aiAngle: زاوية تصوير صحفية عملية ومحددة لهذا الخبر بالذات (بحد أقصى 170 حرفاً)\n"
+        "- aiShots: مصفوفة من 3 لقطات تصوير ميدانية ملموسة ومناسبة لهذا الخبر بالذات\n\n"
+        "الأخبار:\n"
+        + json.dumps(compact_input, ensure_ascii=False)
+    )
+
+    custom_model = os.environ.get("GEMINI_MODEL", "").strip()
+    models_to_try = ([custom_model] if custom_model else []) + [
+        m for m in DEFAULT_GEMINI_MODELS if m != custom_model
+    ]
+
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "responseMimeType": "application/json",
+        },
+    }
+    headers = {
+        "Content-Type": "application/json",
+        "x-goog-api-key": api_key,
+    }
+
+    used_model = ""
+    ai_rows = None
+    for model in models_to_try:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            resp = requests.post(endpoint, headers=headers, json=payload, timeout=45)
+            if resp.status_code == 200:
+                data = resp.json()
+                candidates = data.get("candidates") or []
+                parts = (candidates[0].get("content", {}).get("parts") or []) if candidates else []
+                raw_text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
+                parsed = _extract_json_array(raw_text)
+                if parsed:
+                    ai_rows = parsed
+                    used_model = model
+                    print(f"[AI] Gemini ({model}) analyzed {len(parsed)} items successfully.")
+                    break
+                else:
+                    print(f"[AI] Model {model} returned non-JSON output; trying next model.")
+            else:
+                print(f"[AI] Model {model} HTTP {resp.status_code}: {resp.text[:160]}")
+        except Exception as exc:
+            print(f"[AI] Model {model} request failed: {exc}")
+
+    if not ai_rows:
+        print("[AI] No Gemini model succeeded; falling back to rule-based analysis.")
+        return items, ""
+
+    by_id = {it["id"]: it for it in items}
+    applied = 0
+    for row in ai_rows:
+        if not isinstance(row, dict):
+            continue
+        rid = str(row.get("id", "")).strip()
+        target = by_id.get(rid)
+        if not target:
+            continue
+        ai_summary = str(row.get("aiSummary", "")).strip()
+        ai_format = str(row.get("aiFormat", "")).strip()
+        ai_angle = str(row.get("aiAngle", "")).strip()
+        raw_shots = row.get("aiShots")
+        ai_shots = [str(s).strip() for s in raw_shots if str(s).strip()][:4] if isinstance(raw_shots, list) else []
+
+        if ai_format not in ALLOWED_AI_FORMATS:
+            ai_format = ""
+
+        if ai_summary or ai_angle or ai_format:
+            target["aiSummary"] = ai_summary[:240]
+            target["aiFormat"] = ai_format
+            target["aiAngle"] = ai_angle[:240]
+            target["aiShots"] = ai_shots
+            target["aiAnalyzed"] = True
+            target["aiModel"] = used_model
+            applied += 1
+
+    print(f"[AI] Applied Gemini enrichment to {applied} items.")
+    return items, used_model
+
+
 def main():
     if not os.path.exists("channels.json"):
         raise FileNotFoundError("channels.json not found")
@@ -316,12 +517,17 @@ def main():
     if gn_cfg.get("enabled", True):
         collected.extend(fetch_google_news_rss(gn_cfg.get("queries", []), limit=10))
 
+    ai_cache = load_existing_ai_cache("news.json")
     final_items = deduplicate_and_merge(collected)[:max_total]
+    final_items, used_model = enrich_items_with_gemini(final_items, ai_cache)
+    ai_count = sum(1 for x in final_items if x.get("aiAnalyzed"))
     now_syria = datetime.now(SYRIA_TZ)
     payload = {
         "updatedAt": now_syria.isoformat(),
         "updatedAtLabel": now_syria.strftime("%Y-%m-%d %H:%M"),
         "count": len(final_items),
+        "aiAnalyzedCount": ai_count,
+        "aiModel": used_model,
         "items": final_items,
     }
 
