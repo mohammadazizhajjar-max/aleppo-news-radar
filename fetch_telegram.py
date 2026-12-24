@@ -499,6 +499,147 @@ def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
     return items, used_model
 
 
+
+REGION_NAMES_AR = {
+    "aleppo": "مدينة حلب",
+    "al_bab": "الباب",
+    "manbij": "منبج",
+    "deir_hafer": "دير حافر",
+    "jarabulus": "جرابلس",
+    "maskanah": "مسكنة",
+    "as_safira": "السفيرة",
+}
+
+AI_FORMAT_LABELS_AR = {
+    "service_report": "🛠️ تقرير خدمي",
+    "human_report": "❤️ تقرير إنساني",
+    "news_report": "📰 تقرير إخباري",
+    "aesthetic_reel": "🎬 ريلز جمالي",
+    "aesthetic_photos": "📷 صور جمالية",
+}
+
+
+def load_notified_ids(news_path: str = "news.json") -> list:
+    if not os.path.exists(news_path):
+        return []
+    try:
+        with open(news_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("notifiedIds"), list):
+            return [str(x) for x in data["notifiedIds"]]
+    except Exception:
+        pass
+    return []
+
+
+def _tg_escape(text: str) -> str:
+    return (
+        str(text or "")
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+    )
+
+
+def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
+    bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    notified_set = set(prev_notified_ids)
+
+    if not bot_token or not chat_id:
+        print("[BOT] TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set — skipping alerts.")
+        return list(prev_notified_ids)[-300:]
+
+    is_first_run = len(notified_set) == 0
+    max_alerts = 3 if is_first_run else int(os.environ.get("TELEGRAM_MAX_ALERTS", "5"))
+
+    candidates = []
+    for it in items:
+        if it.get("id") in notified_set:
+            continue
+        is_urgent = it.get("urgency") == "urgent"
+        is_east = it.get("regionId") in EASTERN_ALEPPO_REGIONS
+        is_story = it.get("category") == "stories" or it.get("aiFormat") in ("human_report", "aesthetic_reel")
+        is_important = it.get("urgency") == "important"
+
+        if is_urgent or is_story or (is_east and (is_important or it.get("aiAnalyzed"))):
+            score = 0
+            if is_urgent:
+                score += 50
+            if is_east:
+                score += 25
+            if is_story:
+                score += 20
+            if it.get("aiAnalyzed"):
+                score += 10
+            candidates.append((score, it.get("createdAt", 0), it))
+
+    candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    to_send = [c[2] for c in candidates[:max_alerts]]
+
+    endpoint = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+    sent_count = 0
+    for it in to_send:
+        reg_ar = REGION_NAMES_AR.get(it.get("regionId", "aleppo"), "حلب")
+        fmt_ar = AI_FORMAT_LABELS_AR.get(it.get("aiFormat", ""), "")
+        badge = "🚨 <b>عاجل</b>" if it.get("urgency") == "urgent" else (fmt_ar or "📡 <b>رصد ميداني</b>")
+
+        title_h = _tg_escape(it.get("title", ""))
+        summary_txt = it.get("aiSummary") or it.get("summary") or ""
+        summary_h = _tg_escape(summary_txt[:260])
+        angle_h = _tg_escape(it.get("aiAngle", ""))
+        source_h = _tg_escape(it.get("sourceName", ""))
+        url = str(it.get("url", "")).strip()
+
+        lines = [
+            f"{badge} • 📍 <b>{_tg_escape(reg_ar)}</b>",
+            "",
+            f"<b>{title_h}</b>",
+        ]
+        if summary_h:
+            lines.append(f"📝 {summary_h}")
+        if angle_h:
+            lines.append(f"🎥 <b>زاوية التصوير:</b> {angle_h}")
+        lines.append(f"📣 المصدر: {source_h}")
+        if url.startswith("http"):
+            lines.append(f"🔗 <a href=\"{_tg_escape(url)}\">فتح المنشور الأصلي</a>")
+
+        msg_text = "\n".join(lines)
+        try:
+            resp = requests.post(
+                endpoint,
+                json={
+                    "chat_id": chat_id,
+                    "text": msg_text,
+                    "parse_mode": "HTML",
+                    "disable_web_page_preview": True,
+                },
+                timeout=15,
+            )
+            if resp.status_code == 200:
+                sent_count += 1
+                notified_set.add(it["id"])
+            else:
+                print(f"[BOT] Telegram API HTTP {resp.status_code}: {resp.text[:160]}")
+        except Exception as exc:
+            print(f"[BOT] Send failed: {exc}")
+
+    # On first run, mark all current items as seen so next run only alerts truly new items
+    if is_first_run:
+        for it in items:
+            if it.get("id"):
+                notified_set.add(it["id"])
+
+    print(f"[BOT] Sent {sent_count} Telegram alert(s).")
+    # Preserve order with newest IDs kept up to 300
+    merged_ids = list(prev_notified_ids)
+    existing_set = set(merged_ids)
+    for nid in notified_set:
+        if nid not in existing_set:
+            merged_ids.append(nid)
+    return merged_ids[-300:]
+
+
 def main():
     if not os.path.exists("channels.json"):
         raise FileNotFoundError("channels.json not found")
@@ -518,8 +659,10 @@ def main():
         collected.extend(fetch_google_news_rss(gn_cfg.get("queries", []), limit=10))
 
     ai_cache = load_existing_ai_cache("news.json")
+    prev_notified = load_notified_ids("news.json")
     final_items = deduplicate_and_merge(collected)[:max_total]
     final_items, used_model = enrich_items_with_gemini(final_items, ai_cache)
+    updated_notified = send_telegram_alerts(final_items, prev_notified)
     ai_count = sum(1 for x in final_items if x.get("aiAnalyzed"))
     now_syria = datetime.now(SYRIA_TZ)
     payload = {
@@ -528,6 +671,7 @@ def main():
         "count": len(final_items),
         "aiAnalyzedCount": ai_count,
         "aiModel": used_model,
+        "notifiedIds": updated_notified,
         "items": final_items,
     }
 
