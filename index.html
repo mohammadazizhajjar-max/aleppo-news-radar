@@ -318,6 +318,27 @@
         <span>مقترحات التصوير الذكية</span>
         <span id="ideasCountBadge" class="px-2 py-0.5 rounded-full text-[10px] bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-900/40 dark:text-fuchsia-300">0</span>
       </button>
+      <button id="tabViewTracked" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-amber-400 transition cursor-pointer">
+        <i data-lucide="radar" class="w-4 h-4 text-amber-600 dark:text-amber-400"></i>
+        <span>ملفات قيد التتبع</span>
+        <span id="trackedCountBadge" class="px-2 py-0.5 rounded-full text-[10px] bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">0</span>
+        <span id="trackedNewBadge" class="hidden px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white"></span>
+      </button>
+    </section>
+
+    <!-- Tracked Stories Panel (Hidden by default) -->
+    <section id="trackedSection" class="hidden space-y-4" aria-label="ملفات قيد التتبع">
+      <div class="bg-gradient-to-l from-amber-500/10 via-white to-indigo-500/10 dark:from-amber-900/20 dark:via-slate-900 dark:to-indigo-900/20 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold flex items-center gap-2">
+            <i data-lucide="radar" class="w-4 h-4 text-amber-600 dark:text-amber-400"></i>
+            <span>ملفات الأخبار قيد التتبع</span>
+          </h2>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">أي خبر تضغط فيه على «تتبع التطورات» يُجمع هنا تلقائياً مع كل ما يُنشر عنه لاحقاً من جميع القنوات في خط زمني واحد.</p>
+        </div>
+        <span id="trackedSummaryText" class="text-xs font-semibold px-3 py-1.5 rounded-xl bg-white/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shrink-0">0 ملفات</span>
+      </div>
+      <div id="trackedStoriesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
     <!-- Smart Filming Suggestions Panel (Hidden by default) -->
@@ -385,6 +406,52 @@
   </main>
 
   <!-- Agenda Draft Modal -->
+  <!-- Modal: Story Evolution Tracker -->
+  <div id="modalStoryTracker" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-3 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl max-h-[88vh] rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-4 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-start justify-between gap-3">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+              <i data-lucide="radar" class="w-3 h-3"></i>
+              تتبع التطورات
+            </span>
+            <span id="trackerModalCount" class="text-xs font-semibold text-slate-500 dark:text-slate-400"></span>
+          </div>
+          <h3 id="trackerModalTitle" class="text-sm sm:text-base font-bold leading-snug"></h3>
+        </div>
+        <button id="btnCloseTracker" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 cursor-pointer shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 space-y-2">
+        <div class="text-[11px] font-bold text-slate-600 dark:text-slate-300">كلمات التتبع (يمكنك إضافة أو حذف أي كلمة لتوسيع أو تضييق النتائج):</div>
+        <div id="trackerModalKeywords" class="flex items-center gap-1.5 flex-wrap"></div>
+        <form id="formAddTrackerKw" class="flex items-center gap-2 pt-1">
+          <input id="inputTrackerKw" type="text" placeholder="أضف كلمة مرتبطة بهذا الخبر (مثلاً اسم قرية أو جهة)..." class="flex-1 px-3 py-1.5 rounded-lg text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+          <button type="submit" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-600 hover:bg-amber-700 text-white cursor-pointer">إضافة كلمة</button>
+        </form>
+      </div>
+
+      <div id="trackerModalTimeline" class="p-4 overflow-y-auto space-y-3 flex-1 custom-scrollbar"></div>
+
+      <div class="px-4 py-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap bg-slate-50/70 dark:bg-slate-900">
+        <button id="btnDeleteTrackedStory" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/30 cursor-pointer">
+          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          <span>إيقاف تتبع هذا الملف</span>
+        </button>
+        <div class="flex items-center gap-2">
+          <button id="btnCopyTrackerTimeline" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>نسخ خط التطورات</span>
+          </button>
+          <button id="btnDoneTracker" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 hover:opacity-90 cursor-pointer">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="modalAgenda" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
     <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-xl w-full shadow-xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -807,6 +874,8 @@
       fbPages: [],
       fbFilterRegion: 'all',
       briefCollapsed: false,
+      trackedStories: [],
+      activeTrackedId: null,
       theme: 'light'
     };
 
@@ -1419,6 +1488,10 @@
               <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.sourceName)} • ${escapeHtml(item.timestampLabel)}</span>
               <div class="flex items-center gap-1.5 flex-wrap">
                 ${renderSourceLinkBtn(item)}
+                <button type="button" data-action="track" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${findTrackedStoryForItem(item.id) ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-300/70' : 'bg-amber-50 hover:bg-amber-100 dark:bg-amber-900/20 text-amber-800 dark:text-amber-300 border border-amber-200/70'}">
+                  <i data-lucide="radar" class="w-3.5 h-3.5"></i>
+                  <span>${findTrackedStoryForItem(item.id) ? 'قيد التتبع' : 'تتبع التطورات'}</span>
+                </button>
                 <button type="button" data-action="save" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition ${item.saved ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'}">
                   <i data-lucide="${item.saved ? 'bookmark-check' : 'bookmark'}" class="w-3.5 h-3.5"></i>
                   <span>${item.saved ? 'محفوظ' : 'حفظ'}</span>
@@ -1436,23 +1509,293 @@
       refreshIcons();
     }
 
+
+    const TRACKED_STORAGE_KEY = 'aleppo_radar_tracked_stories_v1';
+    const AR_TRACK_STOPWORDS = new Set([
+      'في', 'من', 'على', 'إلى', 'الى', 'عن', 'مع', 'بعد', 'قبل', 'حتى', 'منذ', 'خلال', 'حول', 'ضد', 'بين',
+      'هذا', 'هذه', 'ذلك', 'تلك', 'التي', 'الذي', 'الذين', 'التى', 'وهو', 'وهي', 'كما', 'أكثر', 'اكثر',
+      'عاجل', 'الآن', 'الان', 'اليوم', 'أمس', 'امس', 'فيديو', 'صور', 'صورة', 'شاهد', 'خبر', 'أخبار', 'اخبار',
+      'حلب', 'مدينة', 'محافظة', 'ريف', 'سوريا', 'سورية', 'السوري', 'السورية', 'اشترك', 'بقناة', 'التيليجرام', 'التلغرام',
+      'واتساب', 'قناة', 'بشكل', 'تحت', 'فوق', 'لدى', 'حيث', 'لكن', 'ولكن', 'عند', 'أمام', 'امام', 'ضمن', 'بشأن', 'جديد', 'جديدة'
+    ]);
+
+    function loadTrackedStories() {
+      try {
+        const raw = localStorage.getItem(TRACKED_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) state.trackedStories = parsed;
+        }
+      } catch (e) {}
+    }
+
+    function saveTrackedStories() {
+      try {
+        localStorage.setItem(TRACKED_STORAGE_KEY, JSON.stringify(state.trackedStories));
+      } catch (e) {}
+    }
+
+    function normalizeArToken(w) {
+      return String(w || '')
+        .replace(/[\u064B-\u065F\u0670]/g, '')
+        .replace(/[أإآ]/g, 'ا')
+        .replace(/ة/g, 'ه')
+        .replace(/ى/g, 'ي')
+        .trim();
+    }
+
+    function extractStoryKeywords(item) {
+      const text = (item.title || '') + ' ' + (item.aiSummary || '');
+      const words = text.match(/[\u0600-\u06FF]{3,}/g) || [];
+      const seen = new Set();
+      const picked = [];
+      for (const w of words) {
+        const clean = w.replace(/^[وبفللك]+(?=ال)/, '');
+        if (clean.length < 3 || AR_TRACK_STOPWORDS.has(clean)) continue;
+        const norm = normalizeArToken(clean);
+        if (seen.has(norm)) continue;
+        seen.add(norm);
+        picked.push(clean);
+        if (picked.length >= 4) break;
+      }
+      if (picked.length === 0 && item.title) {
+        picked.push(item.title.slice(0, 24).trim());
+      }
+      return picked;
+    }
+
+    function getMatchingItemsForStory(story) {
+      if (!story || !Array.isArray(story.keywords) || story.keywords.length === 0) return [];
+      const normKws = story.keywords.map(normalizeArToken).filter((k) => k.length >= 2);
+      const minMatch = normKws.length >= 3 ? 2 : 1;
+
+      return state.items
+        .filter((it) => {
+          if (story.sourceItemId && it.id === story.sourceItemId) return true;
+          const hay = normalizeArToken((it.title || '') + ' ' + (it.summary || '') + ' ' + (it.aiSummary || ''));
+          let hits = 0;
+          for (const kw of normKws) {
+            if (hay.includes(kw)) hits += 1;
+          }
+          return hits >= minMatch;
+        })
+        .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+    }
+
+    function findTrackedStoryForItem(itemId) {
+      return state.trackedStories.find((s) => s.sourceItemId === itemId) || null;
+    }
+
+    function trackOrOpenStory(itemId) {
+      const existing = findTrackedStoryForItem(itemId);
+      if (existing) {
+        openStoryTrackerModal(existing.id);
+        return;
+      }
+      const item = state.items.find((i) => i.id === itemId);
+      if (!item) return;
+
+      const keywords = extractStoryKeywords(item);
+      const story = {
+        id: 'trk_' + Date.now(),
+        sourceItemId: item.id,
+        title: item.title,
+        regionId: item.regionId || 'aleppo',
+        keywords,
+        createdAt: Math.floor(Date.now() / 1000),
+        lastSeenCount: 0
+      };
+      const matches = getMatchingItemsForStory(story);
+      story.lastSeenCount = matches.length;
+      state.trackedStories.unshift(story);
+      saveTrackedStories();
+      showToast('تمت إضافة الخبر إلى «ملفات قيد التتبع» لمتابعة كل تطوراته');
+      renderAll();
+      openStoryTrackerModal(story.id);
+    }
+
+    function renderTrackedStoriesView() {
+      const countBadge = document.getElementById('trackedCountBadge');
+      const newBadge = document.getElementById('trackedNewBadge');
+      const summaryText = document.getElementById('trackedSummaryText');
+      const grid = document.getElementById('trackedStoriesGrid');
+
+      let totalNew = 0;
+      const enriched = state.trackedStories.map((story) => {
+        const matches = getMatchingItemsForStory(story);
+        const newCount = Math.max(0, matches.length - (story.lastSeenCount || 0));
+        totalNew += newCount;
+        return { story, matches, newCount };
+      });
+
+      if (countBadge) countBadge.textContent = String(state.trackedStories.length);
+      if (newBadge) {
+        if (totalNew > 0) {
+          newBadge.textContent = '+' + totalNew + ' جديد';
+          newBadge.classList.remove('hidden');
+        } else {
+          newBadge.classList.add('hidden');
+        }
+      }
+      if (summaryText) {
+        summaryText.textContent = `${state.trackedStories.length} ملفات • ${totalNew > 0 ? totalNew + ' تطورات جديدة' : 'محدّث'}`;
+      }
+      if (!grid) return;
+
+      if (enriched.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2">
+            <p class="text-sm font-bold">لا توجد ملفات قيد التتبع حالياً</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">اضغط على زر <strong>«تتبع التطورات»</strong> تحت أي خبر مهم، وسيجمع لك الرادار تلقائياً كل خبر جديد ينزل عن نفس الموضوع.</p>
+          </div>
+        `;
+        refreshIcons();
+        return;
+      }
+
+      grid.innerHTML = enriched.map(({ story, matches, newCount }) => {
+        const reg = REGIONS[story.regionId] || REGIONS.aleppo;
+        const latest = matches[0];
+        return `
+          <article class="bg-white dark:bg-slate-900 rounded-2xl border ${newCount > 0 ? 'border-amber-400 dark:border-amber-500 ring-1 ring-amber-300/40' : 'border-slate-200 dark:border-slate-800'} p-4 shadow-sm flex flex-col justify-between space-y-3">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600"></i>
+                    ${escapeHtml(reg.name)}
+                  </span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
+                    ${matches.length} تطورات مرصودة
+                  </span>
+                  ${newCount > 0 ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-600 text-white">+${newCount} جديد</span>` : ''}
+                </div>
+              </div>
+
+              <h3 class="text-sm sm:text-base font-bold leading-snug">${escapeHtml(story.title)}</h3>
+
+              <div class="flex items-center gap-1.5 flex-wrap">
+                ${(story.keywords || []).map((k) => `<span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/60"># ${escapeHtml(k)}</span>`).join('')}
+              </div>
+
+              ${latest ? `
+                <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 space-y-1">
+                  <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400">آخر تطور (${escapeHtml(latest.timestampLabel)} • ${escapeHtml(latest.sourceName)}):</div>
+                  <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(latest.aiSummary || latest.title)}</p>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap">
+              <button type="button" data-track-open="${escapeHtml(story.id)}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-600 hover:bg-amber-700 text-white cursor-pointer">
+                <i data-lucide="list-tree" class="w-3.5 h-3.5"></i>
+                <span>عرض كل التطورات (${matches.length})</span>
+              </button>
+              <button type="button" data-track-remove="${escapeHtml(story.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/30 cursor-pointer">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                <span>إيقاف التتبع</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      refreshIcons();
+    }
+
+    function openStoryTrackerModal(storyId) {
+      const story = state.trackedStories.find((s) => s.id === storyId);
+      if (!story) return;
+      state.activeTrackedId = storyId;
+
+      const matches = getMatchingItemsForStory(story);
+      story.lastSeenCount = matches.length;
+      saveTrackedStories();
+
+      const modal = document.getElementById('modalStoryTracker');
+      document.getElementById('trackerModalTitle').textContent = story.title;
+      document.getElementById('trackerModalCount').textContent = `${matches.length} خبر وتطور مرتبط`;
+
+      const kwBox = document.getElementById('trackerModalKeywords');
+      kwBox.innerHTML = (story.keywords || []).map((k) => `
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200">
+          <span>${escapeHtml(k)}</span>
+          <button type="button" data-tracker-rm-kw="${escapeHtml(k)}" class="hover:text-rose-600 cursor-pointer">×</button>
+        </span>
+      `).join('');
+
+      const timeline = document.getElementById('trackerModalTimeline');
+      if (matches.length === 0) {
+        timeline.innerHTML = '<p class="text-xs text-slate-500 text-center py-6">لا توجد أخبار مطابقة حالياً — جرّب تعديل كلمات التتبع في الأعلى.</p>';
+      } else {
+        timeline.innerHTML = matches.map((it, idx) => {
+          const reg = REGIONS[it.regionId] || REGIONS.aleppo;
+          return `
+            <div class="relative pr-4 border-r-2 ${idx === 0 ? 'border-amber-500' : 'border-slate-200 dark:border-slate-700'} space-y-1.5 pb-2">
+              <span class="w-2.5 h-2.5 rounded-full ${idx === 0 ? 'bg-amber-500' : 'bg-slate-400'} absolute -right-[6px] top-1.5"></span>
+              <div class="flex items-center justify-between gap-2 flex-wrap text-[11px] text-slate-500 dark:text-slate-400">
+                <span class="font-bold text-slate-700 dark:text-slate-200">${escapeHtml(it.sourceName)} • ${escapeHtml(reg.name)}</span>
+                <span>${escapeHtml(it.timestampLabel)}</span>
+              </div>
+              <h4 class="text-xs sm:text-sm font-bold leading-snug">${escapeHtml(it.title)}</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(it.aiSummary || it.summary)}</p>
+              <div class="flex items-center gap-1.5 flex-wrap pt-1">
+                ${renderSourceLinkBtn(it, true)}
+                <button type="button" data-tracker-agenda="${escapeHtml(it.id)}" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-medium bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer">
+                  <i data-lucide="file-plus-2" class="w-3 h-3"></i>
+                  <span>مسودة أجندة</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+      renderTrackedStoriesView();
+      refreshIcons();
+    }
+
+    function closeStoryTrackerModal() {
+      const modal = document.getElementById('modalStoryTracker');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      state.activeTrackedId = null;
+    }
+
     function applyViewMode() {
       const feedTab = document.getElementById('tabViewFeed');
       const ideasTab = document.getElementById('tabViewIdeas');
+      const trackedTab = document.getElementById('tabViewTracked');
       const workspace = document.getElementById('workspaceSection');
       const ideas = document.getElementById('ideasSection');
+      const tracked = document.getElementById('trackedSection');
       if (!feedTab || !ideasTab || !workspace || !ideas) return;
 
+      const inactiveBase = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 transition cursor-pointer';
+
+      workspace.classList.add('hidden');
+      ideas.classList.add('hidden');
+      if (tracked) tracked.classList.add('hidden');
+
+      feedTab.className = inactiveBase + ' hover:border-emerald-400';
+      ideasTab.className = inactiveBase + ' hover:border-fuchsia-400';
+      if (trackedTab) trackedTab.className = inactiveBase + ' hover:border-amber-400';
+
       if (state.viewMode === 'ideas') {
-        workspace.classList.add('hidden');
         ideas.classList.remove('hidden');
         ideasTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-fuchsia-600 text-white shadow-sm transition cursor-pointer';
-        feedTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-emerald-400 transition cursor-pointer';
+      } else if (state.viewMode === 'tracked' && tracked) {
+        tracked.classList.remove('hidden');
+        if (trackedTab) trackedTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-600 text-white shadow-sm transition cursor-pointer';
+        renderTrackedStoriesView();
       } else {
-        ideas.classList.add('hidden');
         workspace.classList.remove('hidden');
         feedTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-600 text-white shadow-sm transition cursor-pointer';
-        ideasTab.className = 'inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:border-fuchsia-400 transition cursor-pointer';
         if (map) setTimeout(() => map.invalidateSize(), 100);
       }
       refreshIcons();
@@ -1528,6 +1871,10 @@
 
               <div class="flex items-center gap-1.5 flex-wrap">
                 ${renderSourceLinkBtn(item)}
+                <button type="button" data-action="track" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${findTrackedStoryForItem(item.id) ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-300/70 dark:border-amber-700/60' : 'bg-amber-50 hover:bg-amber-100 dark:bg-amber-900/20 dark:hover:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/50'}">
+                  <i data-lucide="radar" class="w-3.5 h-3.5"></i>
+                  <span>${findTrackedStoryForItem(item.id) ? 'قيد التتبع' : 'تتبع التطورات'}</span>
+                </button>
                 <button type="button" data-action="locate" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
                   <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
                   <span>على الخريطة</span>
@@ -1870,6 +2217,7 @@
       renderToggleButtons();
       renderNewsFeed(filtered);
       renderIdeasView(filtered);
+      renderTrackedStoriesView();
       renderMapMarkers(filtered);
     }
 
@@ -1959,6 +2307,99 @@
         applyViewMode();
       });
 
+      const tabTrackedBtn = document.getElementById('tabViewTracked');
+      if (tabTrackedBtn) {
+        tabTrackedBtn.addEventListener('click', () => {
+          state.viewMode = 'tracked';
+          applyViewMode();
+        });
+      }
+
+      const trackedGridEl = document.getElementById('trackedStoriesGrid');
+      if (trackedGridEl) {
+        trackedGridEl.addEventListener('click', (e) => {
+          const openBtn = e.target.closest('[data-track-open]');
+          if (openBtn) {
+            openStoryTrackerModal(openBtn.getAttribute('data-track-open'));
+            return;
+          }
+          const rmBtn = e.target.closest('[data-track-remove]');
+          if (rmBtn) {
+            const sid = rmBtn.getAttribute('data-track-remove');
+            state.trackedStories = state.trackedStories.filter((s) => s.id !== sid);
+            saveTrackedStories();
+            showToast('تم إيقاف تتبع هذا الملف');
+            renderAll();
+          }
+        });
+      }
+
+      document.getElementById('btnCloseTracker').addEventListener('click', closeStoryTrackerModal);
+      document.getElementById('btnDoneTracker').addEventListener('click', closeStoryTrackerModal);
+      document.getElementById('btnDeleteTrackedStory').addEventListener('click', () => {
+        if (!state.activeTrackedId) return;
+        state.trackedStories = state.trackedStories.filter((s) => s.id !== state.activeTrackedId);
+        saveTrackedStories();
+        closeStoryTrackerModal();
+        showToast('تم إيقاف تتبع هذا الملف');
+        renderAll();
+      });
+
+      document.getElementById('trackerModalKeywords').addEventListener('click', (e) => {
+        const rm = e.target.closest('[data-tracker-rm-kw]');
+        if (!rm || !state.activeTrackedId) return;
+        const kw = rm.getAttribute('data-tracker-rm-kw');
+        const story = state.trackedStories.find((s) => s.id === state.activeTrackedId);
+        if (!story || story.keywords.length <= 1) {
+          showToast('يجب إبقاء كلمة تتبع واحدة على الأقل');
+          return;
+        }
+        story.keywords = story.keywords.filter((k) => k !== kw);
+        saveTrackedStories();
+        openStoryTrackerModal(story.id);
+      });
+
+      document.getElementById('formAddTrackerKw').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!state.activeTrackedId) return;
+        const input = document.getElementById('inputTrackerKw');
+        const kw = (input.value || '').trim();
+        if (!kw) return;
+        const story = state.trackedStories.find((s) => s.id === state.activeTrackedId);
+        if (story && !story.keywords.includes(kw)) {
+          story.keywords.push(kw);
+          saveTrackedStories();
+          openStoryTrackerModal(story.id);
+        }
+        input.value = '';
+      });
+
+      document.getElementById('trackerModalTimeline').addEventListener('click', (e) => {
+        const ag = e.target.closest('[data-tracker-agenda]');
+        if (ag) {
+          closeStoryTrackerModal();
+          openAgendaModal(ag.getAttribute('data-tracker-agenda'));
+        }
+      });
+
+      document.getElementById('btnCopyTrackerTimeline').addEventListener('click', () => {
+        const story = state.trackedStories.find((s) => s.id === state.activeTrackedId);
+        if (!story) return;
+        const matches = getMatchingItemsForStory(story);
+        const lines = [
+          '📌 متابعة تطورات ملف: ' + story.title,
+          'عدد التطورات المرصودة: ' + matches.length,
+          ''
+        ];
+        matches.forEach((it, idx) => {
+          lines.push((idx + 1) + '. [' + it.timestampLabel + ' - ' + it.sourceName + '] ' + it.title);
+          if (it.aiSummary) lines.push('   ملخص: ' + it.aiSummary);
+          if (it.url) lines.push('   الرابط: ' + it.url);
+        });
+        copyTextToClipboard(lines.join('\n'));
+        showToast('تم نسخ خط التطورات إلى الحافظة');
+      });
+
       document.getElementById('ideaFormatFilters').addEventListener('click', (e) => {
         const btn = e.target.closest('[data-idea-format]');
         if (!btn) return;
@@ -1978,6 +2419,8 @@
             showToast(item.saved ? 'تم حفظ المقترح للمتابعة' : 'تمت إزالة المقترح من المحفوظات');
             renderAll();
           }
+        } else if (action === 'track') {
+          trackOrOpenStory(id);
         } else if (action === 'agenda') {
           openAgendaModal(id);
         }
@@ -2058,6 +2501,8 @@
             entry.marker.openPopup();
             document.getElementById('radarMap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
           }
+        } else if (action === 'track') {
+          trackOrOpenStory(id);
         } else if (action === 'agenda') {
           openAgendaModal(id);
         }
@@ -2462,6 +2907,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       loadTheme();
+      loadTrackedStories();
       refreshIcons();
 
       const formUnlock = document.getElementById('formUnlock');
