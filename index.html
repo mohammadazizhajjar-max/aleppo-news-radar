@@ -72,6 +72,22 @@
       animation: pulseDot 1.8s infinite;
     }
   </style>
+<style>@media (max-width:639px){#headerActions:not(.open){display:none}}</style>
+<style>
+#mobNav{display:none}
+@media (max-width:639px){
+ #appShell{padding-bottom:72px}
+ #mobNav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:40;background:#0f172a;padding:6px;gap:6px}
+ #mobNav button{flex:1;height:48px;border-radius:12px;color:#fff;font-weight:700;font-size:13px}
+ #mobNav button.on{background:#059669}
+ body[data-v=home] main>section:nth-of-type(n+3){display:none!important}
+ body[data-v=news] main>section:nth-of-type(-n+2){display:none!important}
+ body[data-v=news] #workspaceSection>div:nth-child(2){display:none}
+ body[data-v=map] main>section:not(#workspaceSection){display:none!important}
+ body[data-v=map] #workspaceSection{display:grid!important}
+ body[data-v=map] #workspaceSection>div:nth-child(1){display:none}
+}
+</style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Lock Screen -->
@@ -122,7 +138,8 @@
         </div>
       </div>
 
-      <div class="flex items-center gap-2 flex-wrap">
+      <button type="button" aria-label="الأزرار" onclick="document.getElementById('headerActions').classList.toggle('open')" class="sm:hidden w-11 h-11 rounded-lg bg-slate-100 dark:bg-slate-800 text-xl">⋮</button>
+      <div id="headerActions" class="flex items-center gap-2 flex-wrap">
         <button id="btnManageChannels" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 hover:bg-sky-700 text-white transition cursor-pointer">
           <i data-lucide="send" class="w-4 h-4"></i>
           <span>قنوات تيليغرام</span>
@@ -230,7 +247,7 @@
           </h3>
           <div id="briefTopNews" class="space-y-2"></div>
         </div>
-        <div class="lg:col-span-5 space-y-2 lg:border-r lg:border-slate-100 lg:dark:border-slate-800 lg:pr-4">
+        <div class="order-first lg:order-none lg:col-span-5 space-y-2 lg:border-r lg:border-slate-100 lg:dark:border-slate-800 lg:pr-4">
           <h3 class="text-xs font-bold text-fuchsia-700 dark:text-fuchsia-400 flex items-center gap-1.5">
             <i data-lucide="clapperboard" class="w-3.5 h-3.5"></i>
             <span>أفضل 3 أفكار تصوير اليوم</span>
@@ -404,6 +421,24 @@
       </div>
     </section>
   </main>
+<nav id="mobNav" aria-label="التنقل"><button type="button" data-go="home" class="on">مهام التصوير</button><button type="button" data-go="news">الأخبار</button><button type="button" data-go="map">الخريطة</button></nav>
+<script>
+(function(){
+  function go(v){
+    document.body.dataset.v=v;
+    document.querySelectorAll('#mobNav button').forEach(function(b){b.classList.toggle('on',b.dataset.go===v)});
+    window.scrollTo(0,0);
+    setTimeout(function(){window.dispatchEvent(new Event('resize'))},60);
+  }
+  document.body.dataset.v='home';
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    if(b.dataset.go) go(b.dataset.go);
+    else if(b.textContent.indexOf('على الخريطة')>-1 && window.innerWidth<640) go('map');
+  },true);
+})();
+</script>
+
 
   <!-- Agenda Draft Modal -->
   <!-- Modal: Story Evolution Tracker -->
@@ -1317,6 +1352,7 @@
       if (!topNewsEl || !topIdeasEl) return;
 
       const ranked = state.items
+        .filter((item) => Date.now() - (item.createdAt < 1e12 ? item.createdAt * 1000 : item.createdAt) < 86400000)
         .map((item) => ({ item, analysis: analyzeItemForShooting(item) }))
         .sort((a, b) => (b.analysis.score - a.analysis.score) || (b.item.createdAt - a.item.createdAt));
 
