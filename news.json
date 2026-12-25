@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T00:31:02.478332+03:00",
-  "updatedAtLabel": "2026-12-26 00:31",
+  "updatedAt": "2026-12-26T00:37:45.123903+03:00",
+  "updatedAtLabel": "2026-12-26 00:37",
   "count": 102,
-  "aiAnalyzedCount": 97,
+  "aiAnalyzedCount": 102,
   "aiModel": "gemini-3.5-flash-lite",
   "notifiedIds": [
     "tg_HalabTodayTV_41cd67f3f0",
@@ -168,7 +168,9 @@
     "tg_AlekhbariahSY_829117ed30",
     "tg_MCAG1_dc1569c4d1",
     "tg_AleppoGov1_d873331905",
-    "gn_050a69d6e6"
+    "gn_050a69d6e6",
+    "gn_d8b3e62497",
+    "gn_486cbb94da"
   ],
   "items": [
     {
@@ -506,7 +508,7 @@
       "sourceName": "Howl.link",
       "sourceType": "موقع إخباري",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798216461,
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTRjVPa19wQUZybllqSDhUaFExNWNQSGNFaHY2QnlGcmJxakFJRjhSTHA5VzQ5OUFFU2xv?oc=5",
       "saved": false,
@@ -531,7 +533,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798216371,
       "url": "https://t.me/RadioAlthawra/33391",
       "saved": false,
@@ -555,7 +557,7 @@
       "urgency": "normal",
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
-      "sourcesCount": 3,
+      "sourcesCount": 2,
       "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798215351,
       "url": "https://t.me/alsouriyatv/14679",
@@ -606,7 +608,7 @@
       "sourceName": "سانا",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798212954,
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53OFVCSzdiVnpENG9sNXdJbnUzODVvWmhucVF1eGhxWTVlVnZTTWNBeDEzR3FkRnEtTFN4TUZjMHNGb0RC?oc=5",
       "saved": false,
@@ -706,7 +708,7 @@
       "sourceName": "winwin.com",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 7 ساعات",
+      "timestampLabel": "منذ 8 ساعات",
       "createdAt": 1798205472,
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMUVtdkV0c1pKSWxfUXdXY2lfNGlqNnAxOW1XMTVFeFUxaFN6VWdqUFI0cHZnbUZHNHV4dDgyRzdWXzVBZ0NBaGJDSllsRDkxX2VHb1R1N1ctNFVYWk1jUkJpTVU1Q01MZ2ZsMF9yak9mYWRjLW5NUU5rdkVaWmZvT1E2SHdZQms1ZDZPUDFrdzA4RGtRalkybjRLMEh5LWlfdXNsbmxBemQyWUdKTXYtWlg1N2ZfR2Nfb1Q1eXpHM255SzIzcnk4WVdHdWtpQjNpS2NlbVEwaC1GWmV4eVpyZEp3ZUpIbFhBRDJvbVM4LTd3X25QWGhRMUxzYVE3VGFKX21rWjBhUDEwMlpqNVNxWkhKa0JkbTd4dkhzWVEtUmpCa0lzOWhHY1dJN2Jqd3NCSHc?oc=5",
       "saved": false,
@@ -1155,7 +1157,7 @@
       "urgency": "normal",
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "timestampLabel": "منذ يوم",
       "createdAt": 1798102122,
       "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOMk9aaGc4UFdpVzhqeUl2a0RLanJMamdfNWx1QkgyclRLelBKUmFaTjd5UzVqVUlPM180elEtSmhCWjZjemhFel9CdGNuZUZfa09ORkpVOGh2VmZBVFVHNFNJRFNndEJFd3Z5cml6THNVRDRhT1ZpSjZDc3Nxc3dRdTUwWmI1M3pJWlh1VEM5Umg4eDNDVm9iSGdqaW5UaUxmNEJITzJ2V0I2UklFTjRPck0zLWZXSUt6QXQzMkdmZ0NZcDhRV2o5MW5BbG5iZ2JnOExxRUtsNzFTWW04RlNLdVZta3Nhb3dwUU8wTXpJRFdabHlFQk5SbVl5enFqOTlPOVZGd3VJSGplSjhnVnlhYU9qZVRNWGVrdTFFTzhwdmRKNnN3cldQeW5JSVRCR2dTOHVWQXY3WFVjb3lYYXNkTjBTOGhXYXF2YnlDUXZjTjFWWkFLRlZCTlJpaWhncXFPSFhwN3h2NXNMLXpsNl9oclhtREpfeDlUdmdNRUdvQXE1OXBXb21vMXl2NVJ1ekYySFc3ZjI3RdIBnANBVV95cUxNNXlDbWFPU2JmVE95VFhURElpU19nbWIxTVczQ2x0eEtTUzhJME9RcTRhYVV1SDFPQnNZcEtFbjBYMXQwQjVVdWVuU2JQUkF5d0hKcUJkeEkwc1ZLQThUTVkwZWxnX2QwUEZib2dlNGFmLWdKUm9LU2VMWDBZQklqRjNqSmcteXgyYWtlWWk0U2diazRMY1htQ3FPOHYtVEttR3Z3dzVJX3lEZkhEdU91ME5sQmRKYzRqUVJ1UkxVdnhPRjN3Y2ZyR1NqM0hFczJORW5nRFhqR2dVb0JsYUdISHkzRlNTWVRsbG1ISnJrVHhELTdoMXlJR25rNjhjYTVZREhOTkRWY0dyTFBFQnVFcUVZN2E1SG5aVmc2RDVnYzRTeEx6N0hXMnhiUmdSYnBHZlJJaUR5NXkwVy1QVWNUa19BS1dxUkxYeTZtQ0tUbWg4YUJVUGpUd0tWTU5GMHVmenRJMWUwT19BdkYzUHBaNC14RU1Nb2FudFFZQnp0OG5vakNNcXlFU2RsTl9PLUZNMHpWZ2w5Q2ROUlJX?oc=5",
@@ -2047,6 +2049,31 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
+      "id": "gn_486cbb94da",
+      "title": "مقتل فرد أمن سوري إثر عملية استهدفت مخبأ لـ\"داعش\" في حلب",
+      "summary": "خبر مرصود عبر اندبندنت عربية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "اندبندنت عربية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 12 أيام",
+      "createdAt": 1797148800,
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNY21aaHQ5eGo1S2MtRndCRDc2QlNQT2VuVGJUT04xRUhSUFhuTmhjZG1oSTM4bjVrYTJURDFRNE8tLVJrZVMza2NlUm9lc0RyUmE0R29pd0NuOFJlbTVkUzZrMmFQM0lzekZ2STNHSHVVU1k4ZGN2MGJwaElBMFE4Q3U2SWprbXZpT2RMalBvcFdJUGNHTS1JZXVpVmNwbGVvMm1lUjFsZlRRR0FER0RqcmEzUWMwb25UM1ZNLWNhM0VLZHBqTzVFTGlpOWFpLXlfREd3QjhVZXc5MnF6LVVUVHFEdHJQcWdhLUpUU1lVX2JWU1ZHbXNmSmswVTNFc215dS1OQmF0TndmN1VpVDBEQ21RY2tuMDVsaS1yamlfS0NaV0JESTZnS2hDNDZmOVZSbXdRRzBRN0RjQlpBdU5lY0xmZmhEYndpTktZajVCNXBURlRJczhzTWZmTGFKa0RtMmFpN3hmcktiQk55ak0yR2k1TktFblhpci1aNlBHOG9SUFRVVmE3TWZPOURrSS1WNEEtWFBkT251ckpHUkZyWDhobHA2elQ3eTM2VHlaTUV4UXktZ2VPMjBQTV9ONkhCb044RHYtZUVlUy1TaE5DOWw1eEM0LXlVZm1YWDVEYXpsTUplbURTS1VCWkNkVHlKT3k0LXdhWHhRWU9PVFNPMA?oc=5",
+      "saved": false,
+      "aiSummary": "مقتل عنصر أمني سوري خلال عملية أمنية استهدفت مخبأ لخلايا تنظيم داعش في مدينة حلب.",
+      "aiFormat": "news_report",
+      "aiAngle": "توثيق الآثار الميدانية للاستهداف الأمني مع التركيز على خطورة العمليات الاستباقية ضد خلايا التنظيم.",
+      "aiShots": [
+        "لقطة واسعة لمدخل الحي المستهدف تظهر فيها طوق أمني وإجراءات الشرطة",
+        "لقطة متوسطة لواجهة المبنى الذي شهد الاشتباك وتظهر عليه آثار طلقات نارية",
+        "لقطة مقربة لشعار الجهات الأمنية السورية على زي أحد العناصر المشاركة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
+    },
+    {
       "id": "gn_5e6945aa8c",
       "title": "\"صُنع بحب\".. سوق خيري في حلب لدعم الحرف والمشاريع الصغيرة",
       "summary": "خبر مرصود عبر سانا (حلب وريفها).",
@@ -2092,31 +2119,6 @@
         "لقطة واسعة للتظاهرة الشعبية الغاضبة في شوارع مدينة الباب",
         "لقطة متوسطة لشبان يحملون شعارات تندد بانقطاع الخدمات الأساسية",
         "لقطة قريبة لتعابير الوجوه الغاضبة والمطالبة بالحلول السريعة"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "gn_70c7633e4d",
-      "title": "بعد 14 عاما من التوقف.. مصر للطيران تعود إلى حلب بـ4 رحلات أسبوعيا",
-      "summary": "خبر مرصود عبر قناة الغد (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "قناة الغد",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 19 أيام",
-      "createdAt": 1796567447,
-      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxPZ0puZWR1bEJOTF9WYzQxZHZqbDU5NkhYR3hJcnJDR0doRWRGaDhNMnc3b0QweU0xd1hFZkRTUWJyVklNeG1qdjBfSmd6b1lhWmhCQlRudUpYUUx5Y3dBSjFJaDdPR0tqTVQ4VHVpcXZzbkgwU2RDWFBqT2x1a0x0RDV4ZU5OMzBMZDhmUU5LQVJsMk55M0trQ0JNYmVCeDd1OV9XUEZRT3F1SFNWT2hBOGhXcWcwOFhYZzFPY1pQUmE1ZHBHRG5EbFpMcEVXdzJtRXpXR01BRTZSc3lPS3dlZVUtMW8wdGRtTE9IelJCUTBXZUxUeWhQSE5pbUdXZGZEZmQtMk41OUQzVVQwc2FHU0huWlJhUjBISFhoTEtwOTFHZmp5Qk0ySGFUQU9md1RFM0lnWGg4ajR0allJQ3RkTTJkTUlqcGQzSG1zTlFRcHQ4Zmo3UDEwajJBZ3d1aEp2SDV3MlYydXdud0lmdmVyWkxuUFJNc2pUY1RqMEtDQkR0SFhvOW9NS3Y5TlFIWmpaTC1LVWFYMHZJSlVpdGdGd1FrcHRyTGRiRm45ZHB2ZC1LdkhsTlk5azQzNVdjODZCVENQLWJEY3NyTldJbkFtM2o2SVo3UXlBNm5hTms1VEFTRDdGZnQ2M01qUVdvQ1djZHU0X0JLM1lYSVBtMUktdHMwMHY5RnZaRW5mVDV2aXhiOGRJek1fQmJRaWlVYnFSYXlLM2FrZnE4R3U3QU5PNEFMMXo?oc=5",
-      "saved": false,
-      "aiSummary": "شركة مصر للطيران تعود لتسيير 4 رحلات أسبوعية إلى حلب بعد توقف استمر 14 عاماً.",
-      "aiFormat": "news_report",
-      "aiAngle": "إبراز البعد الاقتصادي والخدمي لعودة الملاحة الجوية الدولية وتأثيرها على ربط حلب بالعالم.",
-      "aiShots": [
-        "لقطة واسعة لطائرة مصر للطيران لحظة هبوطها على مدرج مطار حلب الدولي",
-        "لقطة متوسطة لمراسم استقبال الطائرة برش المياه التقليدية على المدرج",
-        "لقطة مقربة لحركة المسافرين الوافدين وهم يحملون حقائبهم في صالة الوصول"
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
@@ -2359,7 +2361,17 @@
       "timestampLabel": "منذ 76 أيام",
       "createdAt": 1791615600,
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTEVpOWFiSnVkeVl0d3NGbnlTdU9OQnNxaVQyT05iUW1acXJwdnowMDJIcWttQWNJNTVyVU4xWjRBVlh3Znh4T01EMTlPNWoxYTdCcDdqb2pNbVBJV0R0OElnZVl3YUY2UDd6VXFMelB6eXFHazJYSXowRklmM2YwTmF3SXdPQkNoYVFGay1vZk5ZTjZhOTUyU2xlSlZTTmlfYlJwZzE5a2FfYXRwTWl0amJzcEJYU0xtUHhoY3ZfNVRLdWxKeFItRHdBVkVtQkZ6c19XWnJ2T1o3T1FSUXJfZGlodmtMZnJFOHZ4ek1BYkhGWDJYcVpTakNLUW5xWElKdlVBUDJtMVBDVlFaNVpDT1lsdjBhd2d2ZmdMTUdyOFFwWE93RHc0cHhzNVRtQXBHRkNXdw?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "حرف حلب التراثية تقاوم الاندثار وتستعيد ألقها عبر إدخال تصاميم ولمسات معاصرة تناسب العصر.",
+      "aiFormat": "service_report",
+      "aiAngle": "تسليط الضوء على صمود التراث الحلبي وقدرة الحرفيين على الدمج بين الأصالة والمعاصرة لضمان استمراريتها.",
+      "aiShots": [
+        "لقطة مقربة ليد حرفي وهو ينقش تصميماً معاصراً على قطعة نحاسية تقليدية",
+        "لقطة واسعة لورشة عمل تراثية قديمة في أزقة حلب القديمة تعج بالحركة",
+        "لقطة منتجات نهائية تعرض جنباً إلى جنب قطع تراثية وأخرى بتصميم حديث"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_2f917afd30",
@@ -2412,6 +2424,31 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
+      "id": "gn_d8b3e62497",
+      "title": "5 قتلى في ريف حلب شمالي سوريا.. خلاف على أرض يتحول إلى اشتباك مسلح | التلفزيون العربي",
+      "summary": "خبر مرصود عبر التلفزيون العربي (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "التلفزيون العربي",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 93 أيام",
+      "createdAt": 1790146800,
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOVmFMWlNDeTI4dXZlQ1hMejE0VkhaaXlTOFpjRUQ1QXVnSFhET2Y0VU44ODNQVnNuMklmTmMtN3dTbWVZXzhrU1BuSlVqaEViMGZHaHpIcW51UHMzY3RfblhfcWN1N1BzeVJiMnNKYXBCcjhKYi1kS0FOLU1GLWIzd3l2Nk9GZXh0cjB3YUs0ZUdFQjc2Vl93NmhJQk9JT1hWc1QzZUdWVUktTHR1ajJBbzNlRjhTZG1XRklsMjRiWG9scER1VUVlMFBoMGxoNWJWZmFMZ2U3cXpHZE9BUmJGTTctLU9ZQTFZaF90QlJhTU9pUGtkTHhOTW40NVF2d1RkMERTcUdGdERSSXFIWmFSUjV4YkEtLWZsamRYSlhrN2NnSWFHZ21vdjZwTXE3T3RyWGtmYjliZXZWQ3lCZHNYOU5uWGRMeEFFdHVKckN4VWRrVy1JeU9DRzdoMkkySWR6MVFkYTJQa0tLcVdkWWp3WnhBcnBuYnVDNENpeHN5SExxN25fNHlyaC1OZFY0cUs4WGJhQ0g1bmlVa1RTaU41S0FsTE9OOEtCbEJTY2lIa0ljTE9mTjVNUFJEVGVQcXc2cThIM0VoVWgxeTF1WjdIS25Jb2xweW81VUZVSlQtTk5uSUZReWfSAesDQVVfeXFMT19BWWthdUFyWG5JSGJ5N2dZdDJaZ2xua1l2VVlhcmE0NXNTREU3djhySTExaGtTZ01sbkhDSGQ2dUpNZldRNTE5ZGdlX252Rk15LU9ZNnV3Um5TRHdfTDhuQ2JZZksxUE1pUjB4THJJLTZZTlRvOXJNbmFMM1g2WmxrZHdfV0c3NDJ5M3UyR1RJYmFPN0tRV3FXQVAySFFrWFVQY2lJb3FYbEtWN05mT3ktc19fTUNQbXB1NnIxa0otVVl3QXZyV2ZiTHBzNUhZNmhaX2xSRjdBb2hsNUc4Q28wNmxiazVqQkM2eS00ZndHeGtaeGpKTXQ1aFZMZEtUbjlyUFNKNm9wTjg4VzNzS0UzQ1gxUjNVUktpXzNnQnNPM3ZmSlVpT3ZqVGdHYTlHbi13dm9JYXIwRTZPVEtJbmdqNjczX2Q1dGpYZnRkZHhqcnppNkhwNDh3RS1Fd1pVUTVqOVFYZ0gxbWlLTmdGdEhVZHUzTzVfNUotZ2NtT0c0bHdBUzNpWEVEWlNGV0hKbkRKMXNhemdqZ1VBZGdCODV0U3ByT0NaaUp0elFIanh4WUROSGpJU1hnbXZJQ0sxQzBqM1ppdFVVbVg3WEZSTU95b01PeHNPZ05pTTlYYzhUNlFENHI4aXJuT0k?oc=5",
+      "saved": false,
+      "aiSummary": "مقتل 5 أشخاص في ريف حلب إثر تحول خلاف عشاري على ملكية أرض إلى اشتباك مسلح دامٍ.",
+      "aiFormat": "news_report",
+      "aiAngle": "إبراز التداعيات الخطيرة للخلافات المحلية على السلم الأهلي وضرورة ضبط السلاح المتفلت.",
+      "aiShots": [
+        "لقطة واسعة لموقع الاشتباك في إحدى الأراضي الزراعية بريف حلب",
+        "لقطة مقربة لآثار الرصاص على جدران محيطة بالأرض محل النزاع",
+        "لقطة تعبيرية لحالة التوتر في القرية من مسافة آمنة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
+    },
+    {
       "id": "gn_11c8985da0",
       "title": "اشتباك مسلح بين عائلتين في ريف دير حافر يخلّف قتلى وجرحى",
       "summary": "خبر مرصود عبر ANHA (حلب وريفها).",
@@ -2432,31 +2469,6 @@
         "لقطة واسعة لشارع شبه خالي من الأهالي في مكان الاشتباك.",
         "لقطة مقربة لآثار طلقات نارية على جدران المنازل والسيارات.",
         "لقطة متوسطة لحواجز أمنية تنتشر في شوارع المنطقة."
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "gn_e24d1839ac",
-      "title": "تزفيت جزء من طريق حلب – الرقة في دير حافر",
-      "summary": "خبر مرصود عبر سانا (حلب وريفها).",
-      "regionId": "deir_hafer",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "سانا",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 94 أيام",
-      "createdAt": 1790060400,
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBKNjM5NjZkRG5KSzR6VVdrcTlvTVozTk5KY2o5aXF2N1JFYmtFSUtreW1DN1hkRVAyUzRJWXhkQ1hmbl9n?oc=5",
-      "saved": false,
-      "aiSummary": "ورشات الخدمة تبدأ بتزفيت جزء حيوي من طريق حلب – الرقة الدولي في قطاع مدينة دير حافر.",
-      "aiFormat": "service_report",
-      "aiAngle": "التركيز على عودة حركة النقل وتأهيل البنى التحتية الحيوية على طريق حلب الرقة.",
-      "aiShots": [
-        "لقطة واسعة لآليات تعبيد الطرق وهي تفرد طبقة الأسفلت الجديدة على الطريق",
-        "لقطة منخفضة تعكس حركة مرور السيارات الحذرة بجانب ورشات العمل",
-        "لقطة مقربة لعامل يحمل معولاً ويسوي حواف الأسفلت الساخن"
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
@@ -2549,7 +2561,17 @@
       "timestampLabel": "منذ 145 أيام",
       "createdAt": 1785654000,
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNi1tZXRlVXN4YnJvOFFfRlRETEZ6bmd6c3hCbzVkTUY0ZFRoUlNOMF9Ha0pESFZqS0NlYmVLR1d1Tzk4cWNXRnIwREpCLU9YWmV5dnZRVnNZZnh4azFzOTgxRWMwU21rNG9TdWNqYUdnbXZzY2JVZDRpalEybktrNnNKWGVHMmpKSXV0ZXZScjhnUDZZeDZZOWVjUnJPZ2JMa21IeVlvVktDMU1aMWV6bTQ1dTg0RTA3c3JaaWtrdWlsdFBzVTJfd0dqU0lkWU5oNk1PWmF5aGctZDBIa2RRMVQzU1VJQm4yRDlzNWhCMjNvWUFCS0ltY1FnN0JOYnEtMjIxV2NLcjlRejFFX3lsU0dYRklWZWF1eFB3REJiS0FqdEJVSHRnRDhPZUotWVdodEVjRHUzbHN5bWRvZnc?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "جولة مصورة بين أزقة حلب القديمة توثق جهود حرفي مخلص لصيانة فن عريق يعود تاريخه لأربعة عشر قرناً.",
+      "aiFormat": "aesthetic_photos",
+      "aiAngle": "التركيز على الجماليات البصرية للأزقة التاريخية وتفاصيل عمل الحرفي بدقة متناهية.",
+      "aiShots": [
+        "لقطة بورتريه للحرفي بعينين تركزان بعمق على تفاصيل عمله اليدوي",
+        "لقطة واسعة لأزقة حلب القديمة الحجرية مع خيوط شمس متسللة",
+        "لقطة مجهرية لتدقيق تفاصيل فنية دقيقة عمرها قرون على قطعة قيد الترميم"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_2cfb304348",
@@ -2589,7 +2611,17 @@
       "timestampLabel": "منذ 169 أيام",
       "createdAt": 1783580400,
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRzMEVLY1VFTWNvZFhxTjc4dk1VQ2psb3ZabzFfZnhJSGt4Y2VrcGp6LUVab0JXVHlDamJYaHJOaHhnZVZ2UTJ4T1lrOWFWWlBrdlpUUXNIeDQzYUNGNmFqOTVrSzhrS3l6MFF6V0Z0R0Y2RVNRdWhIWXlWVmk2MjdtR3hwVnk3QTBFaVhGMzlBOXg1dTczRkRxVXVGcmZKSkxUbmF2ck45T0JiS3JDX1U5TGNHdUVoeGFIS0JORWM5SlF0U0IteDJuWE1JcDg3bkR3?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "استعراض دور الحرف التراثية كمرآة تعكس الهوية الثقافية والتاريخية العريقة لمدينة حلب.",
+      "aiFormat": "human_report",
+      "aiAngle": "إبراز البعد الهوياتي والثقافي للصناعات اليدوية وكيف تشكل ذاكرة حية للمجتمع الحلبي.",
+      "aiShots": [
+        "لقطة واسعة لسوق الحرف اليدوية التقليدية في حلب والنشاط التجاري فيه",
+        "لقطة مقربة لمنتجات تراثية فريدة تحمل نقوشاً تدل على تاريخ المدينة",
+        "لقطة متوسطة لحرفي مسن يشرح لأحد الزوار تاريخ صنعته"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_69fbd01907",
@@ -2604,7 +2636,17 @@
       "timestampLabel": "منذ 187 أيام",
       "createdAt": 1782025200,
       "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNemNFNmxZVUNxN2NVNDRPWEtxLXdVd3VmRXNsQUJsWDZUdlUzejhOZVhCc1d1UUdNc2lPV3M1SXE0dkpOYzRQZHV6LWpfOVhGZ3FXemw1c2pQVnB1UGVEWGJaQTY2SmJQU0FLOV9LamExUGlaN2ViT2wwX1d5XzdUdmxyTDhGaGJYekpCQjdwVVlheHRIVE1rSGxvZTcxSEEzTzFYVVBuQmZuNDVNeDNMR2djcWNGanJHV2k0RkhwY2xOQWpCcjg0MEF1YTNXcm1IWHRyRnNTcU1lV09qMElMODFDb1NyWTBsbjVMNFU3RDU0a1kzamx4cUdHU01PNXZRal9Va1hFMUNIU1I5eGJkUVhlM20xYnhpOW91cWt6X2hIZzBReWR3RnlGNExGTnlDVS1wdHFHWlQyS1FHUUFUQW1RenNSUWhfTDBHNUxzV2ZkeVE5VGg1c1plZndOSFdQdWVfVnVhXzg0Z0FNdWRCa0dxR0dIN1dSNVhTLVlKMzhiaUcwT1lya0FmMm9raTZpb24zYVJEN0hud1Z2UFRsV2tHRmhZaDUzV010ZEVVS1JOVlE0ejdqQnVBdHpVaGloZG9lMVZJMk1UTjZWaDJFRWJQcVNCLTNTbWNIZzBMQTluTjdTMXQ0?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "نساء سوريات في حلب يبرعن في إحي فن الفسيفساء، محافظةً على التراث العريق ومصدر رزق عائلي.",
+      "aiFormat": "human_report",
+      "aiAngle": "تسليط الضوء على تمكين المرأة الحلبية ودورها الإنساني والاقتصادي في صون التراث الفني.",
+      "aiShots": [
+        "لقطة مقربة لأيدي نساء يصففن قطع الفسيفساء الصغيرة بدقة متناهية",
+        "لقطة واسعة لورشة عمل نسائية مليئة بلوحات فسيفسائية ملونة قيد الإنشاء",
+        "لقطة بورتريه لامرأة سورية تبتسم بثقة وهي تضع اللمسة الأخيرة على لوحتها"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_e2a709ce0d",
@@ -2669,7 +2711,17 @@
       "timestampLabel": "منذ 3526 أيام",
       "createdAt": 1493535600,
       "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNMktjTWJMZXF1Vnlra1JRWkJLZk5MUmRJcnk4NHBxYjFTbGI0UzVuT1FjTDE5X2tJVU40RmMydGVTQUdIYUJmZ2tzYkcyeWFPZHF6VGpFOXFqbkhGaEpoYWhUTElSa1hWU0FNV24xMmJ6d2dVbG5YRS1rNVNYbnU4TnA5a211UnV0Q2JySDVWeEJSTVlDejd6dWtBX29uRGtFVC1scEFBVHRpbWhGTXVsUnZyRldMY25yOHRPYVl2U1ppeGl5VFBaVG4xX2J5dGc5Z1oxSndpdkIwbmpnMk9ieERBUksyZ2g3dkJmUVg2NVE3OFJQMlAzSlVnWFExdG9FS3o3NmI2ZkdKd2ZVcXUzUm5tbTFjX3lkNlVoN0Y1ZmlZX2xZRGI1Z052YlRIOHZhZ0xwWW1ET1pzOXUzMWFMeU90UmhuOHR3MjBqWUdJMFd3bzN2Y3FKZW02YmgySWN2Wll1aFRHbWtpNXhZcUVKazBZUjdUREhfRXN5TVNhdm9PZzFkVElwODh6REdHNGl2MWotMExqZzBnYVpQek9WYUhvUEFGQlNWUmx5WnZ3Mlc1ZUtIWVZjWVYtQXNYRWFUQ2VYTk9jb1k5akhOc2ZkVXZWdGxPT1ZrYUhRS284bUNRWFhBNDNDQ3BMdGl3VE1EcFNNck54RlotZmNLVWRoZVBSejJPaUt0OU1rSmQ1NHpaTi1iRm5ZTFkybnRvaks2YlNDcjExcU5rN1ZaZ2VvNjFKN2FrSTNETU9wYjQzNnZLYXhBNjk0RTZuZ1Zkd9IByARBVV95cUxPOHctSTMyd2g2VTl5Y3ZwSlA4Q3lJSFMwQm1hbS1TdDM5cE1HMW9faWpydVN2YW5JY0piSTZDdXd4ZzlhMWhCTVlZaE8wZUxLUW83UFpzRUhMM3VTa205VHo1MmdYd1NMYlF5T0JIQzRGM21wWDB0MTQ0UFFuNHQ0a3FtLWlsc25vX0JTa09qRkhsa21QMFFPcFFTWmdQM3lSR0V5QWhCck1wZ2VpSEtmZG9ob09XQ2xfUHA5cFRRWUxjZV9KbDhOelFLbWJtRGtlSm9rMlJuY2Zkcnlhb2FuMUFGeENYVUpCS1VwdVBhUFplQ1lmYU90N2lOV01SSHBnVjItSTE2TWo3bk1vNE0yVjhsclpkMUdCMnE0MkdkNDB4c2xSWWRPb0F1WFNtbENBUW82Y2tGR3pOWERITlQ4NkgtLUJGZUVaajlpQW41U1picWZ6amxuM2k4Qk02M05ZamRqWjA2eGw3dEkwdTFhQ2wyMWVrWDJNTFpUYVJpdURHekVrZlB1X3FCRGlVRk9tckhiZ3NKZ2xfZGJrOXZsT0plY29XSy1tUk5sdG4tT3dzNHhQSGNjdmU3WDlfN0d6SDUwQlZWXzJNQU0xZDlSRXlHdENhZlV5YkVOdzItdGlWdWJuZVhRRi0wdEFkRkkwRmtVdTJlcjNyRGJLWE5xZVhRdjVIZUpPNVRvN3J5RW52R3dhOER4eTlxcTYzMzZuNkstZTlvZDA2Z1ZpQllnZGF2SUF6NmplUG4ybUJKb0dWV2FER0dEaQ?oc=5",
-      "saved": false
+      "saved": false,
+      "aiSummary": "تقرير مصور يستعرض المشغولات اليدوية والمستلزمات المصنوعة من السعف المستخدمة في الحياة اليومية.",
+      "aiFormat": "aesthetic_reel",
+      "aiAngle": "إبراز جماليات الأدوات المصنوعة يوماً بيวัน من السعف والبساطة في التراث الشعبي.",
+      "aiShots": [
+        "لقطة مقربة لجدل خوص السعف بدقة ومهارة عالية",
+        "لقطة واسعة لإناء سعف تقليدي يستخدم في حلب اللبن وسط أجواء ريفية",
+        "لقطة تفصيلية لملمس السعف الطبيعي تحت أشعة الشمس الدافئة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     }
   ]
 }
