@@ -2846,7 +2846,7 @@
             aiAnalyzed: Boolean(row.aiAnalyzed),
             aiModel: typeof row.aiModel === 'string' ? row.aiModel.trim() : '',
             saved: Boolean(row.saved)
-          }));
+          })).filter((x) => x.saved || (Date.now() / 1000 - x.createdAt) < 86400);
           renderAll();
           if (badge && statusText) {
             badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300';
