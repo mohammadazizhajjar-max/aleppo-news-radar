@@ -298,7 +298,6 @@ def deduplicate_and_merge(items: list) -> list:
     return merged
 
 
-
 ALLOWED_AI_FORMATS = {
     "service_report",
     "human_report",
@@ -373,7 +372,6 @@ def _extract_json_array(text: str):
 
 
 def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
-    # 1. Reuse cached AI results to save quota
     reused = 0
     for item in items:
         cached = ai_cache.get(item["id"])
@@ -394,7 +392,6 @@ def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
         print("[AI] All items already have Gemini analysis.")
         return items, ""
 
-    # Prioritize eastern countryside + newest items
     unanalyzed.sort(
         key=lambda x: (1 if x.get("regionId") in EASTERN_ALEPPO_REGIONS else 0, x.get("createdAt", 0)),
         reverse=True,
@@ -499,7 +496,6 @@ def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
     return items, used_model
 
 
-
 REGION_NAMES_AR = {
     "aleppo": "مدينة حلب",
     "al_bab": "الباب",
@@ -548,45 +544,33 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
 
     if not bot_token or not chat_id:
         print("[BOT] TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set — skipping alerts.")
-        return list(prev_notified_ids)[-300:]
+        return list(prev_notified_ids)[-500:]
 
     is_first_run = len(notified_set) == 0
-    max_alerts = 3 if is_first_run else int(os.environ.get("TELEGRAM_MAX_ALERTS", "5"))
+    max_alerts = 5 if is_first_run else int(os.environ.get("TELEGRAM_MAX_ALERTS", "30"))
 
-    candidates = []
-    for it in items:
-        if it.get("id") in notified_set:
-            continue
-        is_urgent = it.get("urgency") == "urgent"
-        is_east = it.get("regionId") in EASTERN_ALEPPO_REGIONS
-        is_story = it.get("category") == "stories" or it.get("aiFormat") in ("human_report", "aesthetic_reel")
-        is_important = it.get("urgency") == "important"
-
-        if is_urgent or is_story or (is_east and (is_important or it.get("aiAnalyzed"))):
-            score = 0
-            if is_urgent:
-                score += 50
-            if is_east:
-                score += 25
-            if is_story:
-                score += 20
-            if it.get("aiAnalyzed"):
-                score += 10
-            candidates.append((score, it.get("createdAt", 0), it))
-
-    candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    to_send = [c[2] for c in candidates[:max_alerts]]
+    # إرسال كل الأخبار الجديدة المرصودة لحلب والريف الشرقي بدون تصفية وبدون تكرار
+    new_items = [it for it in items if it.get("id") and it["id"] not in notified_set]
+    new_items.sort(key=lambda x: x.get("createdAt", 0), reverse=True)
+    to_send = new_items[:max_alerts]
 
     endpoint = f"https://api.telegram.org/bot{bot_token}/sendMessage"
     sent_count = 0
-    for it in to_send:
+    for idx, it in enumerate(to_send):
         reg_ar = REGION_NAMES_AR.get(it.get("regionId", "aleppo"), "حلب")
         fmt_ar = AI_FORMAT_LABELS_AR.get(it.get("aiFormat", ""), "")
-        badge = "🚨 <b>عاجل</b>" if it.get("urgency") == "urgent" else (fmt_ar or "📡 <b>رصد ميداني</b>")
+        if it.get("urgency") == "urgent":
+            badge = "🚨 <b>عاجل</b>"
+        elif fmt_ar:
+            badge = fmt_ar
+        elif it.get("urgency") == "important":
+            badge = "⚡ <b>مهم</b>"
+        else:
+            badge = "📡 <b>رصد حلب</b>"
 
         title_h = _tg_escape(it.get("title", ""))
         summary_txt = it.get("aiSummary") or it.get("summary") or ""
-        summary_h = _tg_escape(summary_txt[:260])
+        summary_h = _tg_escape(summary_txt[:280])
         angle_h = _tg_escape(it.get("aiAngle", ""))
         source_h = _tg_escape(it.get("sourceName", ""))
         url = str(it.get("url", "")).strip()
@@ -624,20 +608,22 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
         except Exception as exc:
             print(f"[BOT] Send failed: {exc}")
 
-    # On first run, mark all current items as seen so next run only alerts truly new items
+        if idx < len(to_send) - 1:
+            time.sleep(0.35)
+
+    # في التشغيل الأول فقط نعلّم الأخبار القديمة كمقروءة لمنع إغراق الهاتف دفعة واحدة
     if is_first_run:
         for it in items:
             if it.get("id"):
                 notified_set.add(it["id"])
 
-    print(f"[BOT] Sent {sent_count} Telegram alert(s).")
-    # Preserve order with newest IDs kept up to 300
+    print(f"[BOT] Sent {sent_count} Telegram alert(s) out of {len(new_items)} new item(s).")
     merged_ids = list(prev_notified_ids)
     existing_set = set(merged_ids)
     for nid in notified_set:
         if nid not in existing_set:
             merged_ids.append(nid)
-    return merged_ids[-300:]
+    return merged_ids[-500:]
 
 
 def main():
