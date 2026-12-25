@@ -228,14 +228,14 @@ def fetch_google_news_rss(queries: list, limit: int = 8) -> list:
     results = []
     headers = {"User-Agent": "Mozilla/5.0"}
     for q in queries:
-        encoded = urllib.parse.quote(q)
+        encoded = urllib.parse.quote(q + " when:1d")
         url = f"https://news.google.com/rss/search?q={encoded}&hl=ar&gl=SY&ceid=SY:ar"
         try:
             resp = requests.get(url, headers=headers, timeout=15)
             if resp.status_code != 200:
                 continue
             root = ET.fromstring(resp.content)
-            for item in root.findall("./channel/item")[:limit]:
+            for item in root.findall("./channel/item"):
                 title_raw = (item.findtext("title") or "").strip()
                 if not title_raw:
                     continue
@@ -249,12 +249,12 @@ def fetch_google_news_rss(queries: list, limit: int = 8) -> list:
                     continue
 
                 pub_date = item.findtext("pubDate") or ""
-                ts = int(time.time())
-                if pub_date:
-                    try:
-                        ts = int(parsedate_to_datetime(pub_date).timestamp())
-                    except Exception:
-                        pass
+                try:
+                    ts = int(parsedate_to_datetime(pub_date).timestamp())
+                except Exception:
+                    continue  # بلا تاريخ: لا نعتبره جديداً
+                if time.time() - ts > 86400:
+                    continue
 
                 item_link = (item.findtext("link") or "").strip()
 
@@ -550,7 +550,8 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
     max_alerts = 5 if is_first_run else int(os.environ.get("TELEGRAM_MAX_ALERTS", "30"))
 
     # إرسال كل الأخبار الجديدة المرصودة لحلب والريف الشرقي بدون تصفية وبدون تكرار
-    new_items = [it for it in items if it.get("id") and it["id"] not in notified_set]
+    new_items = [it for it in items if it.get("id") and it["id"] not in notified_set
+                 and time.time() - it.get("createdAt", 0) <= 86400]
     new_items.sort(key=lambda x: x.get("createdAt", 0), reverse=True)
     to_send = new_items[:max_alerts]
 
