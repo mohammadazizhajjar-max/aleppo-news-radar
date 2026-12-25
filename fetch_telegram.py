@@ -338,6 +338,8 @@ def load_existing_ai_cache(news_path: str = "news.json") -> dict:
             if isinstance(row, dict) and row.get("id") and row.get("aiAnalyzed"):
                 cache[row["id"]] = {
                     "aiSummary": row.get("aiSummary", ""),
+                    "aiCaption": row.get("aiCaption", ""),
+                    **({"aiUrgency": row["aiUrgency"], "urgency": row["aiUrgency"]} if row.get("aiUrgency") else {}),
                     "aiFormat": row.get("aiFormat", ""),
                     "aiAngle": row.get("aiAngle", ""),
                     "aiShots": row.get("aiShots", []),
@@ -419,6 +421,8 @@ def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
         "- aiFormat: اختر قيمة واحدة فقط من القيم التالية: service_report (تقرير خدمي), human_report (تقرير إنساني), news_report (تقرير إخباري), aesthetic_reel (ريلز جمالي), aesthetic_photos (صور جمالية)\n"
         "- aiAngle: زاوية تصوير صحفية عملية ومحددة لهذا الخبر بالذات (بحد أقصى 170 حرفاً)\n"
         "- aiShots: مصفوفة من 3 لقطات تصوير ميدانية ملموسة ومناسبة لهذا الخبر بالذات\n\n"
+        "- aiUrgency: urgent فقط لحدث جارٍ يمس سلامة الناس أو خدمة أساسية (قصف، انفجار، حريق، حادث خطير، سيول، انقطاع واسع)؛ important لشأن خدمي أو معيشي مهم؛ normal لغير ذلك، ومنه زيارات المسؤولين واجتماعاتهم وتصريحاتهم وجولاتهم\n"
+        "- aiCaption: كابشن للنشر بأسلوب خبري: سطر عنوان ثم سطر أو سطرين، من معلومات الخبر فقط دون أي إضافة أو تخمين\n\n"
         "الأخبار:\n"
         + json.dumps(compact_input, ensure_ascii=False)
     )
@@ -485,6 +489,11 @@ def enrich_items_with_gemini(items: list, ai_cache: dict) -> tuple[list, str]:
 
         if ai_format not in ALLOWED_AI_FORMATS:
             ai_format = ""
+
+        ai_urgency = str(row.get("aiUrgency", "")).strip()
+        if ai_urgency in ("urgent", "important", "normal"):
+            target["aiUrgency"] = target["urgency"] = ai_urgency
+        target["aiCaption"] = str(row.get("aiCaption", "")).strip()[:400]
 
         if ai_summary or ai_angle or ai_format:
             target["aiSummary"] = ai_summary[:240]
@@ -592,6 +601,9 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
         lines.append(f"📣 المصدر: {source_h}")
         if url.startswith("http"):
             lines.append(f"🔗 <a href=\"{_tg_escape(url)}\">فتح المنشور الأصلي</a>")
+
+        if it.get("aiCaption"):
+            lines.append(f"✍️ <b>كابشن (اضغط للنسخ):</b>\n<code>{_tg_escape(it['aiCaption'])}</code>")
 
         sources = it.get("sources", [])
         if len(sources) > 1:

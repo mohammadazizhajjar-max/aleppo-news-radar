@@ -432,6 +432,11 @@
   }
   document.body.dataset.v='home';
   document.addEventListener('click',function(e){
+    var c=e.target.closest('[data-copy]'); if(!c) return;
+    e.stopPropagation();
+    navigator.clipboard.writeText(c.dataset.copy).then(function(){c.textContent='تم النسخ'},function(){c.textContent='تعذّر النسخ'});
+  },true);
+  document.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
     if(b.dataset.go) go(b.dataset.go);
     else if(b.textContent.indexOf('على الخريطة')>-1 && window.innerWidth<640) go('map');
@@ -1896,6 +1901,8 @@
 
             ${kwHtml}
 
+            ${item.aiCaption ? `<details class="text-xs"><summary class="cursor-pointer py-2 font-bold text-emerald-700 dark:text-emerald-400">✍️ كابشن جاهز</summary><p class="whitespace-pre-line p-2 rounded-lg bg-slate-50 dark:bg-slate-800">${escapeHtml(item.aiCaption)}</p><button type="button" data-copy="${escapeHtml(item.aiCaption)}" class="mt-1 px-3 py-2 rounded-lg bg-emerald-600 text-white font-bold">نسخ</button></details>` : ''}
+
             <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap">
               <div class="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
                 <span class="font-medium text-slate-700 dark:text-slate-300">${escapeHtml(item.sourceName)}</span>
@@ -2846,6 +2853,7 @@
             aiShots: Array.isArray(row.aiShots) ? row.aiShots.map(String) : [],
             aiAnalyzed: Boolean(row.aiAnalyzed),
             aiModel: typeof row.aiModel === 'string' ? row.aiModel.trim() : '',
+            aiCaption: typeof row.aiCaption === 'string' ? row.aiCaption.trim() : '',
             sources: Array.isArray(row.sources) ? row.sources : [{ name: row.sourceName || '', url: row.url || '' }],
             saved: Boolean(row.saved)
           })).filter((x) => x.saved || (Date.now() / 1000 - x.createdAt) < 86400);
