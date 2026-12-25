@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T00:48:48.819904+03:00",
-  "updatedAtLabel": "2026-12-26 00:48",
-  "count": 88,
-  "aiAnalyzedCount": 88,
-  "aiModel": "gemini-3.5-flash-lite",
+  "updatedAt": "2026-12-26T01:02:43.117845+03:00",
+  "updatedAtLabel": "2026-12-26 01:02",
+  "count": 86,
+  "aiAnalyzedCount": 86,
+  "aiModel": "",
   "notifiedIds": [
     "tg_HalabTodayTV_41cd67f3f0",
     "tg_derhafer_cffff4e46f",
@@ -217,6 +217,7 @@
         }
       ],
       "aiSummary": "حادثة غير مألوفة في حلب بعد أن غزا إسمنت البناء منزل الجيران، مثيراً دهشة واستياء السكان المحليين.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تصوير الأضرار والمشهد بطريقة تعكس غرابة الحادثة ومعاناة أصحاب المنزل المتضرر.",
       "aiShots": [
@@ -249,6 +250,7 @@
         }
       ],
       "aiSummary": "رجل الأعمال السعودي السوري عصام الأشرفي يعتزم ضخ استثماراتها الخليجية عبر مشاريع عقارية وغذائية وتنموية في حلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تسليط الضوء على حركة الإعمار وعودة الاستثمار الخليجي وتأثيره المستقبلي على فرص العمل.",
       "aiShots": [
@@ -269,7 +271,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798228837,
       "url": "https://t.me/MCAG1/16473",
       "saved": false,
@@ -281,6 +283,7 @@
         }
       ],
       "aiSummary": "إصدار بطاقات الإعاقة محلياً لأول مرة في منبج، خطوة لتخفيف عناء السفر وتسهيل الخدمات الأساسية لذوي الاحتياجات الخاصة.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تركيز على البعد الإنساني وابتسامة المواطنين أثناء استلام البطاقات لتوفير عناء السفر الطويل.",
       "aiShots": [
@@ -318,6 +321,7 @@
         }
       ],
       "aiSummary": "استجواب مصوَّر لمتهم بقضايا شعوذة ودجل في مدينة حلب تحت عنوان ناديتكم يا عفاريت.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "عرض التحقيق الأمني بأسلوب توثيقي يكشف ملابسات عمليات النصب والدجل بحلب.",
       "aiShots": [
@@ -355,44 +359,13 @@
         }
       ],
       "aiSummary": "محافظة حلب تقدم تهانيها للمواطنين المسيحيين بمناسبة أعياد الميلاد المجيدة، متمنية السلام لسوريا.",
+      "aiCaption": "",
       "aiFormat": "aesthetic_reel",
       "aiAngle": "إبراز أجواء التنوع والعيش المشترك في مدينة حلب عبر قالب احتفالي دافئ.",
       "aiShots": [
         "لقطة جمالية لزينة عيد الميلاد تضيء ساحة عزيزة أو إحدى كنائس حلب القديمة",
         "لقطة مقربة لشموع مضاءة بداخل الكنيسة تعكس مشاعر السلام",
         "لقطة واسعة لأجواء احتفالية هادئة في شوارع المدينة مساءً"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "gn_b366ba3823",
-      "title": "قناص \"أخضر حلب\".. أرقام مميزة لمحمد مصطفى تضع الحرية في المربع الذهبي",
-      "summary": "خبر مرصود عبر الموقف الرياضي (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "الموقف الرياضي",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 3 ساعات",
-      "createdAt": 1798223753,
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNkY4XzhYZmY5SUVzSzRwWWp5cHhvclEtc0lnX09idGJhVlRJOHltdzN6ZE12UGw2TDNFMzROUU5RdWZETEZIRDJzbVB3cUU?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_b366ba3823",
-          "name": "الموقف الرياضي",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNkY4XzhYZmY5SUVzSzRwWWp5cHhvclEtc0lnX09idGJhVlRJOHltdzN6ZE12UGw2TDNFMzROUU5RdWZETEZIRDJzbVB3cUU?oc=5"
-        }
-      ],
-      "aiSummary": "إنجازات مميزة للاعب محمد مصطفى الملقب بقناص أخضر حلب تعزز حضور الرياضة السورية.",
-      "aiFormat": "news_report",
-      "aiAngle": "استعراض مسيرة اللاعب المتميزة ولحظات تدريبه وتألقه في ملاعب حلب.",
-      "aiShots": [
-        "لقطة واسعة للاعب أثناء التدريب على أرض الملعب بحلب",
-        "لقطة مقربة للقدم وهي تسدد الكرة بدقة نحو المرمى",
-        "لقطة احتفال اللاعب بهدف سابق مع زملائه"
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
@@ -419,6 +392,7 @@
         }
       ],
       "aiSummary": "توتر مجتمعي بعد توزيع منشورات تحذيرية في شوارع حلب تدعو لعدم تهنئة المسيحيين بأعياد الميلاد.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "نقل الواقع الميداني بروح مهنية مع التركيز على أهمية التعايش السلمي ورفض خطاب الكراهية.",
       "aiShots": [
@@ -456,6 +430,7 @@
         }
       ],
       "aiSummary": "إتمام الصلح بين آل ياسين وآل الأحمد في قرية الناصرية شمالي حلب بحضور رسمي وشعبي لطي الخلافات وتعزيز السلم الأهلي.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تصوير تفاعلي يركز على مصافحة الأيدي والوجوه المستبشرة في المضافة الشعبية مع لقطات واسعة للمشاركين.",
       "aiShots": [
@@ -488,6 +463,7 @@
         }
       ],
       "aiSummary": "بلاغات رسمية عن اكتشاف مقبرة جماعية جديدة في حلب تعيد ملف المفقودين إلى واجهة الأحداث.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "توجه إنساني وقانوني يتابع جهود الكشف عن مصير المفقودين ومشاعر أهاليهم المنتظرين.",
       "aiShots": [
@@ -520,6 +496,7 @@
         }
       ],
       "aiSummary": "الدكتور لقاء مكي يفند التصريحات ويؤكد أن تحرير حلب هو ثمرة تضحيات السوريين الخالصة وليست صفقة دولية.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تحليل سياسي يركز على استقلالية القرار السوري وقراءة في تضحيات أهالي حلب.",
       "aiShots": [
@@ -557,6 +534,7 @@
         }
       ],
       "aiSummary": "قوى الأمن الداخلي تعتقل العماد السابق طلال طلاس ونجله العقيد مصطفى طلاس من ضباط النظام البائد بعملية رصد دقيقة.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تركيز إخباري أمني يبرز يقظة القوى الأمنية وجهود المتابعة الدقيقة للفلول.",
       "aiShots": [
@@ -589,6 +567,7 @@
         }
       ],
       "aiSummary": "إنهاء خلاف بين عائلتين من سوسيان وعبلة في مجلس صلح بقرية الناصرية بحضور رسمي واسع لنائب محافظ حلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "إبراز أجواء المصالحة والتصافح بين أفراد العائلتين المتنازعتين لترسيخ السلم الأهلي.",
       "aiShots": [
@@ -626,6 +605,7 @@
         }
       ],
       "aiSummary": "فرق الكشافة في حلب تنظم فعاليات وأنشطة متنوعة احتفالاً بعيد الميلاد المجيد.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "التركيز على الفرح والأمل الذي تبثه أنشطة الكشافة بين الأطفال والعائلات الحلبية.",
       "aiShots": [
@@ -663,6 +643,7 @@
         }
       ],
       "aiSummary": "أجواء احتفالية وصلوات وقداس بمناسبة عيد الميلاد المجيد في كنيسة القديس فرانسيس للاتين بحلب.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "نقل أجواء الفرح والطقوس الدينية والرسائل الإنسانية للسلام من داخل الكنيسة الحلبية.",
       "aiShots": [
@@ -695,6 +676,7 @@
         }
       ],
       "aiSummary": "أعمال التأهيل المستمرة في ملعب حلب الدولي تعيده تدريجيًا لواجهة كرة القدم السورية.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "رصد ميداني لورشات العمل والتطورات الهندسية في الملعب وأثرها على عودة النشاط الرياضي.",
       "aiShots": [
@@ -777,6 +759,7 @@
         }
       ],
       "aiSummary": "استجابة عاجلة من الهيئة الوطنية للمفقودين لبلاغ عن مقبرة جماعية في حي الشقيف بحلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "متابعة إجرائية لعمل الفرق المختصة في حي الشقيف وتوثيق عمليات التنقيب.",
       "aiShots": [
@@ -809,6 +792,7 @@
         }
       ],
       "aiSummary": "انطلاق دورة \"زاد المؤذّن\" في ديرحافر لتأهيل مؤذني مساجد المنطقة علمياً وصوتياً وسلوكياً بالتعاون مع مركز سبيل الرشاد.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تسليط الضوء على الجانب الروحي والتعليمي وجهود الارتقاء بأداء المساجد في ريف حلب الشرقي.",
       "aiShots": [
@@ -841,6 +825,7 @@
         }
       ],
       "aiSummary": "نادي أهلي حلب يثبت مشاركته ببطولة وصل وسط تساؤلات عن قدرة الأندية السورية على المنافسة.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تسليط الضوء على استعدادات نادي أهلي حلب وجاهزيته الفنية للبطولة الآسيوية.",
       "aiShots": [
@@ -873,6 +858,7 @@
         }
       ],
       "aiSummary": "تنفيذ حملة أمنية واسعة النطاق في مدينة حلب لملاحقة الفلول والعناصر الخارجة عن القانون.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تغطية الإجراءات الأمنية الرامية لفرض سيادة القانون واستتباب الأمن في أحياء حلب.",
       "aiShots": [
@@ -915,6 +901,7 @@
         }
       ],
       "aiSummary": "بدء أعمال انتشال رفات بشرية من مقبرة جماعية مكتشفة حديثًا في مدينة حلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تغطية ميدانية لإجراءات انتشال الرفات وسط اهتمام إنساني وحقوقي بالغ.",
       "aiShots": [
@@ -935,7 +922,7 @@
       "sourceName": "راديو الثورة - أخبار (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798218138,
       "url": "https://t.me/Radio_althawra_news/74624",
       "saved": false,
@@ -947,6 +934,7 @@
         }
       ],
       "aiSummary": "الهيئة الوطنية للمفقودين تنظم لقاءً جامعاً لنساء باحثات عن المفقودين في حلب وإدلب لتبادل التجارب الإنسانية.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تسليط الضوء على معاناة أهالي المفقودين والدعم النفسي المتبادل بين النساء.",
       "aiShots": [
@@ -967,7 +955,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798217568,
       "url": "https://t.me/HalabTodayTV/144409",
       "saved": false,
@@ -979,6 +967,7 @@
         }
       ],
       "aiSummary": "جلسة صلح عشائري كبرى في قرية الناصرية بريف حلب لطي الخلاف بين عائلتي ياسين والأحمد بحضور وجهاء ومسؤولين.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تغطية رسمية وميدانية لحدث السلم الأهلي وتكاتف الإدارة المحلية مع العشائر.",
       "aiShots": [
@@ -1011,6 +1000,7 @@
         }
       ],
       "aiSummary": "أزمة حادة في تأمين وقود التدفئة والمازوت بريف حلب تتسبب بطوابير طويلة أمام محطات الوقود.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "نقل معاناة الأهالي اليومية في ظل شح المازوت وصعوبة تدبر أمور الشتاء.",
       "aiShots": [
@@ -1043,6 +1033,7 @@
         }
       ],
       "aiSummary": "أجواء العيد تجمع المحافظات السورية حيث شهدت دمشق وحلب والحسكة قداديس واحتفالات بمناسبة عيد الميلاد.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إبراز روح التنوع والطقوس المشتركة للاحتفال بعيد الميلاد في المدن السورية ومنها حلب.",
       "aiShots": [
@@ -1075,6 +1066,7 @@
         }
       ],
       "aiSummary": "تحت قيادة المدرب أحمد هواش، انتفاضة القلعة الحمراء تقلب موازين أهلي حلب في ست مباريات حاسمة.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "قراءة تحليلية فنية للتغييرات التي أحدثها المدرب في صفوف أهلي حلب وروحه المعنوية.",
       "aiShots": [
@@ -1107,6 +1099,7 @@
         }
       ],
       "aiSummary": "نقص حاد بمادة المازوت في حلب يضاعف معاناة السكان ويعطل حركة النقل وخدمات التدفئة مع بداية الشتاء.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تصوير من مستوى العين لصفوف طويلة من محطات الوقود المعطلة، مع تركيز على وجوه المواطنين المنهكين.",
       "aiShots": [
@@ -1139,6 +1132,7 @@
         }
       ],
       "aiSummary": "صدارة الدوري السوري لكرة القدم تبقى مع الكرامة رغم المنافسة المحتدمة في رحلة الانتقال من حمص إلى حلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "متابعة صراع الصدارة الكروية وآراء الجماهير الرياضية في حلب وحمص حول مباريات الدوري.",
       "aiShots": [
@@ -1176,6 +1170,7 @@
         }
       ],
       "aiSummary": "نادي الكرامة يحقق فوزاً ثميناً على نادي الشرطة بنتيجة 2-1 في افتتاح الجولة الحادية عشرة من دوري المحترفين.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "زاوية رياضية حماسية تبرز تفاعل اللاعبين والفرحة بالهدف الحاسم على أرض الملعب.",
       "aiShots": [
@@ -1208,6 +1203,7 @@
         }
       ],
       "aiSummary": "اكتشاف مقبرة جماعية جديدة في حي الشقيف بمدينة حلب، وسط تحقيقات لكشف هوية الضحايا وتوثيق الانتهاكات.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير توثيقي ميداني يركز على عمل فرق البحث ورجال الوقف وأدلة مكان المقبرة بحي الشقيف دون لقطات صادمة.",
       "aiShots": [
@@ -1228,7 +1224,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798210075,
       "url": "https://t.me/guzelolalim/43518",
       "saved": false,
@@ -1240,6 +1236,7 @@
         }
       ],
       "aiSummary": "استعراض لأبرز مستجدات الاتصالات وتكنولوجيا الإنترنت في سوريا، متضمنة عروض سيريتل وجهود عودة الخدمات للمتضررين.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تركيز التقاط على شاشات الهواتف وأجهزة التوجيه مع لقطات تفاعلية توضح سرعة الاستخدام والخدمات.",
       "aiShots": [
@@ -1272,6 +1269,7 @@
         }
       ],
       "aiSummary": "نادي أهلي حلب يحقق فوزاً ثميناً على أهلي دمشق بهدف نظيف على أرضية ملعب الحمدانية بحلب.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير حماسي يبرز فرحة اللاعبين والجمهور الحبيّب في ملعب الحمدانية عقب تسجيل هدف الفوز.",
       "aiShots": [
@@ -1304,6 +1302,7 @@
         }
       ],
       "aiSummary": "دعوات عالمية من بابا الفاتيكان لإنهاء معاناة المدنيين في مناطق النزاع تزامنًا مع احتفالات عيد الميلاد.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تسليط الضوء على أمل الأهالي في ريف حلب بتحقيق السلام واستجابة العالم لدعوات حماية المدنيين.",
       "aiShots": [
@@ -1336,6 +1335,7 @@
         }
       ],
       "aiSummary": "استثمارات عقارية جديدة تنطلق في حلب بتمويل من الرياض، لتعزيز مشاريع الإعمار والتطوير العمراني.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تصوير اقتصادي هندسي يبرز النهضة العمرانية والمخططات الهندسية الحديثة في أحياء حلب.",
       "aiShots": [
@@ -1368,6 +1368,7 @@
         }
       ],
       "aiSummary": "نادي أهلي حلب يحقق فوزاً صعباً ضمن منافسات دوري برايم للمحترفين وسط تفاعل جماهيري واسع.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير رياضي حماسي يركز على فرحة اللاعبين وتشجيع الجماهير الحلبية من داخل الملعب.",
       "aiShots": [
@@ -1397,9 +1398,15 @@
           "id": "gn_5e15001759",
           "name": "winwin.com",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMUVtdkV0c1pKSWxfUXdXY2lfNGlqNnAxOW1XMTVFeFUxaFN6VWdqUFI0cHZnbUZHNHV4dDgyRzdWXzVBZ0NBaGJDSllsRDkxX2VHb1R1N1ctNFVYWk1jUkJpTVU1Q01MZ2ZsMF9yak9mYWRjLW5NUU5rdkVaWmZvT1E2SHdZQms1ZDZPUDFrdzA4RGtRalkybjRLMEh5LWlfdXNsbmxBemQyWUdKTXYtWlg1N2ZfR2Nfb1Q1eXpHM255SzIzcnk4WVdHdWtpQjNpS2NlbVEwaC1GWmV4eVpyZEp3ZUpIbFhBRDJvbVM4LTd3X25QWGhRMUxzYVE3VGFKX21rWjBhUDEwMlpqNVNxWkhKa0JkbTd4dkhzWVEtUmpCa0lzOWhHY1dJN2Jqd3NCSHc?oc=5"
+        },
+        {
+          "id": "gn_9ed11d29da",
+          "name": "winwin.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPZUM4SWhxNGVSSWhwMWpEMTRXcDFabHZkRWJNbW5oV1ZBbUJMVWpSNjFhamh4N0UyUmpJNFFTcTc1OTIxZmVxTlFWZWtPTFo0R3dHMlBVX0JBUWRxdkVjZXQ0OHU1T1lONzBwb0tiLW4tMXNiOUFyU3JUMmIzZm41eEdWUEw1YjQyV3J3VXZrUmYteVBLdzJKcmVWSHl0Y3JKTC1qLU9weUJ4ZHUyZmRoaGstTG0zS2hHQzlZdjE5RnlmS21mM3RiMjVnNlRmMWhUVDhaTTFOWUJhN2IxZkxXdG1HRW9TWnhUY2NxWXJabGdHbzQzd2lycTFUSTkycVd5VlBwYzFCMjJ0ekRHZFVwcVdwQ2VKMVNCYTJUWkE4OE81RG5oYjFFbkRWbzNDZUIyLW9lN091YWM5SVd5OTNuc1E2bFJObC1rWWRDam0wdjdYOFptWUVuTzVuTVY5QWdTYkNaMHZXdmZ3eC05R0huekkzRQ?oc=5"
         }
       ],
       "aiSummary": "متابعة حية ومباشرة لمباراة نادي أهلي حلب ضد المجد ضمن منافسات الدوري مع تفاصيل الأهداف والتشكيلة.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "نقل أجواء الحماس الكروي من قلب المقاهي الشعبية والمدرجات الحلبية.",
       "aiShots": [
@@ -1420,7 +1427,7 @@
       "sourceName": "قناة ومنصة المشهد - أخبار العالم اليوم",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798203045,
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SX3prSno0dnAySk4tY2xzRE9NTkYxc0FyZkJyWEVVVkNKZnZlcmFGMlBLdGtZN1VVM0hUZDd5TmRMZHdaaXQyZ1pYRl8xUnlWWVR4SzZ0b3gydmctREE4ODJB?oc=5",
       "saved": false,
@@ -1432,6 +1439,7 @@
         }
       ],
       "aiSummary": "جريمة مروعة تهز حلب بعد أن أقدم شخص على إنهاء حياة صديقه، والأجهزة الأمنية تباشر التحقيقات.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير هادئ ومحايد يركز على الجهود الأمنية وحالة الصدمة المجتمعية دون تزييف أو إثارة مبالغة.",
       "aiShots": [
@@ -1452,7 +1460,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 8 ساعات",
+      "timestampLabel": "منذ 9 ساعات",
       "createdAt": 1798202889,
       "url": "https://t.me/HalabTodayTV/144400",
       "saved": false,
@@ -1464,6 +1472,7 @@
         }
       ],
       "aiSummary": "مالية حلب تعلن تمديد ساعات العمل في قسمي الخزينة والمتابعة حتى 6 مساءً لتسهيل تسوية الالتزامات المالية للمواطنين قبل ختام العام الحالي.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تسليط الضوء على تبسيط الإجراءات الخدمية وتخفيف الازدحام عن المراجعين في الساعات الإضافية قبل إغلاق الحسابات السنوية.",
       "aiShots": [
@@ -1501,6 +1510,7 @@
         }
       ],
       "aiSummary": "صافرة انطلاق القمة الكروية بين أهلي حلب وأهلي دمشق ضمن الجولة الحادية عشرة من الدوري السوري الممتاز.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تغطية حية وميدانية تبدأ من دخول الفريقين ملعب الحمدانية وحتى صافرة البداية.",
       "aiShots": [
@@ -1521,7 +1531,7 @@
       "sourceName": "شفق نيوز",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 9 ساعات",
+      "timestampLabel": "منذ 10 ساعات",
       "createdAt": 1798200029,
       "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNOHFQX0xnaHFkSUtEMFhxVUQwTzBUTDZ4cnZWZjdNVmZaek1Eb0JwbURfUFNxOHJ3Y3FaQUN2ZGlycjRsdEpyOGVsLWpmSmM4MFJuNFZnc0prbmg0S244TzF5TU8xeVhXZzBKNlMwYVhRZ1QyUGNmM1JuS0NEWlhMVVNWb2FENGNRMVIzUmRLZmRKY0VTZ01KOGVRTE9HdFhpTmd5VkJVaUZqbk5pOXZ1OUQ3dkpzUzJfbi05TlVLNWsyVXg3a2VJazVjNUpJdFU3Ri0weVdhNUtNVFktdnh4QllvbzlFZ3N5Z1VwVzJJNU92Y2Nxa2NVcVJiWkw4VW1lOXphYXJvNDAwaWdNMkY5WjFsSkdFclVRbTMybzdDNGRMU1BkSzRWaTNRdUJlXzllbXNGT1Q4cG1tbkFhZ1BhY3VweEdrY2wyVEVrMExFdFNYd3VVclFxMS1RTFFENkNfa1lmVklmYTJyaXFqN1dybmtiZWZzdzN0aUxlQWxRbXFueHJPQ3NleDJFckl3ZWVNcGpDSHRsaUg4RGhOUkN6TmtxOEhVZHBhMU50bHFnSXdrNXdxRHdEOGZrMWVaMW9odG5JaDM1NjZwQXZRNjhsTEdNNURKNjd3NV9sN3k5MW1GUnYwcExZNlRYWWdtTUg4NW1aWEtCY1llUmM1NFhuNVpB?oc=5",
       "saved": false,
@@ -1533,6 +1543,7 @@
         }
       ],
       "aiSummary": "مهلة ثلاثة أيام للتخلي عن التعامل بالليرة التركية في الأسواق تثير جدلاً واسعاً بين التجار والمواطنين.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تصوير اجتماعي اقتصادي ينقل نبض الشارع وحركة البيع والشراء وتبادل العملات.",
       "aiShots": [
@@ -1553,7 +1564,7 @@
       "sourceName": "صحيفة الثورة السورية",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 9 ساعات",
+      "timestampLabel": "منذ 10 ساعات",
       "createdAt": 1798199337,
       "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQazhpU1VScGM0UVR6SWNkVUR0eG1DQ043X3dqV084S2JSQ0lqdzlFYk5IVWVvNW4tQkJrS3IzTzBiZ3cwbDVHZjEyMkJBaFJmdGN5cmZ1VmhqUVBaWGY5Q3BObXBwQm1Od1ZXMWEzLTFmUkNsX291ZmhUeVJDelBuczdoUHVTV2laeXNoQ0k3OE1saHF6Y19WcjBEWXdOT0dpcjNaREhPV3pLM2x5TlkwOWJyUzJBWlk0a2gxMVlSeE1XTkFBOEhvcnhVeEVMNnBUNlJlSWpDaHBGbkh6NFdaMDUyVV9Udjc4Q3ZRQ1g5aUYybnRmUW0zT3RKdEdZLWlHVk40cjcxM2lOYkFBbUxaN2ZlcW5hbjJzaXNRNUttcVJvdkVTZXl1emN5cjhwcUNlSWVSZk83T3duRkViRnAtNUtla2lmZmM?oc=5",
       "saved": false,
@@ -1565,6 +1576,7 @@
         }
       ],
       "aiSummary": "بلاغ كاذب يورط شاباً وصديقه في سرقة مصاغ والدته بحلب، والشرطة تكشف ملابسات القضية بسرعة.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير بوليسي توثيقي يبرز كفاءة الأجهزة الأمنية في كشف خبايا الجرائم وتحقيق العدالة.",
       "aiShots": [
@@ -1597,6 +1609,7 @@
         }
       ],
       "aiSummary": "أهالٍ في حلب يمتنعون عن إرسال أطفالهم إلى المدارس بسبب النقص الحاد في وسائل التدفئة مع بداية موجة البرد.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إنساني معترك يبرز معاناة الأطفال والأهالي أمام غياب التدفئة المدرسية، عبر تصوير قاعات درس فارغة ولقاءات مع الآباء.",
       "aiShots": [
@@ -1634,6 +1647,7 @@
         }
       ],
       "aiSummary": "متابعة جماهيرية واسعة للبث المباشر لمواجهة أهلي حلب والأهلي في الدوري السوري الممتاز لكرة القدم.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير تفاعلي ينقل أجواء المقاهي الحلبية وهي تشجع الفريق بحماس كبير خلال البث المباشر.",
       "aiShots": [
@@ -1654,7 +1668,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 10 ساعات",
+      "timestampLabel": "منذ 11 ساعات",
       "createdAt": 1798196556,
       "url": "https://t.me/RadioAlthawra/33388",
       "saved": false,
@@ -1666,6 +1680,7 @@
         }
       ],
       "aiSummary": "مسيرة قرن من حفظ الذاكرة الثقافية والمعرفية في دار الكتب الوطنية بحلب، والتي تحولت من غرفتين في خان الجمرك إلى صرح يضم أكثر من 100 ألف كتاب.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تسليط الضوء على رحلة الصمود الثقافي وتطور دار الكتب الوطنية عبر توثيق أرفف الكتب النادرة وشهادات القائمين عليها.",
       "aiShots": [
@@ -1686,7 +1701,7 @@
       "sourceName": "YSscores",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 10 ساعات",
+      "timestampLabel": "منذ 11 ساعات",
       "createdAt": 1798196130,
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWi1hT3o5WVVveWpFZ29nZy1TNW9hWVZyU3FxM3VyYmFiMGNRcXFBMGVCSDlMSVdsMzIxclM5djdwdlBxOFoyWlFoTnBmbk44cWVXZm1rRzZmdEEwLW5pMHBYQXlIRGhjY21sTXpRTkZkdWJvN0p5SUlQRUktR0FTUnZuN2hxczF3ek83TlhrZ1c?oc=5",
       "saved": false,
@@ -1698,6 +1713,7 @@
         }
       ],
       "aiSummary": "الكشف عن التشكيلة الرسمية لفريق أهلي حلب استعداداً للمواجهة المرتقبة في الدوري السوري الممتاز.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير رياضي تحليلي يركز على استعدادات الفريق وجاهزية اللاعبين قبيل انطلاق صافرة البداية.",
       "aiShots": [
@@ -1718,7 +1734,7 @@
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 10 ساعات",
+      "timestampLabel": "منذ 11 ساعات",
       "createdAt": 1798195768,
       "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxPZk1yR21yQkU0NTdRczJvVUJNMUU2M2xtR2dPM2dMYzhBRUhjVFBDaDFYcHlpZUVkSTZWdDNGVFY2VXFyYTRaV1pvVGZkdjFPSE5QRExuWjM5U0Zub3BSM0VWX1FjdHFMZ0loRC1aekxKTElkMTJtbEZGWjFjTndHMk5yQUYwZGxmZTlwZFhhbnJ4dGtfMjZjQU9tdmkyeVAzajQ3N0dHOUcxc1JCR0NraWpMcGxMQ0hSbGZ3Z3lsOUVGVDR1dFJhOHlEcW1lcVZrMWtvLUt4TlNjOEdLS1Z1azJQdFFDekN1UmZ2OEpNTHRORUpadDBWQjU3MGJUNDF1c2cyNEVzeWU4c2NPQVowM1BqYWpVcExnQVZpMkMzTE16cDdZZE44YnRkcEZKeExXb2dhMWdyTWl1c0RtUDlUMENEeVpkZ0Zpc3Q5V2gwYlRNb3EtNDBMaE9NWHBka2Z2UTdzOEFCRkhTOF9ackNaLVJPX2tRNkI3UVBDMnQwZmMxMFcyUXY5QXFuV3NVd190dlJZdHd1UEs1SnFaN1HSAaMDQVVfeXFMTVF4WW5Wcm5uaVV5M1dQWlRpaVlFcHdWYVZRd3JPdm8xc1p5Y3hnVXVZdV80NzJjekRZLUFVQmZhZ1FqOTNiZzJKNF9RZXo5SHI0amk0M01xRGtha1VBc2VuQm94cWFrOHhGSnhXM1NJek1UQlVXTjN3ZVIzcklWMFFHWEphYTlMQnNsdV9NU3VSa1VVOU4yLTRITHA1UjZPN3B6VkhLd1oxaFZJNU1COUZuMXJ6SmtHT2tKbFFxWjlmQ2xvc3JjYTBoQ19SLWhRTTRRa3lJYWJ0UEt3SDBlUU0tQUxYMEZtQjh0Z0I3MUFSa3pjUnM1Y091Nkk1cFFzR1dvUGtOTWpBelZjQW5HeXNZY0FmVVZETzI1VGdrZUVtNk00X2ZGc2VqVHoxbmt4SmZyNGxYckl4eUdZWXFqVzhYc2E0U2VYQ2lESkNhUWdUOXBQR2FTcThNYzdyYVlNSUQ0R1lEODRsUzBRRTdZbVlkdFk5Zjd0R1Q0VjBvZzBwb1lScUFlalhaeExzV3VNSHFpTDZvU2gtbWExTXFJWG5SRnc?oc=5",
       "saved": false,
@@ -1730,6 +1746,7 @@
         }
       ],
       "aiSummary": "دوريات حماية البيئة تضبط مخالفة صيد أسماك غير قانونية في نهر الفرات بريف حلب لحماية الثروة السمكية.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تصوير بيئي ميداني يوثق جهود الرقابة على ضفاف نهر الفرات وحماية الحياة المائية.",
       "aiShots": [
@@ -1762,6 +1779,7 @@
         }
       ],
       "aiSummary": "حلب تحتفل بعيد الميلاد المجيد وسط أجواء احتفالية وفعاليات شعبية مميزة تعكس التآخي والبهجة في شوارع المدينة وأحيائها.",
+      "aiCaption": "",
       "aiFormat": "aesthetic_reel",
       "aiAngle": "التقاط ألوان البهجة والزينة المضاءة وتفاعل العائلات والأطفال مع الفعاليات في شوارع حلب لإبراز الوجه الحضاري والإنساني للمدينة.",
       "aiShots": [
@@ -1782,7 +1800,7 @@
       "sourceName": "المرصد السوري لحقوق الإنسان",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 13 ساعات",
+      "timestampLabel": "منذ 14 ساعات",
       "createdAt": 1798185578,
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZnNJZ0FXcG5EbDBwTUZGbkY4NHkwWjM0MGREb0tGNXFGa2VPNEtNeEtkYlFoRENvYkZNYmFSSmxVZG0tdm5GNENneTg0MEVBM3RiTF96cGlnQlpScWxpRnJYSFRSbERJcExYTHlLTnFCZVI2Uk5zMHliLXhKWnNZdDlHZjk4M3N3V281eTkzbjNIZFdUMVZIN3gwZDd4VEtQRm1VNVkydE5OQ0E3eXl1blNlRXFDUDZic0dNeFNXV0ZzRWZlU3ZMWkdGWXVxcUF2eG1jaFUxRzdlUVNwRHRIdzV6aEdxYUJrcllPWHluV1pUNEQ3OUxfRDhWWXZ5RS1mLVlRYUlENGtuRktZczRFNmZ5aW5HSGJXVG5DbnFvLS1lX3lPOUtPbHpzQnM2cXJwYUtIcW9TSVJhU293RWhSdUFKdw?oc=5",
       "saved": false,
@@ -1794,6 +1812,7 @@
         }
       ],
       "aiSummary": "مقتل سيدة برصاصة طائشة خرجت عن طريق الخطأ في حادث مؤلم يبرز خطر انتشار السلاح في ريف منبج.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "التركيز على مأساة الأخطاء السلاحية وتوعية الأهالي بمخاطر إطلاق الرصاص العشوائي.",
       "aiShots": [
@@ -1826,6 +1845,7 @@
         }
       ],
       "aiSummary": "مناشدات عاجلة للعثور على الشاب السوري عيسى العلي المفقود من قرية تل حدية بريف حلب منذ أيام.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تصوير إنساني مؤثر يعكس مشاعر عائلة المفقود ويدعو المجتمع للمساعدة في البحث.",
       "aiShots": [
@@ -1846,7 +1866,7 @@
       "sourceName": "ANHA",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 15 ساعات",
+      "timestampLabel": "منذ 16 ساعات",
       "createdAt": 1798177891,
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBPbWVWOWRyTTY4NkczTkpEU2tYMGM3aVhQRlU5eVhvdHhrRDF5aTAxdmpJWXN1VDVSVTdsRW55SVZjT1lIZlE?oc=5",
       "saved": false,
@@ -1858,6 +1878,7 @@
         }
       ],
       "aiSummary": "عائلات مهجري عفرين تنظم وقفة تطالب فيها بالإفراج عن المعتقلات وتكشف عن انتهاكات في سجن الراعي.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "نقل صرخة الأمهات والعائلات للمطالبة بحقوق المعتقلات وكشف ملابسات سجن الراعي بريف الباب.",
       "aiShots": [
@@ -1890,44 +1911,13 @@
         }
       ],
       "aiSummary": "ألقت قوى الأمن الداخلي بحلب القبض على شاب ادعى كذباً سرقة منزل والدته، ليتبين تورطه بالسرقة مع صديقه.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تصوير تقرير أمني بلقطات متوسطة لمركز الشرطة مع التركيز على محاضر الضبط ودلائل التحقيق الجنائي.",
       "aiShots": [
         "لقطة واسعة لواجهة مركز الشرطة الداخلي في مدينة حلب",
         "لقطة متوسطة لمستندات الضبط والتحقيقات الرسمية على المكتب",
         "لقطة مقربة للمقبوض عليه من الخلف أثناء تدوين اعترافاته"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "gn_5fe73a8dbd",
-      "title": "مقتل عنصر وإصابة آخر في عمليتين أمنيتين بحلب",
-      "summary": "خبر مرصود عبر منصة تأكد (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "منصة تأكد",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
-      "createdAt": 1798149240,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTy1Tb2I1OUxfM3E1M3dJTk9OUkQxTzhNeFpqclBNVE1iUUxWOGJjQjllODVRZldMODVHS180Tlcyd2d6bjZyZVRpZ19XcVBCcmc2cjFVY05UUzliNWZDRUNwbkFXcE04d29uUnBuVzdmZDZRdHlKVF9WeTJqNkM5VzlHdi1NdEJtTEpGNHZNcnJIWjJLN0lKelJ4Yw?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_5fe73a8dbd",
-          "name": "منصة تأكد",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTy1Tb2I1OUxfM3E1M3dJTk9OUkQxTzhNeFpqclBNVE1iUUxWOGJjQjllODVRZldMODVHS180Tlcyd2d6bjZyZVRpZ19XcVBCcmc2cjFVY05UUzliNWZDRUNwbkFXcE04d29uUnBuVzdmZDZRdHlKVF9WeTJqNkM5VzlHdi1NdEJtTEpGNHZNcnJIWjJLN0lKelJ4Yw?oc=5"
-        }
-      ],
-      "aiSummary": "مقتل عنصر وإصابة آخر في عمليتين أمنيتين متفرقتين شهدتهما مناطق في حلب وريفها.",
-      "aiFormat": "news_report",
-      "aiAngle": "تصوير إخباري مهني يغطي التطورات الأمنية دون تهويل، مع التركيز على البيان الرسمي.",
-      "aiShots": [
-        "لقطة واسعة لأحد الشوارع الرئيسية في حلب وقت النهار",
-        "لقطة متوسطة لحاجز أمني يقوم بمهامه الاعتيادية",
-        "لقطة مقربة للافتة إرشادية تدل على المنطقة"
       ],
       "aiAnalyzed": true,
       "aiModel": "gemini-3.5-flash-lite"
@@ -1954,6 +1944,7 @@
         }
       ],
       "aiSummary": "منظومة طبية متكاملة داخل مراكز الاحتجاز في حلب لتقديم الرعاية الصحية والعلاج للموقوفين على مدار الساعة.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تسليط الضوء على الجانب الإنساني والخدمي الطبي داخل مراكز التوقيف في حلب.",
       "aiShots": [
@@ -1986,6 +1977,7 @@
         }
       ],
       "aiSummary": "زيارة تضامنية لمسؤول منطقة منبج لرئيس مجلس بلدة الخفسة إثر إصابته بانفجار لغم أثناء عمله بأرضه.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إنساني يبرز مخاطر مخلفات الحرب على المدنيين والمزارع.",
       "aiShots": [
@@ -2018,6 +2010,7 @@
         }
       ],
       "aiSummary": "استمرار أعمال تأهيل وتعبيد طريق جزراتي – أم الكراميل بطول 6 كم في ريف حلب الجنوبي ضمن المرحلة الثانية لتحسين الخدمات.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "خدمي توثيقي يبرز حجم الآليات العاملة في المشروع وأثره الإيجابي المباشر على تنقلات الأهالي والمزارع.",
       "aiShots": [
@@ -2050,6 +2043,7 @@
         }
       ],
       "aiSummary": "إقامة قداس عيد الميلاد المجيد في كنائس مدينة حلب وسط حضور غفير من الأهالي للمشاركة في الصلوات والطقوس الدينية طلباً للسلام.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "التركيز على البعد الإيماني والإنساني لصلوات الأهالي وخشوعهم وشموع الدعاء داخل الكنائس التاريخية في حلب.",
       "aiShots": [
@@ -2082,6 +2076,7 @@
         }
       ],
       "aiSummary": "معهد البيان في ناحية أبو قلقل بريف منبج يكرّم 110 من حفظة القرآن الكريم تقديراً لجهودهم وتشجيعاً لمسيرتهم.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إبراز مشاعر الفخر في عيون الأطفال واليافعين وذويهم أثناء صعودهم لتسلم شهادات التكريم.",
       "aiShots": [
@@ -2114,6 +2109,7 @@
         }
       ],
       "aiSummary": "تواصل حملة «سوريا تنمو بأبنائها» في منبج لتقديم فحوصات التغذية واللقاحات مجاناً للأطفال والأمهات.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إبراز البعد الإنساني وفرحة الأمهات بتوفير الرعاية الصحية واللقاحات المجانية لأطفالهن.",
       "aiShots": [
@@ -2146,6 +2142,7 @@
         }
       ],
       "aiSummary": "تحذيرات حكومية لمزارعي سرير نهر الفرات بضرورة أخذ الاحتياطات وإخلاء الأراضي المنخفضة لاحتمال ارتفاع منسوب المياه.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تسليط الضوء على حجم الاستعدادات والتحذيرات الموجهة للمزارعين لحماية محاصيلهم وممتلكاتهم قرب النهر.",
       "aiShots": [
@@ -2178,6 +2175,7 @@
         }
       ],
       "aiSummary": "توزيع كفالات على 130 عائلة من أسر الأيتام في جرابلس بتعاون بين الشؤون الاجتماعية وجمعية البنيان.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "تركيز الكاميرا على الابتسامات ودعم العائلات المستفيدة لتعزيز روح التكافل الاجتماعي.",
       "aiShots": [
@@ -2210,6 +2208,7 @@
         }
       ],
       "aiSummary": "بدء تركيب مطب شوكي في شارع السندس بمنبج للحد من السير عكس الاتجاه وتنظيم حركة المرور.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إظهار الآليات والأعمال الميدانية لمجلس المدينة في تعزيز السلامة المرورية.",
       "aiShots": [
@@ -2242,6 +2241,7 @@
         }
       ],
       "aiSummary": "قيادة الأمن الداخلي بحلب تعلن عن تنفيذ تفجير محكم للذخائر غير المنفجرة قرب طريق الكاستيلو.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تحذير ميداني وتوثيق لجهوزية وحدات الهندسة في تفجير مخلفات الحرب بأمان.",
       "aiShots": [
@@ -2274,6 +2274,7 @@
         }
       ],
       "aiSummary": "اجتماع لمتابعة أعمال إعادة تأهيل الجسور المدمرة على القناة الرئيسية لمشروع «مسكنة غرب» بديرحافر ومنبج.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "التركيز على جهود الإعمار وإعادة البنية التحتية والمشاريع الحيوية للريف الحلبي.",
       "aiShots": [
@@ -2306,6 +2307,7 @@
         }
       ],
       "aiSummary": "إدارة المعهد التقاني الصحي في جرابلس تجري جولة تفقدية استعداداً لاستقبال الطلاب في الأيام المقبلة.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إبراز جهوزية المرافق التعليمية والصحية الجديدة لاستقبال جيل الشباب الدراسين.",
       "aiShots": [
@@ -2343,6 +2345,7 @@
         }
       ],
       "aiSummary": "بدء مرحلة تركيب سقف صالة الحمدانية لكرة السلة في حلب ضمن مشروع تأهيل المنشآت الرياضية الكبرى.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "عزيمة ورشات البناء وعودة النبض لأكبر صرح رياضي مغلق في سوريا.",
       "aiShots": [
@@ -2375,6 +2378,7 @@
         }
       ],
       "aiSummary": "إدارة منطقة منبج تجري جولة ميدانية للاطلاع على سير امتحانات تعليم الكبار لبرنامج التمكين.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "تسليط الضوء على إصرار الكبار على التعلم ومتابعة امتحاناتهم رغم كل التحديات.",
       "aiShots": [
@@ -2407,6 +2411,7 @@
         }
       ],
       "aiSummary": "المركز الصحي في ديرحافر يقدم خدمات المعاينة والتغذية للأمهات والأطفال ضمن حملة تستمر لعشرة أيام.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "نقل الأجواء الإنسانية والخدمية ورعاية الأطفال للوقاية من سوء التغذية.",
       "aiShots": [
@@ -2439,6 +2444,7 @@
         }
       ],
       "aiSummary": "مكافحة المخدرات بحلب تتلف كميات ضخمة من الحبوب المخدرة والمؤثرات العقلية بإشراف القضاء العسكري.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "إجراءات حماية المجتمع والشباب من آفة المخدرات عبر إتلاف الضبطيات ميدانياً.",
       "aiShots": [
@@ -2471,6 +2477,7 @@
         }
       ],
       "aiSummary": "مجمع جرابلس التربوي يعقد اجتماعاً لمناقشة التحديات التعليمية وبحث سبل تطوير المدارس.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "التركيز على الجهود المبذولة لترسيخ العملية التعليمية ومعالجة عقبات المدارس.",
       "aiShots": [
@@ -2503,6 +2510,7 @@
         }
       ],
       "aiSummary": "توزيع مساعدات إنسانية بالتعاون مع الهلال الأحمر التركي على 44 عائلة مقيمة في سكن شفق شام للأيتام بجرابلس.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إبراز التضامن الإنساني وإدخال البهجة والسرور إلى قلوب عائلات الأيتام.",
       "aiShots": [
@@ -2535,6 +2543,7 @@
         }
       ],
       "aiSummary": "مجلس مدينة جرابلس يواصل تأهيل الطرق الترابية لتسهيل حركة الأهالي والحد من صعوبات المرور في فصل الشتاء.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "متابعة الآليات والعمال وهم يسوون الطرق الترابية لمنع تشكل الوحول وتسهيل عبور المشاة والسيارات.",
       "aiShots": [
@@ -2567,6 +2576,7 @@
         }
       ],
       "aiSummary": "مسؤول منطقة الباب يستقبل وفداً من عائلة الشهابي لبحث قضايا الأهالي وتذليل الصعوبات الخدمية والاجتماعية.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "رصد التفاعل المباشر والحوار المجتمعي بين مسؤولي إدارة المنطقة ووجهاء العائلات.",
       "aiShots": [
@@ -2599,6 +2609,7 @@
         }
       ],
       "aiSummary": "إدارة منطقة الباب تطلق استبياناً شعبياً لتحديد أولويات الأهالي واحتياجاتهم الخدمية والتنموية الأكثر إلحاحاً.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تسليط الضوء على تفاعل المواطنين في شوارع الباب مع استطلاعات الرأي والحديث عن أولوياتهم الخدمية.",
       "aiShots": [
@@ -2631,6 +2642,7 @@
         }
       ],
       "aiSummary": "الخدمات الفنية بحلب تدعم عبّارة وادي الشحّار بقرية رمانة في منبج لدرء أخطار السيول وتأمين حركة المرور.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "توثيق حجم مجرى السيل والجهود الهندسية الطارئة لتقوية دعائم العبّارة وحماية القرى المجاورة.",
       "aiShots": [
@@ -2663,6 +2675,7 @@
         }
       ],
       "aiSummary": "مسؤول منطقة دير حافر يلتقي أهالي القرى المجاورة لجسر زعرايا لتوضيح أسباب تأخر ترميمه وبحث الحلول.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "مواجهة المشكلة بشفافية عبر نقل مطالب الأهالي الملحة بشأن شريانهم الحيوي وردود الإدارة.",
       "aiShots": [
@@ -2695,6 +2708,7 @@
         }
       ],
       "aiSummary": "دوريات حماية المستهلك ترصد التزاماً إيجابياً من تجار مدينة الباب بقرار حصر التسعير بالليرة السورية.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "جولة ميدانية داخل أسواق الباب لرصد وضع بطاقات الأسعار بالعملة السورية وانطباع الباعة والزبائن.",
       "aiShots": [
@@ -2727,6 +2741,7 @@
         }
       ],
       "aiSummary": "بدء امتحانات التنمية الثقافية وتعليم الكبار في منبج لتمكين الطلاب وتأهيلهم للتقدم للشهادة الإعدادية.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "إبراز إصرار الدارسين الكبار وأصحاب الفرص الثانية على كسر حاجز الأمية وتحقيق طموحهم التعليمي.",
       "aiShots": [
@@ -2759,6 +2774,7 @@
         }
       ],
       "aiSummary": "تطمينات رسمية في الباب: حصر التعامل بالليرة السورية للتسعير المحلي دون التأثير على حركة السوق والسلع.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إظهار وفرة السلع وتوفر البضائع في أسواق الباب لطمأنة المواطنين وتبديد المخاوف المعيشية.",
       "aiShots": [
@@ -2791,6 +2807,7 @@
         }
       ],
       "aiSummary": "مسؤول منطقة الباب يبحث متطلبات الأهالي وحلول المشكلات الخدمية في لقاءين مع وجهاء الشهابي وعشيرة الجيسات.",
+      "aiCaption": "",
       "aiFormat": "aesthetic_photos",
       "aiAngle": "توثيق الطابع العشائري والمجتمعي العريق للقاءات الحوارية في مضافات ومكاتب إدارة الباب.",
       "aiShots": [
@@ -2823,6 +2840,7 @@
         }
       ],
       "aiSummary": "ورشات الكهرباء في دير حافر تسابق الزمن لإصلاح عطل مفاجئ في المخرج الرئيسي وإعادة التيار إلى المدينة.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "مواكبة فرق الطوارئ في الميدان وسط جهود إصلاح الكابلات والمحولات تحت ضغط الوقت.",
       "aiShots": [
@@ -2855,6 +2873,7 @@
         }
       ],
       "aiSummary": "تأكيدات في الباب: تنظيم التعامل بالليرة السورية إجراء تنظيمي اقتصادي ولا يحمل أي طابع أمني تضييقي.",
+      "aiCaption": "",
       "aiFormat": "news_report",
       "aiAngle": "رصد الحركة الطبيعية والآمنة للتعاملات المالية والتجارية دون أي مظاهر قلق أو تشديد غير مبرر.",
       "aiShots": [
@@ -2887,6 +2906,7 @@
         }
       ],
       "aiSummary": "إدارة منبج والمجمع التربوي يوزعان 282 حقيبة مدرسية على الأطفال الأيتام دعماً لمسيرتهم التعليمية.",
+      "aiCaption": "",
       "aiFormat": "human_report",
       "aiAngle": "التقاط فرحة وبراءة الأطفال الأيتام أثناء استلامهم الحقائب المدرسية واحتضانها داخل صفوفهم.",
       "aiShots": [
@@ -2919,6 +2939,7 @@
         }
       ],
       "aiSummary": "جولة ميدانية لمسؤول منطقة منبج للاطلاع على موقع الأرض الجديدة المخصصة لمقبرة المدينة على طريق جرابلس.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "تسليط الضوء على المبادرة المجتمعية وجهود تأمين الخدمات الأساسية للأهالي في منبج.",
       "aiShots": [
@@ -2951,6 +2972,7 @@
         }
       ],
       "aiSummary": "نسبة إنجاز تصل لـ 90% في أعمال تأهيل جسر أبو حنايا الرابط بين الخفسة والمعمورة بمنطقة منبج.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إبراز حجم التطور في البنية التحتية وأثر إنجاز الجسر على ربط القرى وتسهيل حركة النقل.",
       "aiShots": [
@@ -2983,6 +3005,7 @@
         }
       ],
       "aiSummary": "جولة ميدانية للضابطة المشتركة في دير حافر للاستجابة لشكاوى الأراضي واتخاذ الإجراءات القانونية.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إظهار دور الرقابة القانونية والمؤسساتية في الاستجابة السريعة لمطالب وشكاوى المواطنين.",
       "aiShots": [
@@ -3015,6 +3038,7 @@
         }
       ],
       "aiSummary": "انتهاء أعمال تزفيت الشارع المؤدي لساحة الاتصالات في مدينة الباب بعد تحديث البنية التحتية.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "التركيز على تحسن حركة المرور والخدمات العامة في شوارع مدينة الباب الحيوية.",
       "aiShots": [
@@ -3047,6 +3071,7 @@
         }
       ],
       "aiSummary": "مشروعان جديدان لتوسعة شبكة الألياف الضوئية وتعزيز استقرار خدمة الإنترنت في مدينة الباب.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إبراز الجانب التقني والخدمي وأثره في تطوير قطاع الاتصالات الرقمية وتسهيل حياة السكان.",
       "aiShots": [
@@ -3079,6 +3104,7 @@
         }
       ],
       "aiSummary": "جولات دقيقة لدوريات حماية المستهلك على الأفران والأسواق بمدينة الباب لضمان سلامة وجودة الخبز.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "التركيز على الرقابة التموينية وحماية الأمن الغذائي للمواطنين في الأسواق اليومية.",
       "aiShots": [
@@ -3111,6 +3137,7 @@
         }
       ],
       "aiSummary": "صيانة المقاطع المتضررة على طريق الراعي في مدينة الباب باستخدام بلاط الإنترلوك لتسهيل المرور.",
+      "aiCaption": "",
       "aiFormat": "service_report",
       "aiAngle": "إبراز الحلول الهندسية السريعة والعملية لصيانة الطرق وتحسين واقع السير.",
       "aiShots": [
