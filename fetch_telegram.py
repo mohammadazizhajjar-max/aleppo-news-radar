@@ -291,9 +291,12 @@ def deduplicate_and_merge(items: list) -> list:
             if overlap >= 0.65:
                 duplicate = existing
                 break
+        src = {"id": item.get("id"), "name": item.get("sourceName", ""), "url": item.get("url", "")}
         if duplicate:
-            duplicate["sourcesCount"] += 1
+            duplicate["sources"].append(src)
+            duplicate["sourcesCount"] = len({s["name"] for s in duplicate["sources"]})
         else:
+            item["sources"] = [src]
             merged.append(item)
     return merged
 
@@ -551,6 +554,7 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
 
     # إرسال كل الأخبار الجديدة المرصودة لحلب والريف الشرقي بدون تصفية وبدون تكرار
     new_items = [it for it in items if it.get("id") and it["id"] not in notified_set
+                 and not any(s["id"] in notified_set for s in it.get("sources", []))
                  and time.time() - it.get("createdAt", 0) <= 86400]
     new_items.sort(key=lambda x: x.get("createdAt", 0), reverse=True)
     to_send = new_items[:max_alerts]
@@ -589,6 +593,15 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
         if url.startswith("http"):
             lines.append(f"🔗 <a href=\"{_tg_escape(url)}\">فتح المنشور الأصلي</a>")
 
+        sources = it.get("sources", [])
+        if len(sources) > 1:
+            rows = []
+            for s in sources[:8]:
+                name = _tg_escape(s.get("name", ""))
+                link = str(s.get("url", ""))
+                rows.append(f'• <a href="{_tg_escape(link)}">{name}</a>' if link.startswith("http") else f"• {name}")
+            lines.append(f"<blockquote expandable><b>المصادر ({len(sources)}) — اضغط للعرض</b>\n\n\n" + "\n".join(rows) + "</blockquote>")
+
         msg_text = "\n".join(lines)
         try:
             resp = requests.post(
@@ -604,6 +617,7 @@ def send_telegram_alerts(items: list, prev_notified_ids: list) -> list:
             if resp.status_code == 200:
                 sent_count += 1
                 notified_set.add(it["id"])
+                notified_set.update(s["id"] for s in it.get("sources", []))
             else:
                 print(f"[BOT] Telegram API HTTP {resp.status_code}: {resp.text[:160]}")
         except Exception as exc:

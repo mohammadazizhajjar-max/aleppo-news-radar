@@ -1900,9 +1900,10 @@
               <div class="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
                 <span class="font-medium text-slate-700 dark:text-slate-300">${escapeHtml(item.sourceName)}</span>
                 <span>•</span>
-                <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 font-medium">
-                  ${escapeHtml(item.sourcesCount)} مصادر
-                </span>
+                <details class="inline-block">
+                  <summary class="cursor-pointer px-3 py-2 rounded bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 font-medium">المصادر (${escapeHtml(item.sourcesCount)})</summary>
+                  <div class="mt-1 flex flex-col gap-1">${(item.sources || []).map((s) => /^https?:/.test(s.url || '') ? `<a class="underline py-1" target="_blank" rel="noopener" href="${escapeHtml(s.url)}">${escapeHtml(s.name)}</a>` : `<span class="py-1">${escapeHtml(s.name)}</span>`).join('')}</div>
+                </details>
               </div>
 
               <div class="flex items-center gap-1.5 flex-wrap">
@@ -2845,6 +2846,7 @@
             aiShots: Array.isArray(row.aiShots) ? row.aiShots.map(String) : [],
             aiAnalyzed: Boolean(row.aiAnalyzed),
             aiModel: typeof row.aiModel === 'string' ? row.aiModel.trim() : '',
+            sources: Array.isArray(row.sources) ? row.sources : [{ name: row.sourceName || '', url: row.url || '' }],
             saved: Boolean(row.saved)
           })).filter((x) => x.saved || (Date.now() / 1000 - x.createdAt) < 86400);
           renderAll();
