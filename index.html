@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <title>رادار حلب والريف الشرقي — لوحة الرصد الإخباري التفاعلية</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  </div>
 
   <script>
     tailwind.config = {
@@ -76,16 +76,17 @@
 <style>
 #mobNav{display:none}
 @media (max-width:639px){
- #appShell{padding-bottom:72px}
- #mobNav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:40;background:#0f172a;padding:6px;gap:6px}
- #mobNav button{flex:1;height:48px;border-radius:12px;color:#fff;font-weight:700;font-size:13px}
- #mobNav button.on{background:#059669}
+ #appShell{padding-bottom:76px}
+ #mobNav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:40;background:#0f172a;border-top:1px solid #1e293b;padding:6px;gap:6px}
+ #mobNav button{flex:1;height:46px;border-radius:12px;color:#cbd5e1;font-weight:700;font-size:13px;transition:background .15s,color .15s}
+ #mobNav button.on{background:#059669;color:#fff}
  body[data-v=home] main>section:nth-of-type(n+3){display:none!important}
  body[data-v=news] main>section:nth-of-type(-n+2){display:none!important}
  body[data-v=news] #workspaceSection>div:nth-child(2){display:none}
  body[data-v=map] main>section:not(#workspaceSection){display:none!important}
  body[data-v=map] #workspaceSection{display:grid!important}
  body[data-v=map] #workspaceSection>div:nth-child(1){display:none}
+ body[data-v=map] #radarMap{height:calc(100vh - 210px);min-height:360px}
 }
 </style>
 </head>
@@ -104,10 +105,15 @@
       <form id="formUnlock" class="space-y-3.5">
         <div>
           <label for="inputPassword" class="block text-xs font-medium text-slate-300 mb-1.5">كلمة المرور</label>
-          <input id="inputPassword" type="password" required autocomplete="current-password" placeholder="أدخل كلمة المرور..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <div class="relative">
+            <input id="inputPassword" type="password" required autocomplete="current-password" placeholder="أدخل كلمة المرور..." class="w-full pr-3.5 pl-10 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <button id="btnTogglePassword" type="button" aria-label="إظهار أو إخفاء كلمة المرور" class="absolute left-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-200 transition cursor-pointer">
+              <i id="togglePasswordIcon" data-lucide="eye" class="w-4 h-4"></i>
+            </button>
+          </div>
         </div>
         <label class="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
-          <input id="checkRememberDevice" type="checkbox" checked class="rounded border-slate-600 bg-slate-800 text-emerald-600 focus:ring-emerald-500" />
+          <input id="checkRememberDevice" type="checkbox" checked class="w-4 h-4 rounded border-slate-600 bg-slate-800 accent-emerald-500 text-emerald-500 focus:ring-emerald-500 cursor-pointer" />
           <span>تذكّر هذا الجهاز</span>
         </label>
         <p id="lockError" class="hidden text-xs text-rose-400 font-medium text-center">كلمة المرور غير صحيحة، حاول مجدداً.</p>
@@ -421,25 +427,36 @@
       </div>
     </section>
   </main>
-<nav id="mobNav" aria-label="التنقل"><button type="button" data-go="home" class="on">مهام التصوير</button><button type="button" data-go="news">الأخبار</button><button type="button" data-go="map">الخريطة</button></nav>
+<nav id="mobNav" aria-label="التنقل"><button type="button" data-go="home" class="on">ملخص اليوم</button><button type="button" data-go="news">الأخبار والمقترحات</button><button type="button" data-go="map">الخريطة</button></nav>
 <script>
 (function(){
   function go(v){
     document.body.dataset.v=v;
     document.querySelectorAll('#mobNav button').forEach(function(b){b.classList.toggle('on',b.dataset.go===v)});
+    if(v==='map' && typeof state!=='undefined' && typeof applyViewMode==='function' && state.viewMode!=='feed'){
+      state.viewMode='feed';
+      applyViewMode();
+    }
     window.scrollTo(0,0);
-    setTimeout(function(){window.dispatchEvent(new Event('resize'))},60);
+    setTimeout(function(){
+      window.dispatchEvent(new Event('resize'));
+      if(typeof map!=='undefined' && map) map.invalidateSize();
+    },80);
   }
+  window.__radarMobGo = go;
   document.body.dataset.v='home';
   document.addEventListener('click',function(e){
     var c=e.target.closest('[data-copy]'); if(!c) return;
     e.stopPropagation();
-    navigator.clipboard.writeText(c.dataset.copy).then(function(){c.textContent='تم النسخ'},function(){c.textContent='تعذّر النسخ'});
+    navigator.clipboard.writeText(c.dataset.copy).then(function(){
+      var prev=c.textContent;
+      c.textContent='تم النسخ ✓';
+      setTimeout(function(){c.textContent=prev;},1800);
+    },function(){c.textContent='تعذّر النسخ'});
   },true);
   document.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
     if(b.dataset.go) go(b.dataset.go);
-    else if(b.textContent.indexOf('على الخريطة')>-1 && window.innerWidth<640) go('map');
   },true);
 })();
 </script>
@@ -729,6 +746,7 @@
     <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
     <span id="toastText">تم</span>
   </div>
+  </div>
 
   <script>
     const REGIONS = {
@@ -911,6 +929,7 @@
         { id: 'ch_1', handle: 'aleppo_news_example', label: 'مثال: قناة أخبار مدينة حلب', regionId: 'aleppo', enabled: true },
         { id: 'ch_2', handle: 'albab_radar_example', label: 'مثال: قناة أخبار الباب والريف الشرقي', regionId: 'al_bab', enabled: true }
       ],
+      channelsConfig: null,
       fbPages: [],
       fbFilterRegion: 'all',
       briefCollapsed: false,
@@ -919,10 +938,128 @@
       theme: 'light'
     };
 
+    const SAVED_ITEMS_KEY = 'aleppo_radar_saved_items_v1';
+    const MANUAL_ITEMS_KEY = 'aleppo_radar_manual_items_v1';
+    const KEYWORDS_STORAGE_KEY = 'aleppo_radar_keywords_v1';
+
+    let savedItemsMap = {};
+    let manualItemsList = [];
     let map = null;
     let markerLayer = null;
     const markersById = new Map();
     let toastTimer = null;
+    let searchDebounceTimer = null;
+
+    function loadPersistedUserData() {
+      try {
+        const rawSaved = localStorage.getItem(SAVED_ITEMS_KEY);
+        if (rawSaved) {
+          const parsed = JSON.parse(rawSaved);
+          if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+            savedItemsMap = parsed;
+          }
+        }
+      } catch (e) {}
+      try {
+        const rawManual = localStorage.getItem(MANUAL_ITEMS_KEY);
+        if (rawManual) {
+          const parsed = JSON.parse(rawManual);
+          if (Array.isArray(parsed)) manualItemsList = parsed;
+        }
+      } catch (e) {}
+      try {
+        const rawKws = localStorage.getItem(KEYWORDS_STORAGE_KEY);
+        if (rawKws) {
+          const parsed = JSON.parse(rawKws);
+          if (Array.isArray(parsed)) state.keywords = parsed;
+        }
+      } catch (e) {}
+    }
+
+    function persistSavedItems() {
+      try {
+        localStorage.setItem(SAVED_ITEMS_KEY, JSON.stringify(savedItemsMap));
+      } catch (e) {}
+    }
+
+    function persistManualItems() {
+      try {
+        localStorage.setItem(MANUAL_ITEMS_KEY, JSON.stringify(manualItemsList.slice(0, 100)));
+      } catch (e) {}
+    }
+
+    function persistKeywords() {
+      try {
+        localStorage.setItem(KEYWORDS_STORAGE_KEY, JSON.stringify(state.keywords));
+      } catch (e) {}
+    }
+
+    function toggleSaveItem(item) {
+      if (!item) return false;
+      item.saved = !item.saved;
+      if (item.saved) {
+        savedItemsMap[item.id] = { ...item, saved: true };
+      } else {
+        delete savedItemsMap[item.id];
+      }
+      const manualMatch = manualItemsList.find((m) => m.id === item.id);
+      if (manualMatch) {
+        manualMatch.saved = item.saved;
+        persistManualItems();
+      }
+      persistSavedItems();
+      return item.saved;
+    }
+
+    function mergeWithUserPersistedItems(liveItems) {
+      const byId = new Map();
+      liveItems.forEach((it) => {
+        const isSaved = Boolean(savedItemsMap[it.id] || it.saved);
+        const merged = { ...it, saved: isSaved };
+        if (isSaved) {
+          savedItemsMap[merged.id] = { ...merged, saved: true };
+        }
+        byId.set(merged.id, merged);
+      });
+
+      manualItemsList.forEach((m) => {
+        if (!m || !m.id || byId.has(m.id)) return;
+        const isSaved = Boolean(savedItemsMap[m.id] || m.saved);
+        byId.set(m.id, { ...m, saved: isSaved });
+      });
+
+      Object.values(savedItemsMap).forEach((s) => {
+        if (!s || !s.id || byId.has(s.id)) return;
+        byId.set(s.id, { ...s, saved: true });
+      });
+
+      persistSavedItems();
+      return Array.from(byId.values());
+    }
+
+    function getRelativeTimeLabel(item) {
+      const rawTs = item && Number(item.createdAt);
+      if (!rawTs || !Number.isFinite(rawTs)) {
+        return (item && item.timestampLabel) || 'حديثاً';
+      }
+      const tsSec = rawTs > 1e12 ? Math.floor(rawTs / 1000) : rawTs;
+      const diff = Math.max(0, Math.floor(Date.now() / 1000) - tsSec);
+      if (diff < 120) return 'الآن';
+      if (diff < 3600) {
+        const mins = Math.floor(diff / 60);
+        return mins === 1 ? 'منذ دقيقة' : mins === 2 ? 'منذ دقيقتين' : `منذ ${mins} دقيقة`;
+      }
+      if (diff < 86400) {
+        const hours = Math.floor(diff / 3600);
+        if (hours === 1) return 'منذ ساعة';
+        if (hours === 2) return 'منذ ساعتين';
+        return `منذ ${hours} ساعات`;
+      }
+      const days = Math.floor(diff / 86400);
+      if (days === 1) return 'منذ يوم';
+      if (days === 2) return 'منذ يومين';
+      return `منذ ${days} أيام`;
+    }
 
     function loadTheme() {
       try {
@@ -1083,7 +1220,7 @@
             <div class="font-bold text-xs leading-snug">${escapeHtml(item.title)}</div>
             <div class="text-[11px] opacity-80 leading-relaxed">${escapeHtml(item.summary)}</div>
             <div class="pt-1.5 flex items-center justify-between border-t border-slate-200 dark:border-slate-700 text-[11px]">
-              <span class="opacity-75">${escapeHtml(item.sourcesCount)} مصادر • ${escapeHtml(item.timestampLabel)}</span>
+              <span class="opacity-75">${escapeHtml(item.sourcesCount)} مصادر • ${escapeHtml(getRelativeTimeLabel(item))}</span>
               <button type="button" data-popup-agenda="${escapeHtml(item.id)}" class="px-2 py-1 rounded bg-emerald-600 text-white font-medium cursor-pointer">مسودة أجندة</button>
             </div>
           </div>
@@ -1377,7 +1514,7 @@
                   <span class="w-5 h-5 rounded-md bg-emerald-600/15 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
                   <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700">${escapeHtml(reg)}</span>
                   ${item.urgency === 'urgent' ? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300">عاجل</span>' : ''}
-                  <span class="text-[10px] text-slate-400">${escapeHtml(item.timestampLabel)}</span>
+                  <span class="text-[10px] text-slate-400">${escapeHtml(getRelativeTimeLabel(item))}</span>
                 </div>
                 <p class="text-xs font-bold leading-snug text-slate-800 dark:text-slate-100">${escapeHtml(item.title)}</p>
               </div>
@@ -1528,7 +1665,7 @@
             </div>
 
             <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 flex-wrap">
-              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.sourceName)} • ${escapeHtml(item.timestampLabel)}</span>
+              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.sourceName)} • ${escapeHtml(getRelativeTimeLabel(item))}</span>
               <div class="flex items-center gap-1.5 flex-wrap">
                 ${renderSourceLinkBtn(item)}
                 <button type="button" data-action="track" data-id="${escapeHtml(item.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${findTrackedStoryForItem(item.id) ? 'bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-300/70' : 'bg-amber-50 hover:bg-amber-100 dark:bg-amber-900/20 text-amber-800 dark:text-amber-300 border border-amber-200/70'}">
@@ -1723,7 +1860,7 @@
 
               ${latest ? `
                 <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 space-y-1">
-                  <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400">آخر تطور (${escapeHtml(latest.timestampLabel)} • ${escapeHtml(latest.sourceName)}):</div>
+                  <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400">آخر تطور (${escapeHtml(getRelativeTimeLabel(latest))} • ${escapeHtml(latest.sourceName)}):</div>
                   <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(latest.aiSummary || latest.title)}</p>
                 </div>
               ` : ''}
@@ -1777,7 +1914,7 @@
               <span class="w-2.5 h-2.5 rounded-full ${idx === 0 ? 'bg-amber-500' : 'bg-slate-400'} absolute -right-[6px] top-1.5"></span>
               <div class="flex items-center justify-between gap-2 flex-wrap text-[11px] text-slate-500 dark:text-slate-400">
                 <span class="font-bold text-slate-700 dark:text-slate-200">${escapeHtml(it.sourceName)} • ${escapeHtml(reg.name)}</span>
-                <span>${escapeHtml(it.timestampLabel)}</span>
+                <span>${escapeHtml(getRelativeTimeLabel(it))}</span>
               </div>
               <h4 class="text-xs sm:text-sm font-bold leading-snug">${escapeHtml(it.title)}</h4>
               <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(it.aiSummary || it.summary)}</p>
@@ -1895,7 +2032,7 @@
                 </span>
                 ${item.aiAnalyzed ? '<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-700/60"><i data-lucide="sparkles" class="w-3 h-3"></i>تحليل Gemini</span>' : ''}
               </div>
-              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(item.timestampLabel)}</span>
+              <span class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(getRelativeTimeLabel(item))}</span>
             </div>
 
             <h3 class="text-sm sm:text-base font-bold leading-snug text-slate-900 dark:text-slate-100">${escapeHtml(item.title)}</h3>
@@ -2069,7 +2206,7 @@
         'items = []',
         'headers = {"User-Agent": "Mozilla/5.0"}',
         'for ch in CHANNELS:',
-'    url = "https://t.me/s/" + ch["handle"]',,
+        '    url = "https://t.me/s/" + ch["handle"]',
         '    resp = requests.get(url, headers=headers, timeout=15)',
         '    if resp.status_code != 200: continue',
         '    soup = BeautifulSoup(resp.text, "html.parser")',
@@ -2097,7 +2234,7 @@
         '        })',
         '',
         'with open("news.json", "w", encoding="utf-8") as f:',
-        '    json.dump(items, f, ensure_ascii=False, indent=2)',
+        '    json.dump({"count": len(items), "items": items}, f, ensure_ascii=False, indent=2)',
         'print(f"Saved {len(items)} items to news.json")'
       ].join('\n');
     }
@@ -2305,7 +2442,10 @@
 
       document.getElementById('inputSearch').addEventListener('input', (e) => {
         state.search = e.target.value;
-        renderAll();
+        if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+        searchDebounceTimer = setTimeout(() => {
+          renderAll();
+        }, 180);
       });
 
       document.getElementById('selectSort').addEventListener('change', (e) => {
@@ -2438,7 +2578,7 @@
           ''
         ];
         matches.forEach((it, idx) => {
-          lines.push((idx + 1) + '. [' + it.timestampLabel + ' - ' + it.sourceName + '] ' + it.title);
+          lines.push((idx + 1) + '. [' + getRelativeTimeLabel(it) + ' - ' + it.sourceName + '] ' + it.title);
           if (it.aiSummary) lines.push('   ملخص: ' + it.aiSummary);
           if (it.url) lines.push('   الرابط: ' + it.url);
         });
@@ -2461,8 +2601,8 @@
         if (action === 'save') {
           const item = state.items.find((i) => i.id === id);
           if (item) {
-            item.saved = !item.saved;
-            showToast(item.saved ? 'تم حفظ المقترح للمتابعة' : 'تمت إزالة المقترح من المحفوظات');
+            const isSaved = toggleSaveItem(item);
+            showToast(isSaved ? 'تم حفظ المقترح للمتابعة' : 'تمت إزالة المقترح من المحفوظات');
             renderAll();
           }
         } else if (action === 'track') {
@@ -2503,6 +2643,7 @@
           const kw = removeBtn.getAttribute('data-kw-remove');
           state.keywords = state.keywords.filter((k) => k !== kw);
           if (state.activeKeyword === kw) state.activeKeyword = '';
+          persistKeywords();
           renderAll();
           return;
         }
@@ -2521,6 +2662,7 @@
         if (!kw) return;
         if (!state.keywords.includes(kw)) {
           state.keywords.push(kw);
+          persistKeywords();
           showToast(`تمت إضافة "${kw}" إلى رادار الكلمات`);
         }
         input.value = '';
@@ -2536,16 +2678,26 @@
         if (action === 'save') {
           const item = state.items.find((i) => i.id === id);
           if (item) {
-            item.saved = !item.saved;
-            showToast(item.saved ? 'تم حفظ الخبر للمتابعة' : 'تمت إزالة الخبر من المحفوظات');
+            const isSaved = toggleSaveItem(item);
+            showToast(isSaved ? 'تم حفظ الخبر للمتابعة' : 'تمت إزالة الخبر من المحفوظات');
             renderAll();
           }
         } else if (action === 'locate') {
           const entry = markersById.get(id);
           if (entry && map) {
-            map.flyTo([entry.lat, entry.lng], 13, { duration: 0.65 });
-            entry.marker.openPopup();
-            document.getElementById('radarMap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            if (window.innerWidth < 640 && typeof window.__radarMobGo === 'function') {
+              window.__radarMobGo('map');
+              setTimeout(() => {
+                if (!map) return;
+                map.invalidateSize();
+                map.flyTo([entry.lat, entry.lng], 13, { duration: 0.65 });
+                entry.marker.openPopup();
+              }, 160);
+            } else {
+              map.flyTo([entry.lat, entry.lng], 13, { duration: 0.65 });
+              entry.marker.openPopup();
+              document.getElementById('radarMap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
           }
         } else if (action === 'track') {
           trackOrOpenStory(id);
@@ -2686,7 +2838,19 @@
       });
 
       document.getElementById('btnDownloadChannelsJson').addEventListener('click', () => {
-        const blob = new Blob([JSON.stringify(state.channels, null, 2)], { type: 'application/json;charset=utf-8' });
+        const baseCfg = (state.channelsConfig && typeof state.channelsConfig === 'object' && !Array.isArray(state.channelsConfig))
+          ? state.channelsConfig
+          : {
+              google_news_rss: { enabled: true, queries: ['حلب', 'مدينة الباب حلب', 'منبج حلب', 'دير حافر OR جرابلس OR مسكنة OR السفيرة'] },
+              max_items_per_source: 10,
+              max_total_items: 250,
+              rss_sites: []
+            };
+        const exportObj = {
+          ...baseCfg,
+          telegram_channels: state.channels
+        };
+        const blob = new Blob([JSON.stringify(exportObj, null, 2)], { type: 'application/json;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
@@ -2695,7 +2859,7 @@
         a.click();
         a.remove();
         URL.revokeObjectURL(url);
-        showToast('تم تحميل ملف channels.json');
+        showToast('تم تحميل ملف channels.json كاملاً وجاهزاً للرفع');
       });
 
       document.getElementById('btnCopyFetcherScript').addEventListener('click', () => {
@@ -2749,11 +2913,14 @@
           sourceName,
           sourceType: 'إدخال يدوي',
           sourcesCount: 1,
+          sources: [{ name: sourceName, url: '' }],
           timestampLabel: 'الآن',
-          createdAt: Math.floor(Date.now() / 1000) + 100000,
+          createdAt: Math.floor(Date.now() / 1000),
           saved: false
         };
 
+        manualItemsList.unshift(newItem);
+        persistManualItems();
         state.items.unshift(newItem);
         e.target.reset();
         closeAddNewsModal();
@@ -2763,7 +2930,7 @@
           map.flyTo([entry.lat, entry.lng], 12, { duration: 0.6 });
           entry.marker.openPopup();
         }
-        showToast('تمت إضافة الخبر وتحديث الخريطة');
+        showToast('تمت إضافة الخبر وحفظه وتحديث الخريطة');
       });
 
       // Export JSON
@@ -2788,11 +2955,12 @@
         reader.onload = () => {
           try {
             const parsed = JSON.parse(String(reader.result || '[]'));
-            if (!Array.isArray(parsed) || parsed.length === 0) {
+            const list = Array.isArray(parsed) ? parsed : (parsed && Array.isArray(parsed.items) ? parsed.items : []);
+            if (list.length === 0) {
               showToast('الملف لا يحتوي على قائمة أخبار صالحة');
               return;
             }
-            const normalized = parsed.map((row, idx) => ({
+            const normalized = list.map((row, idx) => ({
               id: String(row.id || ('imp_' + Date.now() + '_' + idx)),
               title: String(row.title || 'خبر بدون عنوان'),
               summary: String(row.summary || ''),
@@ -2802,6 +2970,7 @@
               sourceName: String(row.sourceName || 'مصدر مستورد'),
               sourceType: String(row.sourceType || 'JSON'),
               sourcesCount: Math.max(1, Number(row.sourcesCount) || 1),
+              sources: Array.isArray(row.sources) ? row.sources : [{ name: row.sourceName || 'مصدر مستورد', url: row.url || '' }],
               timestampLabel: String(row.timestampLabel || 'حديثاً'),
               createdAt: Number(row.createdAt) || (Math.floor(Date.now() / 1000) - idx * 60),
               lat: typeof row.lat === 'number' ? row.lat : undefined,
@@ -2809,7 +2978,7 @@
               url: typeof row.url === 'string' ? row.url.trim() : '',
               saved: Boolean(row.saved)
             }));
-            state.items = normalized;
+            state.items = mergeWithUserPersistedItems(normalized);
             renderAll();
             showToast(`تم استيراد ${normalized.length} خبراً بنجاح`);
           } catch (err) {
@@ -2826,6 +2995,7 @@
     }
 
     async function loadLiveNewsFromFile(manual = false) {
+      if (!appInitialized || !isUnlockedInMemory) return;
       const badge = document.getElementById('liveStatusBadge');
       const statusText = document.getElementById('liveStatusText');
       try {
@@ -2834,7 +3004,7 @@
         const payload = await res.json();
         const rawList = Array.isArray(payload) ? payload : (Array.isArray(payload.items) ? payload.items : []);
         if (rawList.length > 0) {
-          state.items = rawList.map((row, idx) => ({
+          const liveItems = rawList.map((row, idx) => ({
             id: String(row.id || ('live_' + idx)),
             title: String(row.title || 'خبر بدون عنوان'),
             summary: String(row.summary || ''),
@@ -2858,7 +3028,8 @@
             aiCaption: typeof row.aiCaption === 'string' ? row.aiCaption.trim() : '',
             sources: Array.isArray(row.sources) ? row.sources : [{ name: row.sourceName || '', url: row.url || '' }],
             saved: Boolean(row.saved)
-          })).filter((x) => x.saved || (Date.now() / 1000 - x.createdAt) < 86400);
+          })).filter((x) => x.saved || savedItemsMap[x.id] || (Date.now() / 1000 - x.createdAt) < 86400);
+          state.items = mergeWithUserPersistedItems(liveItems);
           renderAll();
           if (badge && statusText) {
             badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300';
@@ -2874,14 +3045,14 @@
       }
     }
 
-    setInterval(() => loadLiveNewsFromFile(false), 180000);
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) loadLiveNewsFromFile(false); });
-
     async function loadChannelsFromRepo() {
       try {
         const res = await fetch('./channels.json?t=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) return;
         const data = await res.json();
+        if (data && typeof data === 'object' && !Array.isArray(data)) {
+          state.channelsConfig = data;
+        }
         const list = Array.isArray(data) ? data : (Array.isArray(data.telegram_channels) ? data.telegram_channels : []);
         if (list.length > 0) {
           const savedRaw = localStorage.getItem('aleppo_radar_channels') || '';
@@ -2899,6 +3070,7 @@
     const RADAR_PW_HASH = '31710497969c5f1fee48d022a74dd7d441543c87963d7c558fc8f86768a12702';
     const UNLOCK_STORAGE_KEY = 'aleppo_radar_unlocked_v1';
     let appInitialized = false;
+    let isUnlockedInMemory = false;
 
     async function sha256Hex(str) {
       if (window.crypto && window.crypto.subtle) {
@@ -2910,6 +3082,7 @@
     }
 
     function unlockApp() {
+      isUnlockedInMemory = true;
       const lockScreen = document.getElementById('lockScreen');
       const appShell = document.getElementById('appShell');
       if (lockScreen) lockScreen.classList.add('hidden');
@@ -2917,8 +3090,10 @@
 
       if (!appInitialized) {
         appInitialized = true;
+        loadPersistedUserData();
         loadSavedChannels();
         loadSavedFbPages();
+        state.items = mergeWithUserPersistedItems(state.items);
         initMap();
         setupEventListeners();
         const refreshBtn = document.getElementById('btnRefreshLive');
@@ -2926,6 +3101,7 @@
         const lockBtn = document.getElementById('btnLockNow');
         if (lockBtn) {
           lockBtn.addEventListener('click', () => {
+            isUnlockedInMemory = false;
             try {
               localStorage.removeItem(UNLOCK_STORAGE_KEY);
               sessionStorage.removeItem(UNLOCK_STORAGE_KEY);
@@ -2942,6 +3118,15 @@
         refreshIcons();
         loadChannelsFromRepo();
         loadLiveNewsFromFile(false);
+        setInterval(() => loadLiveNewsFromFile(false), 180000);
+        setInterval(() => {
+          if (appInitialized && isUnlockedInMemory && !document.hidden) renderAll();
+        }, 60000);
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden && appInitialized && isUnlockedInMemory) {
+            loadLiveNewsFromFile(false);
+          }
+        });
       } else if (map) {
         setTimeout(() => map.invalidateSize(), 120);
       }
@@ -2960,6 +3145,20 @@
       loadTheme();
       loadTrackedStories();
       refreshIcons();
+
+      const togglePwBtn = document.getElementById('btnTogglePassword');
+      const togglePwIcon = document.getElementById('togglePasswordIcon');
+      const pwInputEl = document.getElementById('inputPassword');
+      if (togglePwBtn && pwInputEl) {
+        togglePwBtn.addEventListener('click', () => {
+          const showing = pwInputEl.type === 'text';
+          pwInputEl.type = showing ? 'password' : 'text';
+          if (togglePwIcon) {
+            togglePwIcon.setAttribute('data-lucide', showing ? 'eye' : 'eye-off');
+            refreshIcons();
+          }
+        });
+      }
 
       const formUnlock = document.getElementById('formUnlock');
       const lockError = document.getElementById('lockError');
