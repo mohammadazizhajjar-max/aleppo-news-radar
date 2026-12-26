@@ -447,14 +447,38 @@
     let appInitialized = false;
     let isUnlockedInMemory = false;
 
+    function isWithin24Hours(item) {
+      const rawTs = item && Number(item.createdAt);
+      if (!rawTs || !Number.isFinite(rawTs)) return false;
+      const ts = rawTs > 1e12 ? Math.floor(rawTs / 1000) : rawTs;
+      return (Math.floor(Date.now() / 1000) - ts) <= 86400;
+    }
+
+    function isLegacyDemoId(id) {
+      return /^n\d{1,2}$/.test(String(id || ''));
+    }
+
     function loadPersistedData() {
       try {
         const s = JSON.parse(localStorage.getItem(SAVED_ITEMS_KEY) || '{}');
-        if (s && typeof s === 'object' && !Array.isArray(s)) savedItemsMap = s;
+        if (s && typeof s === 'object' && !Array.isArray(s)) {
+          let cleaned = false;
+          Object.keys(s).forEach((k) => {
+            if (isLegacyDemoId(k) || !isWithin24Hours(s[k])) {
+              delete s[k];
+              cleaned = true;
+            }
+          });
+          savedItemsMap = s;
+          if (cleaned) saveLocal(SAVED_ITEMS_KEY, savedItemsMap);
+        }
       } catch (e) {}
       try {
         const m = JSON.parse(localStorage.getItem(MANUAL_ITEMS_KEY) || '[]');
-        if (Array.isArray(m)) manualItemsList = m;
+        if (Array.isArray(m)) {
+          manualItemsList = m.filter((it) => it && !isLegacyDemoId(it.id) && isWithin24Hours(it));
+          saveLocal(MANUAL_ITEMS_KEY, manualItemsList);
+        }
       } catch (e) {}
       try {
         const c = JSON.parse(localStorage.getItem(SHOT_CHECKS_KEY) || '{}');
@@ -554,8 +578,12 @@
             'لقطات متوسطة وقريبة لأبرز تفاصيل الحدث.',
             'تصريح قصير من أحد الأهالي أو الجهة المعنية.'
           ];
-      let score = 50 + Math.min(25, (item.sourcesCount || 1) * 6);
-      if (EASTERN_ALEPPO_IDS.has(item.regionId)) score += 15;
+      const ageHours = Math.max(0, (Date.now() / 1000 - (Number(item.createdAt) || 0)) / 3600);
+      let score = 45 + Math.min(18, (item.sourcesCount || 1) * 5);
+      if (ageHours <= 3) score += 20;
+      else if (ageHours <= 6) score += 14;
+      else if (ageHours <= 12) score += 8;
+      if (EASTERN_ALEPPO_IDS.has(item.regionId)) score += 12;
       if (item.urgency === 'urgent') score += 10;
       return { format: SHOOTING_FORMATS[fmtId], angle, shots, score: Math.min(99, score) };
     }
@@ -563,20 +591,27 @@
     function mergeWithUserItems(liveItems) {
       const byId = new Map();
       liveItems.forEach((it) => {
+        if (!it || !it.id || isLegacyDemoId(it.id) || !isWithin24Hours(it)) return;
         const isSaved = Boolean(savedItemsMap[it.id] || it.saved);
         const merged = { ...it, saved: isSaved };
         if (isSaved) savedItemsMap[merged.id] = { ...merged, saved: true };
         byId.set(merged.id, merged);
       });
+      manualItemsList = manualItemsList.filter((m) => m && m.id && !isLegacyDemoId(m.id) && isWithin24Hours(m));
       manualItemsList.forEach((m) => {
-        if (!m || !m.id || byId.has(m.id)) return;
+        if (byId.has(m.id)) return;
         byId.set(m.id, { ...m, saved: Boolean(savedItemsMap[m.id] || m.saved) });
       });
-      Object.values(savedItemsMap).forEach((s) => {
-        if (!s || !s.id || byId.has(s.id)) return;
-        byId.set(s.id, { ...s, saved: true });
+      Object.keys(savedItemsMap).forEach((k) => {
+        const s = savedItemsMap[k];
+        if (!s || isLegacyDemoId(k) || !isWithin24Hours(s)) {
+          delete savedItemsMap[k];
+          return;
+        }
+        if (!byId.has(k)) byId.set(k, { ...s, saved: true });
       });
       saveLocal(SAVED_ITEMS_KEY, savedItemsMap);
+      saveLocal(MANUAL_ITEMS_KEY, manualItemsList);
       return Array.from(byId.values());
     }
 
@@ -595,6 +630,7 @@
       const q = state.search.trim().toLowerCase();
       return state.items
         .filter((it) => {
+          if (!isWithin24Hours(it)) return false;
           if (state.region !== 'all' && it.regionId !== state.region) return false;
           if (state.onlyUrgent && it.urgency !== 'urgent') return false;
           if (state.onlySaved && !it.saved) return false;
@@ -738,10 +774,11 @@
 
     function renderRegions() {
       const container = document.getElementById('regionFilters');
+      const freshItems = state.items.filter((it) => isWithin24Hours(it));
       const counts = {};
-      state.items.forEach((it) => { counts[it.regionId] = (counts[it.regionId] || 0) + 1; });
+      freshItems.forEach((it) => { counts[it.regionId] = (counts[it.regionId] || 0) + 1; });
       container.innerHTML = Object.values(REGIONS).map((r) => {
-        const c = r.id === 'all' ? state.items.length : (counts[r.id] || 0);
+        const c = r.id === 'all' ? freshItems.length : (counts[r.id] || 0);
         const on = state.region === r.id;
         const cls = on
           ? 'bg-[#1F2328] text-white dark:bg-[#F0F6FC] dark:text-[#0D1117] border-transparent font-bold'
@@ -1034,12 +1071,12 @@
           aiAnalyzed: Boolean(r.aiAnalyzed),
           aiCaption: typeof r.aiCaption === 'string' ? r.aiCaption.trim() : '',
           saved: Boolean(r.saved)
-        })).filter((x) => x.saved || savedItemsMap[x.id] || (Date.now() / 1000 - x.createdAt) < 86400);
+        })).filter((x) => isWithin24Hours(x));
         state.items = mergeWithUserItems(liveItems);
         const t = payload.updatedAtLabel ? (payload.updatedAtLabel.split(' ')[1] || payload.updatedAtLabel) : 'مباشر';
         if (statusText) statusText.textContent = `• ${t}`;
         renderAll();
-        if (manual) showToast(`تم تحديث ${state.items.length} خبراً`);
+        if (manual) showToast(`تم تحديث ${state.items.length} خبراً (آخر 24 ساعة)`);
       } catch (e) {
         if (manual) showToast('تعذّر تحميل التحديث');
       }
@@ -1316,8 +1353,13 @@
         renderAll();
         loadChannelsFromRepo();
         loadLiveNews(false);
-        setInterval(() => loadLiveNews(false), 180000);
-        setInterval(() => { if (isUnlockedInMemory && !document.hidden) renderAll(); }, 60000);
+        setInterval(() => loadLiveNews(false), 120000);
+        setInterval(() => {
+          if (isUnlockedInMemory && !document.hidden) {
+            state.items = state.items.filter((x) => isWithin24Hours(x));
+            renderAll();
+          }
+        }, 60000);
         document.addEventListener('visibilitychange', () => { if (!document.hidden && isUnlockedInMemory) loadLiveNews(false); });
       }
     }
