@@ -699,8 +699,8 @@
     }
     function applyTheme() {
       document.documentElement.classList.toggle('dark', state.theme === 'dark');
-      const ic = document.getElementById('themeIcon');
-      if (ic) ic.setAttribute('data-lucide', state.theme === 'dark' ? 'sun' : 'moon');
+      const btn = document.getElementById('btnThemeToggle');
+      if (btn) btn.innerHTML = `<i data-lucide="${state.theme === 'dark' ? 'sun' : 'moon'}" class="w-4 h-4"></i>`;
       updateMapTiles();
       refreshIcons();
     }
@@ -1326,13 +1326,13 @@
       loadTheme();
       refreshIcons();
       const tBtn = document.getElementById('btnTogglePassword');
-      const tIcon = document.getElementById('togglePasswordIcon');
       const pwEl = document.getElementById('inputPassword');
       if (tBtn && pwEl) {
         tBtn.addEventListener('click', () => {
           const show = pwEl.type === 'text';
           pwEl.type = show ? 'password' : 'text';
-          if (tIcon) { tIcon.setAttribute('data-lucide', show ? 'eye' : 'eye-off'); refreshIcons(); }
+          tBtn.innerHTML = `<i data-lucide="${show ? 'eye' : 'eye-off'}" class="w-4 h-4"></i>`;
+          refreshIcons();
         });
       }
       document.getElementById('formUnlock').addEventListener('submit', async (e) => {
