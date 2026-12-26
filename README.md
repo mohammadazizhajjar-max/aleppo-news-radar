@@ -4,7 +4,7 @@
 - `index.html`: واجهة الموقع التفاعلية مع الخريطة والفلاتر ومسودة الأجندة.
 - `channels.json`: قائمة قنوات تيليغرام العامة واستعلامات Google News RSS.
 - `fetch_telegram.py`: سكربت الجلب والتصنيف التلقائي.
-- `.github/workflows/radar.yml`: مهمة الجدولة التلقائية عبر GitHub Actions كل 30 دقيقة.
+- `.github/workflows/radar.yml`: مهمة الجدولة التلقائية عبر GitHub Actions كل 15 دقيقة.
 - `requirements.txt`: مكتبات Python المطلوبة.
 - `news.json`: الملف الذي تتخزن فيه الأخبار المحدثة تلقائياً.
 
