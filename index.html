@@ -243,7 +243,7 @@
         <div class="lg:col-span-7 space-y-2">
           <h3 class="text-xs font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
             <i data-lucide="flame" class="w-3.5 h-3.5"></i>
-            <span>أهم 5 أخبار اليوم</span>
+            <span>أحدث 5 أخبار</span>
           </h3>
           <div id="briefTopNews" class="space-y-2"></div>
         </div>
@@ -1356,10 +1356,12 @@
       const topIdeasEl = document.getElementById('briefTopIdeas');
       if (!topNewsEl || !topIdeasEl) return;
 
-      const ranked = state.items
-        .filter((item) => Date.now() - (item.createdAt < 1e12 ? item.createdAt * 1000 : item.createdAt) < 86400000)
+      const age = (item) => Date.now() - (item.createdAt < 1e12 ? item.createdAt * 1000 : item.createdAt);
+      let fresh = state.items.filter((item) => age(item) < 6 * 3600000);
+      if (fresh.length < 5) fresh = state.items.filter((item) => age(item) < 86400000);
+      const ranked = fresh
         .map((item) => ({ item, analysis: analyzeItemForShooting(item) }))
-        .sort((a, b) => (b.analysis.score - a.analysis.score) || (b.item.createdAt - a.item.createdAt));
+        .sort((a, b) => b.item.createdAt - a.item.createdAt);
 
       const top5 = ranked.slice(0, 5);
       if (top5.length === 0) {
@@ -2871,6 +2873,9 @@
         if (manual) showToast('لم يتم العثور على news.json بعد — شغّل GitHub Actions أولاً');
       }
     }
+
+    setInterval(() => loadLiveNewsFromFile(false), 180000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) loadLiveNewsFromFile(false); });
 
     async function loadChannelsFromRepo() {
       try {
