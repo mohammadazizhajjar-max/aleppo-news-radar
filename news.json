@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T15:03:09.281449+03:00",
-  "updatedAtLabel": "2026-12-26 15:03",
-  "count": 95,
-  "aiAnalyzedCount": 59,
+  "updatedAt": "2026-12-26T15:44:21.368768+03:00",
+  "updatedAtLabel": "2026-12-26 15:44",
+  "count": 104,
+  "aiAnalyzedCount": 58,
   "aiModel": "",
   "notifiedIds": [
     "tg_HalabTodayTV_41cd67f3f0",
@@ -226,9 +226,38 @@
     "tg_albaldfm_90c3eaa520",
     "gn_ff74121bf1",
     "tg_AlekhbariahSY_f073756e81",
-    "tg_jrabluscv_00db0da282"
+    "tg_jrabluscv_00db0da282",
+    "tg_ALMHARAR_66ac375271",
+    "gn_c1897c9075",
+    "gn_ec40f5fd87",
+    "tg_tvsham_7e7a1476f8",
+    "gn_7bd5cfbcfc",
+    "rss_df7c43fece",
+    "gn_a1873ae38b"
   ],
   "items": [
+    {
+      "id": "gn_ec40f5fd87",
+      "title": "كرة اليد في أهلي حلب تعود إلى دوري الرجال بعد سنوات من الغياب",
+      "summary": "خبر مرصود عبر الموقف الرياضي (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "الموقف الرياضي",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 18 دقيقة",
+      "createdAt": 1798287848,
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LRXpaMGloWHN1WUZGd2VWYWJqc0Q4VzE2bVRPdjJHZXFyODZ3Nk5ZZWpJM05NZWllSGstVUNNLVZUeWc3NjlZemhuSFVyR3M?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_ec40f5fd87",
+          "name": "الموقف الرياضي",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LRXpaMGloWHN1WUZGd2VWYWJqc0Q4VzE2bVRPdjJHZXFyODZ3Nk5ZZWpJM05NZWllSGstVUNNLVZUeWc3NjlZemhuSFVyR3M?oc=5"
+        }
+      ]
+    },
     {
       "id": "tg_jrabluscv_00db0da282",
       "title": "المركز الثقافي في جرابلس يقيم ندوة ثقافية في قاعة مجلس المدينة أقام المركز الثقافي في جرابلس بالتنسيق مع مديرية الثقافة في حلب ندو",
@@ -239,7 +268,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 10 دقيقة",
+      "timestampLabel": "منذ 50 دقيقة",
       "createdAt": 1798285878,
       "url": "https://t.me/jrabluscv/2324",
       "saved": false,
@@ -261,7 +290,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 14 دقيقة",
+      "timestampLabel": "منذ 54 دقيقة",
       "createdAt": 1798285672,
       "url": "https://t.me/albaldfm/6968",
       "saved": false,
@@ -283,7 +312,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 26 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798284912,
       "url": "https://t.me/AlekhbariahSY/247363",
       "saved": false,
@@ -292,6 +321,43 @@
           "id": "tg_AlekhbariahSY_f073756e81",
           "name": "الإخبارية السورية (تيليغرام)",
           "url": "https://t.me/AlekhbariahSY/247363"
+        }
+      ]
+    },
+    {
+      "id": "tg_ALMHARAR_7d6003bc74",
+      "title": "#عاجل وزير الأشغال العامة والإسكان مصطفى عبد الرزاق بمناسبة افتتاح أوتوستراد \" #اللاذقية – #حلب \": المشروع يأتي ضمن أولويات تأهيل ",
+      "summary": "#عاجل وزير الأشغال العامة والإسكان مصطفى عبد الرزاق بمناسبة افتتاح أوتوستراد \" #اللاذقية – #حلب \": المشروع يأتي ضمن أولويات تأهيل البنية التحتية واستعادة الترابط الجغرافي والاقتصادي وكان مع #جسر_الرستن من أوائل المشاريع التي وجّه الرئيس أحمد الشرع بالعمل عليها",
+      "regionId": "aleppo",
+      "category": "emergency",
+      "urgency": "urgent",
+      "sourceName": "المحرر (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 4,
+      "timestampLabel": "منذ ساعة",
+      "createdAt": 1798284361,
+      "url": "https://t.me/ALMHARAR/99816",
+      "saved": false,
+      "sources": [
+        {
+          "id": "tg_ALMHARAR_7d6003bc74",
+          "name": "المحرر (تيليغرام)",
+          "url": "https://t.me/ALMHARAR/99816"
+        },
+        {
+          "id": "tg_alwatan_sy_36c2605b47",
+          "name": "الوطن (تيليغرام)",
+          "url": "https://t.me/alwatan_sy/208786"
+        },
+        {
+          "id": "rss_e0fb9b1ed0",
+          "name": "alikhbariah.com",
+          "url": "https://alikhbariah.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a3%d8%b4%d8%ba%d8%a7%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d8%a7%d9%86-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%a3/"
+        },
+        {
+          "id": "tg_Radio_althawra_news_f3f94cfd00",
+          "name": "راديو الثورة - أخبار (تيليغرام)",
+          "url": "https://t.me/Radio_althawra_news/74649"
         }
       ]
     },
@@ -305,7 +371,7 @@
       "sourceName": "صحيفة الثورة السورية",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 44 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798283860,
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPOEh5ZWstSFE3aTZ6cDRiblFLNXVhcnRyNWwtblpsanRZZUdjVmtBUEF5WFdnbW9BbGxVbXRUa1BVNlhBSW8tWUtWRi04SkJ0dUhmUzNuR1d6eHdWajFLUTkxQ3NBbHgtUjFRVHctVmJ0MFJGVVNVM05oT2MxQUFVa1p0US1ZYlJpYV9xOXNidDlFOEliVzdHTVlaY3E0a3VpZDlQaEJHdENXYXpBbllFT0hlWmxKQXRXd0V1UURQLWptS2EwSU9fRlJucVFyTV95NVo1b1YyLXNURENUMk5rSU95YVFQUHVKWDZZcTVyXzVLZS1iejcxbk82c3hKLTVJWWpSNU5XbkdWZkxGOEthTVk1MjBCT1JVZTJlUEhPOXhMbE92OWpPbDNaamNVbnVkdHZmZzkzOGlsNm5OcFE?oc=5",
       "saved": false,
@@ -327,7 +393,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 48 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798283646,
       "url": "https://t.me/HalabTodayTV/144429",
       "saved": false,
@@ -366,7 +432,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 59 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798282946,
       "url": "https://t.me/MCAG1/16474",
       "saved": false,
@@ -439,7 +505,7 @@
       "sourceName": "صحيفة الوطن السورية",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798281158,
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOVFNWN0xZWjlDU1dzdG5iOWxfMFdhdllLN3lkNTNpQ0JER2VqNDhxV29nVTY5bVp2Y1NRODlialZJejhQaVRxRDlhOTJQX1Z6OHB5RWVkemI5UHRMeWhRYWJHYjhyYW1OWmRCZWV1QjBCY05QbFFKREFSbUJObHJSUWtqN0xPT2RYQXJiSEpiZnJVS19OZGpHdFpLeGpGSENiYkQ3ZjZGWlNhdEdGeFFDVzZtajdfazFnbThZWmZzdThzdVRFNVZRQk9JS0hlZGMxYmVTeEZvUW1sMG5paXZ6eXFncDlzYWhRUWl6ejdYVElGYm0tOFo0SkM3aE9YSzdMb0UyX3lSUnJtWDZJZDFCOGMxVEdBbGtXTUFadkJrNkhqd01Mc3ItWjcwM2JYOUVKV0dhSUxRVnVCZnpNQ3ZZZQ?oc=5",
       "saved": false,
@@ -461,7 +527,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798280113,
       "url": "https://t.me/alsouriyatv/14719",
       "saved": false,
@@ -495,7 +561,7 @@
       "sourceName": "الإخبارية السورية (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ ساعة",
+      "timestampLabel": "منذ 2 ساعات",
       "createdAt": 1798279459,
       "url": "https://t.me/AlekhbariahSY/247348",
       "saved": false,
@@ -520,43 +586,26 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_Radio_althawra_news_f3f94cfd00",
-      "title": "#عاجل وزير الأشغال العامة والإسكان مصطفى عبد الرزاق بمناسبة افتتاح أوتوستراد #اللاذقية ـ #حلب : - افتتاح أوتوستراد #اللاذقية ـ #حل",
-      "summary": "#عاجل وزير الأشغال العامة والإسكان مصطفى عبد الرزاق بمناسبة افتتاح أوتوستراد #اللاذقية ـ #حلب : - افتتاح أوتوستراد #اللاذقية ـ #حلب يأتي ضمن أولويات الدولة في إعادة تأهيل البنية التحتية الاستراتيجية واستعادة الترابط الجغرافي والاقتصادي بين المحافظات السورية - ",
+      "id": "tg_tvsham_7e7a1476f8",
+      "title": "الأرصاد الجوية: أمطار خفيفة تهطل في المناطق الشمالية الغربية وأجزاء من الوسطى والساحلية مع طقس بارد وبدأت الرياح الشرقية إلى جنوبي",
+      "summary": "الأرصاد الجوية: أمطار خفيفة تهطل في المناطق الشمالية الغربية وأجزاء من الوسطى والساحلية مع طقس بارد وبدأت الرياح الشرقية إلى جنوبية شرقية تنشط شرق وشمال شرق البلاد مع طقس مشمس إلى قليل الغيوم الأرصاد الجوية: تشهد دمشق والمنطقة الجنوبية طقساً مشمساً إلى غائم جز",
       "regionId": "aleppo",
-      "category": "emergency",
-      "urgency": "important",
-      "sourceName": "راديو الثورة - أخبار (تيليغرام)",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "تلفزيون الشام (تيليغرام)",
       "sourceType": "تيليغرام",
-      "sourcesCount": 2,
+      "sourcesCount": 1,
       "timestampLabel": "منذ 2 ساعات",
-      "createdAt": 1798279250,
-      "url": "https://t.me/Radio_althawra_news/74649",
+      "createdAt": 1798279235,
+      "url": "https://t.me/tvsham/65212",
       "saved": false,
       "sources": [
         {
-          "id": "tg_Radio_althawra_news_f3f94cfd00",
-          "name": "راديو الثورة - أخبار (تيليغرام)",
-          "url": "https://t.me/Radio_althawra_news/74649"
-        },
-        {
-          "id": "tg_AlekhbariahSY_d63ce86866",
-          "name": "الإخبارية السورية (تيليغرام)",
-          "url": "https://t.me/AlekhbariahSY/247347"
+          "id": "tg_tvsham_7e7a1476f8",
+          "name": "تلفزيون الشام (تيليغرام)",
+          "url": "https://t.me/tvsham/65212"
         }
-      ],
-      "aiSummary": "افتتاح أوتوستراد اللاذقية - حلب استجابة لأولويات إعادة تأهيل البنية التحتية واستعادة الترابط الجغرافي والاقتصادي.",
-      "aiCaption": "افتتاح أوتوستراد اللاذقية - حلب\nالخطوة تأتي ضمن أولويات الدولة لإعادة تأهيل البنية التحتية واستعادة الترابط الجغرافي والاقتصادي.",
-      "aiUrgency": "important",
-      "aiFormat": "news_report",
-      "aiAngle": "لقطات مرورية واسعة من الأوتوستراد الجديد تبرز أهميته الاستراتيجية والاقتصادية.",
-      "aiShots": [
-        "لقطة واسعة لأوتوستراد اللاذقية حلب وحركة المرور عليه",
-        "لقطة متوسطة لافتة تدل على الطريق السريع",
-        "لقطة من داخل سيارة توثق حالة الطريق المعبد حديثاً"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
+      ]
     },
     {
       "id": "tg_alsouriyatv_d08af80870",
@@ -568,7 +617,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798278013,
       "url": "https://t.me/alsouriyatv/14718",
       "saved": false,
@@ -602,7 +651,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798277846,
       "url": "https://t.me/HalabTodayTV/144426",
       "saved": false,
@@ -641,7 +690,7 @@
       "sourceName": "السورية TV (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
+      "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798275883,
       "url": "https://t.me/alsouriyatv/14717",
       "saved": false,
@@ -674,7 +723,7 @@
       "urgency": "normal",
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798275593,
       "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQQVRCSDQ5bHY0c0YzSXNIdXNFbE5VdE5ud2VNVDdVWWctV0FEM21RMHgwWEwwNzZUaGI3VVRYbjNRbTNyaVl0MncxTmcxMlZTeFM5dlFBN0ZhZmw0ZFJLTjJOQ0Y1V01YS0dpSFVMcWlKcWx4N0VUSXZvSkhEOHItT2FSUHl5aS13YURmaFdHdjRVVHhpRW1JS1NubkZ1MVg2Nm5KOXlMQU8xSjlOR3FGTUxnVHJSRHc1ai1Xb3ptblotUVY2ZXpnRWVkYXBaZUpVSlZ1elJpMGZGLXF0SjFiY1pkblRIUHZiNmIyUmdCeXkwV2YyanhFZTJDQ3JoNWZMVWlxM1VzMzhHRVQxZVczTFg2eHBRcFFjTzlIOWhIQXJEYklDZkpfR1F2dlFfUnNXX1dsZldsRElkSlZMMFBKN3VSQmQ2cnlLbFR6VEtIRE1DRVVOQkdZRnRTdnN4ZmxMUFl1ZmxaY2RQZTUxUzdFcFpCQkNsZ1hRTGFOWENUSDliMXVGSmFOUTYwY0pmRzdsdVZTNWNRTjViTDkyTzVEM0NVTTljZ3dOdnFaNlhFVFlZWW9OUHc0YjN2Um54RzdfWFRoTjdnNDc2aTFIVlRWR3ZCYXBsY0xPYTVGVnZuNlNQRDJJSWItYTE2emFnODZNVDBDR0hXc0VMMEp6eVJNa3VrUGZiU1VvZ2REbTZQNnkyT0MtaWVjSnN6Sld5anpYWHRIek8wTDlYUmdZcGpPVGxpZ3VKTFHSAbwEQVVfeXFMTS1mb3d6UnU3cFBJYU9uTndKR3hOS2prS1N1S2lxV2Vhd0JNOVZlSG1fdU52U19KNk02LVhpTHFHWjlEaEp2M3lTTFJXaDYzR2pNOEJ6OWJwV1B3eWRtRkp4eFJacldoNVRNc0J0Q3BvV3ljdGo5bXhwM3BZR0VOQko1U3NWRk83VFh6S2xXQzBNdkp6cElMNHgyYkRpQ3RUSTBfOVNyVTMwTVU2Sy1LdkJXQ1hlRDhkSHlNaFVqMVJEN1BhR3BzM2JzajFWbEtSVDluZDMxUzE3eWNJZ1NBU1g5cXoxOHVLMFRGLV9vVEhITzgzenBjeVMzWklxZnowTWJJOXZ3WHNqWXpNNGpmcTF2YnlaTHpSWXNjTmhuOTgxMHNvTGhFYWVFZFdqQWljYnV3eHlLdndoMkRqLTlHMnRWclZhdS05MlVaal94d3p0YjZfN1dTQ21FQWVORElVYm0wczF6TlZKV05JY0tuRzNBR19hTTFialQwNXRQU2IwYzJwNzJGSERvRGtreGRlY2g1UThYdldUckZVREQzLUlOQWZmUWVSVnFUc1VKOGpGTW1DMUh5N2F4TGcwRVViY2dFc2JhNDBzZGRrZEZCZkp4R0xJeER2a1J0eEhwVHRDRm1rUG5iQ2VaT3dralREUTNxdjFoMjNvdGM4c1lHS1JEOF9SYVp4eS10Z242NEx1MDd5RTZOYkVHNDNHT3MyRWw2U1ZYTXNjODBaZGhIdTJsUlNpRUdickdpNmk?oc=5",
@@ -684,6 +733,16 @@
           "id": "gn_57cd39c6b1",
           "name": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQQVRCSDQ5bHY0c0YzSXNIdXNFbE5VdE5ud2VNVDdVWWctV0FEM21RMHgwWEwwNzZUaGI3VVRYbjNRbTNyaVl0MncxTmcxMlZTeFM5dlFBN0ZhZmw0ZFJLTjJOQ0Y1V01YS0dpSFVMcWlKcWx4N0VUSXZvSkhEOHItT2FSUHl5aS13YURmaFdHdjRVVHhpRW1JS1NubkZ1MVg2Nm5KOXlMQU8xSjlOR3FGTUxnVHJSRHc1ai1Xb3ptblotUVY2ZXpnRWVkYXBaZUpVSlZ1elJpMGZGLXF0SjFiY1pkblRIUHZiNmIyUmdCeXkwV2YyanhFZTJDQ3JoNWZMVWlxM1VzMzhHRVQxZVczTFg2eHBRcFFjTzlIOWhIQXJEYklDZkpfR1F2dlFfUnNXX1dsZldsRElkSlZMMFBKN3VSQmQ2cnlLbFR6VEtIRE1DRVVOQkdZRnRTdnN4ZmxMUFl1ZmxaY2RQZTUxUzdFcFpCQkNsZ1hRTGFOWENUSDliMXVGSmFOUTYwY0pmRzdsdVZTNWNRTjViTDkyTzVEM0NVTTljZ3dOdnFaNlhFVFlZWW9OUHc0YjN2Um54RzdfWFRoTjdnNDc2aTFIVlRWR3ZCYXBsY0xPYTVGVnZuNlNQRDJJSWItYTE2emFnODZNVDBDR0hXc0VMMEp6eVJNa3VrUGZiU1VvZ2REbTZQNnkyT0MtaWVjSnN6Sld5anpYWHRIek8wTDlYUmdZcGpPVGxpZ3VKTFHSAbwEQVVfeXFMTS1mb3d6UnU3cFBJYU9uTndKR3hOS2prS1N1S2lxV2Vhd0JNOVZlSG1fdU52U19KNk02LVhpTHFHWjlEaEp2M3lTTFJXaDYzR2pNOEJ6OWJwV1B3eWRtRkp4eFJacldoNVRNc0J0Q3BvV3ljdGo5bXhwM3BZR0VOQko1U3NWRk83VFh6S2xXQzBNdkp6cElMNHgyYkRpQ3RUSTBfOVNyVTMwTVU2Sy1LdkJXQ1hlRDhkSHlNaFVqMVJEN1BhR3BzM2JzajFWbEtSVDluZDMxUzE3eWNJZ1NBU1g5cXoxOHVLMFRGLV9vVEhITzgzenBjeVMzWklxZnowTWJJOXZ3WHNqWXpNNGpmcTF2YnlaTHpSWXNjTmhuOTgxMHNvTGhFYWVFZFdqQWljYnV3eHlLdndoMkRqLTlHMnRWclZhdS05MlVaal94d3p0YjZfN1dTQ21FQWVORElVYm0wczF6TlZKV05JY0tuRzNBR19hTTFialQwNXRQU2IwYzJwNzJGSERvRGtreGRlY2g1UThYdldUckZVREQzLUlOQWZmUWVSVnFUc1VKOGpGTW1DMUh5N2F4TGcwRVViY2dFc2JhNDBzZGRrZEZCZkp4R0xJeER2a1J0eEhwVHRDRm1rUG5iQ2VaT3dralREUTNxdjFoMjNvdGM4c1lHS1JEOF9SYVp4eS10Z242NEx1MDd5RTZOYkVHNDNHT3MyRWw2U1ZYTXNjODBaZGhIdTJsUlNpRUdickdpNmk?oc=5"
+        },
+        {
+          "id": "gn_57cd39c6b1",
+          "name": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQQVRCSDQ5bHY0c0YzSXNIdXNFbE5VdE5ud2VNVDdVWWctV0FEM21RMHgwWEwwNzZUaGI3VVRYbjNRbTNyaVl0MncxTmcxMlZTeFM5dlFBN0ZhZmw0ZFJLTjJOQ0Y1V01YS0dpSFVMcWlKcWx4N0VUSXZvSkhEOHItT2FSUHl5aS13YURmaFdHdjRVVHhpRW1JS1NubkZ1MVg2Nm5KOXlMQU8xSjlOR3FGTUxnVHJSRHc1ai1Xb3ptblotUVY2ZXpnRWVkYXBaZUpVSlZ1elJpMGZGLXF0SjFiY1pkblRIUHZiNmIyUmdCeXkwV2YyanhFZTJDQ3JoNWZMVWlxM1VzMzhHRVQxZVczTFg2eHBRcFFjTzlIOWhIQXJEYklDZkpfR1F2dlFfUnNXX1dsZldsRElkSlZMMFBKN3VSQmQ2cnlLbFR6VEtIRE1DRVVOQkdZRnRTdnN4ZmxMUFl1ZmxaY2RQZTUxUzdFcFpCQkNsZ1hRTGFOWENUSDliMXVGSmFOUTYwY0pmRzdsdVZTNWNRTjViTDkyTzVEM0NVTTljZ3dOdnFaNlhFVFlZWW9OUHc0YjN2Um54RzdfWFRoTjdnNDc2aTFIVlRWR3ZCYXBsY0xPYTVGVnZuNlNQRDJJSWItYTE2emFnODZNVDBDR0hXc0VMMEp6eVJNa3VrUGZiU1VvZ2REbTZQNnkyT0MtaWVjSnN6Sld5anpYWHRIek8wTDlYUmdZcGpPVGxpZ3VKTFHSAbwEQVVfeXFMTS1mb3d6UnU3cFBJYU9uTndKR3hOS2prS1N1S2lxV2Vhd0JNOVZlSG1fdU52U19KNk02LVhpTHFHWjlEaEp2M3lTTFJXaDYzR2pNOEJ6OWJwV1B3eWRtRkp4eFJacldoNVRNc0J0Q3BvV3ljdGo5bXhwM3BZR0VOQko1U3NWRk83VFh6S2xXQzBNdkp6cElMNHgyYkRpQ3RUSTBfOVNyVTMwTVU2Sy1LdkJXQ1hlRDhkSHlNaFVqMVJEN1BhR3BzM2JzajFWbEtSVDluZDMxUzE3eWNJZ1NBU1g5cXoxOHVLMFRGLV9vVEhITzgzenBjeVMzWklxZnowTWJJOXZ3WHNqWXpNNGpmcTF2YnlaTHpSWXNjTmhuOTgxMHNvTGhFYWVFZFdqQWljYnV3eHlLdndoMkRqLTlHMnRWclZhdS05MlVaal94d3p0YjZfN1dTQ21FQWVORElVYm0wczF6TlZKV05JY0tuRzNBR19hTTFialQwNXRQU2IwYzJwNzJGSERvRGtreGRlY2g1UThYdldUckZVREQzLUlOQWZmUWVSVnFUc1VKOGpGTW1DMUh5N2F4TGcwRVViY2dFc2JhNDBzZGRrZEZCZkp4R0xJeER2a1J0eEhwVHRDRm1rUG5iQ2VaT3dralREUTNxdjFoMjNvdGM4c1lHS1JEOF9SYVp4eS10Z242NEx1MDd5RTZOYkVHNDNHT3MyRWw2U1ZYTXNjODBaZGhIdTJsUlNpRUdickdpNmk?oc=5"
+        },
+        {
+          "id": "rss_9e7d7b1500",
+          "name": "syria.tv",
+          "url": "https://www.syria.tv/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AE%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D8%A8-%D9%88%D8%A5%D8%AF%D9%84%D8%A8"
         }
       ]
     },
@@ -761,7 +820,7 @@
       "sourceName": "عكس السير",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 5 ساعات",
+      "timestampLabel": "منذ 6 ساعات",
       "createdAt": 1798264950,
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQRXZzd1FCTmhPS0RHYXJLbXI4WWUtTHZqX0l6SzYtOWdyb3ZZM21nYWFyOTFYTC1Fc1UxZWpER3ViQ21CdVhqU3doWWpPajBIYkYzYnNmZGo2dWd1RU5FdVVZVHdDeGJYSjRQR2VTN1dKNGs3dDU1Q3N4MFZ5Z0tmRHNTQTVxWmlkczZVUE03LS0zU0JOQzJhNFRoc3BYb2tVVzhQamlhdHZRRlRhc2Q4ZUpTYlIyNGg1bzJmNG1CNHBVVkVCa1ZOMmdXM0hRVlVoOFo4ZjdBZTZzTkNtbFFqRk1tUk1HU3BxWGN6U1ZKYl9vNjFIazUtMEVVWHpZV0dZdC1rSVRxS3llUmQ3SVZITExhWFhES3NWWXVNV3pITVVzTWtEcks4ZkltN1VPSHViLW1MUmhWRE9Pb3cta2lvNE1SOEhwWHFqdTkyelpOUGVTc1hrbnpWemxJWkk?oc=5",
       "saved": false,
@@ -783,7 +842,7 @@
       "sourceName": "عكس السير",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798263269,
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQc2djUWg3T1hVOGJxRGVkamRjRlpLOEFuZGR2N19ncHRITnM1SmU1TFlQQWM3U3NfQnVTNGNvN0xqVW5DRHFiSDdGR0pWQjV5bUJrYnpGSnZFWEc1QXVoQ0psZ3NTLW03eWxMX2lnSS1Xb1Y1bDVkMmd5a0VfbWh1cVhQTkdzbXM5blh1SnY3NmdkeE1MQU1yNVQ5WEprLVBNNThwbjdnTWFNWU1rczNHU0VDNm1EaTRaSV85LU03TTV5bnZjdWdKeEFaTk1XZ2xwck94ODdVQmNaVWllMHc3bXIydy1hTXBobkJkWVN5V1JHOGhxazhnR2loZkpleVlHd0Z2NVYzbmlFNmRTVXFKdWw1cjl1T3JJenZvbVVKdmQ4X2ZiNzlYaDlRNllzV3FRWjZBQktPMTNrdGpTRWJuYVRIdy1EcGlsa2JnODJQcHdnWHlRSnJz?oc=5",
       "saved": false,
@@ -805,7 +864,7 @@
       "sourceName": "عكس السير",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 6 ساعات",
+      "timestampLabel": "منذ 7 ساعات",
       "createdAt": 1798261691,
       "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQYjFtYkNTY0dkMGEyM1ZpZE51SG5aQVUyeEpFR0lnU3lXWWtoRVN0T3ZNVlhEclNUUVN5Y1lzdS1BQWl1cE5VVmhpVVNJa3RsWWY1WWFfZ0p4Mnd3b0JUNEc0X1o1ME03ZDhDbm5YNDZIcWVIdXR5TklGb0kwb3RZNEctWTVmenNmMzFQVjk5M1lSWDI2Zlc1S1NkVDRKMjFTYVpFSTFFUC1leXhaZUwwSERYdDdvSzc1WC03dkY4aDZORm0wMVpNQjNZWTJILXIxOURGYlQtbnVuUm4tU2R2aTZXS0dXZDJaZldieXJ1UWxzeGQ5a1lIMjRSbUo1Nk9ubW4tUzNQNVlDWEFSSE4tUy1PVkZkOTNlaUdYLXlVd1Z0M0o5VmRqdkdHMl9JbndmRFhpVlFrdTB3cjhwLV9xZ1BZUVlEd01GNGdaaVgtQlc1dDJVRzRCck5ZcmhQUQ?oc=5",
       "saved": false,
@@ -814,6 +873,28 @@
           "id": "gn_10ef731fde",
           "name": "عكس السير",
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQYjFtYkNTY0dkMGEyM1ZpZE51SG5aQVUyeEpFR0lnU3lXWWtoRVN0T3ZNVlhEclNUUVN5Y1lzdS1BQWl1cE5VVmhpVVNJa3RsWWY1WWFfZ0p4Mnd3b0JUNEc0X1o1ME03ZDhDbm5YNDZIcWVIdXR5TklGb0kwb3RZNEctWTVmenNmMzFQVjk5M1lSWDI2Zlc1S1NkVDRKMjFTYVpFSTFFUC1leXhaZUwwSERYdDdvSzc1WC03dkY4aDZORm0wMVpNQjNZWTJILXIxOURGYlQtbnVuUm4tU2R2aTZXS0dXZDJaZldieXJ1UWxzeGQ5a1lIMjRSbUo1Nk9ubW4tUzNQNVlDWEFSSE4tUy1PVkZkOTNlaUdYLXlVd1Z0M0o5VmRqdkdHMl9JbndmRFhpVlFrdTB3cjhwLV9xZ1BZUVlEd01GNGdaaVgtQlc1dDJVRzRCck5ZcmhQUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "gn_a1873ae38b",
+      "title": "صراع الصدارة يشتد بين الكرامة وأهلي حلب في الدوري الممتاز",
+      "summary": "خبر مرصود عبر الإخبارية السورية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "الإخبارية السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 13 ساعات",
+      "createdAt": 1798241612,
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcVhOYkFDQXZ6a3hySThVSlhPRGtoTEQ0M0pmRHNHaFloUHBrRU5lSC1uTTM5N1MycWlta3hEcFpPNDlXSFVHcmFIajlLNVhYLU1zWGpNdzVZUWRWUHZ5elBEWl9IeWNQUFBocVM5RUlKRjRSbkZDMFJ1eTNxeEVxS2NYeUpnaEkzcVVESXFQam9FUlQyV0lmLTg1LVBsa1pHejJYb3lXVnBaOG53QzlkSHNmM05NbTV0ZkJTVlB0a2JsYS1DcUJPc1otS090QTRpZWFuNVlPLXo2TTA0dHJocEdaSFRjeFlacFp2QjI5eTNRYUtsR2pqSXh0MTVfbHRJY3UydjR3QXlmakpsOTIxLTdVU2VjUmFNZzExVURDVjF3LXI2Z01YZExyZ1JJUllVYUJIU3E5amI3bUlOTnZrRGZIOHJsZw?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_a1873ae38b",
+          "name": "الإخبارية السورية",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOcVhOYkFDQXZ6a3hySThVSlhPRGtoTEQ0M0pmRHNHaFloUHBrRU5lSC1uTTM5N1MycWlta3hEcFpPNDlXSFVHcmFIajlLNVhYLU1zWGpNdzVZUWRWUHZ5elBEWl9IeWNQUFBocVM5RUlKRjRSbkZDMFJ1eTNxeEVxS2NYeUpnaEkzcVVESXFQam9FUlQyV0lmLTg1LVBsa1pHejJYb3lXVnBaOG53QzlkSHNmM05NbTV0ZkJTVlB0a2JsYS1DcUJPc1otS090QTRpZWFuNVlPLXo2TTA0dHJocEdaSFRjeFlacFp2QjI5eTNRYUtsR2pqSXh0MTVfbHRJY3UydjR3QXlmakpsOTIxLTdVU2VjUmFNZzExVURDVjF3LXI2Z01YZExyZ1JJUllVYUJIU3E5amI3bUlOTnZrRGZIOHJsZw?oc=5"
         }
       ]
     },
@@ -883,7 +964,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 15 ساعات",
+      "timestampLabel": "منذ 16 ساعات",
       "createdAt": 1798229921,
       "url": "https://t.me/HalabTodayTV/144416",
       "saved": false,
@@ -973,7 +1054,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 16 ساعات",
+      "timestampLabel": "منذ 17 ساعات",
       "createdAt": 1798225386,
       "url": "https://t.me/MCAG1/16472",
       "saved": false,
@@ -1012,7 +1093,7 @@
       "sourceName": "الموقف الرياضي",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798223753,
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNkY4XzhYZmY5SUVzSzRwWWp5cHhvclEtc0lnX09idGJhVlRJOHltdzN6ZE12UGw2TDNFMzROUU5RdWZETEZIRDJzbVB3cUU?oc=5",
       "saved": false,
@@ -1021,6 +1102,33 @@
           "id": "gn_b366ba3823",
           "name": "الموقف الرياضي",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNkY4XzhYZmY5SUVzSzRwWWp5cHhvclEtc0lnX09idGJhVlRJOHltdzN6ZE12UGw2TDNFMzROUU5RdWZETEZIRDJzbVB3cUU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "gn_0b7e56a4de",
+      "title": "بدء المرحلة الأولى من مشروع تطوير مطار حلب الدولي",
+      "summary": "خبر مرصود عبر منصة تأكد (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "important",
+      "sourceName": "منصة تأكد",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 18 ساعات",
+      "createdAt": 1798222980,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTZSYzFWYXZfaFVjUEhDSFFWdWxseV80YUREaURZQTFqT29tRU4tcGxlaWdhUnBuaW81VE01bWRYRHJvSm5tUEd5b1FGQ3hJS2ducGJOelBLcy1Mc3czWW1OWGtCVEJOaHdURlZhN3NRZElXQnA3azU2VVI4MjZYQ2k1RkgzbHdR?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_0b7e56a4de",
+          "name": "منصة تأكد",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTZSYzFWYXZfaFVjUEhDSFFWdWxseV80YUREaURZQTFqT29tRU4tcGxlaWdhUnBuaW81VE01bWRYRHJvSm5tUEd5b1FGQ3hJS2ducGJOelBLcy1Mc3czWW1OWGtCVEJOaHdURlZhN3NRZElXQnA3azU2VVI4MjZYQ2k1RkgzbHdR?oc=5"
+        },
+        {
+          "id": "gn_0b7e56a4de",
+          "name": "منصة تأكد",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTZSYzFWYXZfaFVjUEhDSFFWdWxseV80YUREaURZQTFqT29tRU4tcGxlaWdhUnBuaW81VE01bWRYRHJvSm5tUEd5b1FGQ3hJS2ducGJOelBLcy1Mc3czWW1OWGtCVEJOaHdURlZhN3NRZElXQnA3azU2VVI4MjZYQ2k1RkgzbHdR?oc=5"
         }
       ]
     },
@@ -1034,7 +1142,7 @@
       "sourceName": "MCAG1 (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222694,
       "url": "https://t.me/MCAG1/16465",
       "saved": false,
@@ -1073,7 +1181,7 @@
       "sourceName": "Lebanon Debate",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222594,
       "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxQSzdYMllQUHpyTGpyTml5cWVDeUFSM3U3WWhzemtuUUFVUVhIV2ZPTTVBRTlvcEhUVENGUmhxck9NVVYtVFZ6Q29RbHQ0NEdsVHl4OFRmLW9IajBKNF9Ga3hFMUhXTk50TDhkUlRpRS10WDhNMVFIeGVDUV9xYXZfcERRNjVrVXNkbFA0VExDSGpNTzk0VzR3RGlKdG1YbEd0UFpCdnVmNjdhaTdQSE1lUmtwTVBhWGszS3dyU0tFb0lYM2RIWXdKQTlDY0FfZm9sLXZIeG0yRnV4YjRHcHNsVDU2V2wydFdjTGhDMzlYTGxBTHBnbFBhVElkT0hiWWVxTzd4VzJzT1U5cXpTckN5S3lLZlMyNmhEM3NwVERCendPYlhocXBweDVzajk1OXRaQktrUlBvZDI3blhXNjBPQWZabDUzWEVhb21tLTRrV2NZSzNKZU4xaFE3NHVSLXRZd3FRT3I0WDY2V1dkb0FlY0hLcG1na0N1ODRYTE9vQzl3OUNwQ3BQcVJ1bVNneUVUMV9zTDVQVDdoejFWSUxDTjVyMHg4a1lNdmlyLTRnOC13d0JIOTBjTGlsNHdBZkFuUXJTaEVtNlhrdXds?oc=5",
       "saved": false,
@@ -1095,7 +1203,7 @@
       "sourceName": "صحيفة الوطن السورية",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222503,
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPbnAta1BKLWNvQWNNWGFEUkJPeWRyTzFRSWhaZjdTMDBsOG4yeTZGbEFiaUZZdjNET2U2Zk5TVEdGUGJYd1oxTjNYNkJCaUs3MFNUS1NNT2RVV19aTFZJdi16LVEzWkh3cU5rbEJiU3g5WGsxMktMSnV5cTVsR2RFRmNEci1XR3gyaVAtdlpMMUtLblJaOTJhUkhja2ZPVVozRlZLd2J4Z0Zib3BkanczZHNQZDRLa1JyaHpQNmxPTUhnX01XeEF3a3pONFRBazNaWkFaNWxEbVNnSFU2b3lCeXM1MmFZcUxDTGhwNnFmLTYtd2l4bkE4cFkyMWdMbGpqRkczcVlxZUU0TXpjaHpOWkRBTkpVN3ZBeUt3OGVDUVU3SFl1U3lNMkhxWTV0VUhSanZFQmlLWQ?oc=5",
       "saved": false,
@@ -1117,7 +1225,7 @@
       "sourceName": "حلب اليوم (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222165,
       "url": "https://t.me/HalabTodayTV/144415",
       "saved": false,
@@ -1151,7 +1259,7 @@
       "sourceName": "محافظة حلب (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222035,
       "url": "https://t.me/AleppoGov1/15662",
       "saved": false,
@@ -1185,7 +1293,7 @@
       "sourceName": "Copts United",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 17 ساعات",
+      "timestampLabel": "منذ 18 ساعات",
       "createdAt": 1798222020,
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iTHZ4UG5ZT2RBYW4tQ2VIRFE3RzhvenZ2Sk9PS3ozaVg2aFpTcTFScXZONmNtdFZsUTMyNGoyd2VTZjRBbndjYVhBZ05ERWY1ODNTQzhMa0lJYnZ3NEtROVdJYXhUYmM?oc=5",
       "saved": false,
@@ -1231,6 +1339,11 @@
           "id": "gn_5ba49e4325",
           "name": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQdm9JMWZvZWRmVENsS0tTM1ZjUHhBbjVWVkR2VEFFUkdiMU56UGZWaGQzVU5vejVXdF9CdXRjWUx1QUVSVV9VcWhRamZsLUpLTkdKYjhnal8tbGRlTkhrUXBCVC1ibFpYYlp3ME05YzhvclYwX2plc2ROUFpTaEJlNnFBVnloR0Y0X0VIbW5iSkxRVE9zbWJiZDB0M1dndlE0YnlKazJXdlJvU1pHMFQzTjJZcHZEa1VNbDQ2X0tBZk9hZ3dhTG0wa2drdmRac2RPekRpRFJVZVFXc3c4bmtXU3IyWi1CbGMtRG5UZlI3SW40NjBfT05xMklHY2Z4RUpuVkdlTlJpWURkXzh4M01CbnVtcVRwTXM1QTA5TnJ6c0tIanRWdVR2OTlyZXVjQ0VSU3hPcWdTYUFjeDlUdmV5NDEwdzVGX1dxNEh0dGU1a0VHWnI3THFGRGNsbjdScDR2Y0ZsT2EtOXpSclItcjJqN1EyTEFwOUtNWVgzSkdZcVBzVmNQQjlLX3NZWEJBd1YwRjZBQjNRUVRZSGJwcW1zM3BrNUNLQXF1YTRHWlItYWtGUFFFaWhzSzRJQ2dELTI4RW9yYnpSc1NrZ1FDUGxScjFXQmlUN19QQndDamktRERVRGRvNmdlYXVPRnJTdWNhbklycU1odGp3Q0hGanZpX090UXJ0bUlNQmd2ejdFQW5CWlc0a3ZKOGJlOXhKSmpOWXp5TzF2WXg2anc4LVY40gG0BEFVX3lxTFBXU2pFTkROUVpkLVUwRXFsZmkzamIyX01kLTVQRmVTYU9XM1VpWWctaDQyaldTTk1ESGZTX3Q1Q0dyRlhNb3YyQ1ZiUVNXR0xrS3ZyNzc0WDZJV1dTeVZVWDlDNWpSVUdjeGRfX0h1amZTRVF0QTVmZGwzYzVKaWYzdVlYU3czT3g5ZXNBbllidUhySmkwYXYzcDB0Nlh6SmtCblZXQU52b1FiQUVvSEtyME5ZOTRWUy1qbWZlZ09peWdZUUtKUWlyRXNsaXozamU0czFQaU8wSGJ2amFtUFNqX2tQVldjcTh5V2xzaW1ndUR1M0VTcFVaRjZ4V0VUM09obTc5WFZ4bDBlWFpubDhuZVV1X2hEZjVxVUE5N0huZEt5WTZ5SFlsd1NQeWlUa2hvXzBDYXU1MlBSTzF4dU1sYzRVUDF1UDNvemxhcHZhbUtMVXRPZW5hZGpzSGxBa3FKLUhzUng2RzRvam1GcGNOcnFHVzJ5WGc0X01WTzlCbktZQWdHRVJ5T05aSkFscFo1ZXAyRVFqcno2V2s4NUZ5NDFoR3dURk01LVQxbVFmTVRtZFJCN3AwRHQ1aXBtZzRrOE5MczlRZDhhVmRveVhKZmRCZjhFUjcxNlBwT1B4eC1sQmwwamZ4T1VobTFuc2hySWw3RDVKLWRPMEJCZjFNVjBWSkFZeFdCWWZ3Wmp4Y1JzM3FWMktCd0pnZjdzcVJVMkRtTjFjMnlrZHBVNEV5RmFQNA?oc=5"
+        },
+        {
+          "id": "gn_5ba49e4325",
+          "name": "تلفزيون سوريا",
+          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQdm9JMWZvZWRmVENsS0tTM1ZjUHhBbjVWVkR2VEFFUkdiMU56UGZWaGQzVU5vejVXdF9CdXRjWUx1QUVSVV9VcWhRamZsLUpLTkdKYjhnal8tbGRlTkhrUXBCVC1ibFpYYlp3ME05YzhvclYwX2plc2ROUFpTaEJlNnFBVnloR0Y0X0VIbW5iSkxRVE9zbWJiZDB0M1dndlE0YnlKazJXdlJvU1pHMFQzTjJZcHZEa1VNbDQ2X0tBZk9hZ3dhTG0wa2drdmRac2RPekRpRFJVZVFXc3c4bmtXU3IyWi1CbGMtRG5UZlI3SW40NjBfT05xMklHY2Z4RUpuVkdlTlJpWURkXzh4M01CbnVtcVRwTXM1QTA5TnJ6c0tIanRWdVR2OTlyZXVjQ0VSU3hPcWdTYUFjeDlUdmV5NDEwdzVGX1dxNEh0dGU1a0VHWnI3THFGRGNsbjdScDR2Y0ZsT2EtOXpSclItcjJqN1EyTEFwOUtNWVgzSkdZcVBzVmNQQjlLX3NZWEJBd1YwRjZBQjNRUVRZSGJwcW1zM3BrNUNLQXF1YTRHWlItYWtGUFFFaWhzSzRJQ2dELTI4RW9yYnpSc1NrZ1FDUGxScjFXQmlUN19QQndDamktRERVRGRvNmdlYXVPRnJTdWNhbklycU1odGp3Q0hGanZpX090UXJ0bUlNQmd2ejdFQW5CWlc0a3ZKOGJlOXhKSmpOWXp5TzF2WXg2anc4LVY40gG0BEFVX3lxTFBXU2pFTkROUVpkLVUwRXFsZmkzamIyX01kLTVQRmVTYU9XM1VpWWctaDQyaldTTk1ESGZTX3Q1Q0dyRlhNb3YyQ1ZiUVNXR0xrS3ZyNzc0WDZJV1dTeVZVWDlDNWpSVUdjeGRfX0h1amZTRVF0QTVmZGwzYzVKaWYzdVlYU3czT3g5ZXNBbllidUhySmkwYXYzcDB0Nlh6SmtCblZXQU52b1FiQUVvSEtyME5ZOTRWUy1qbWZlZ09peWdZUUtKUWlyRXNsaXozamU0czFQaU8wSGJ2amFtUFNqX2tQVldjcTh5V2xzaW1ndUR1M0VTcFVaRjZ4V0VUM09obTc5WFZ4bDBlWFpubDhuZVV1X2hEZjVxVUE5N0huZEt5WTZ5SFlsd1NQeWlUa2hvXzBDYXU1MlBSTzF4dU1sYzRVUDF1UDNvemxhcHZhbUtMVXRPZW5hZGpzSGxBa3FKLUhzUng2RzRvam1GcGNOcnFHVzJ5WGc0X01WTzlCbktZQWdHRVJ5T05aSkFscFo1ZXAyRVFqcno2V2s4NUZ5NDFoR3dURk01LVQxbVFmTVRtZFJCN3AwRHQ1aXBtZzRrOE5MczlRZDhhVmRveVhKZmRCZjhFUjcxNlBwT1B4eC1sQmwwamZ4T1VobTFuc2hySWw3RDVKLWRPMEJCZjFNVjBWSkFZeFdCWWZ3Wmp4Y1JzM3FWMktCd0pnZjdzcVJVMkRtTjFjMnlrZHBVNEV5RmFQNA?oc=5"
         }
       ]
     },
@@ -1244,7 +1357,7 @@
       "sourceName": "تحت المجهر",
       "sourceType": "موقع إخباري",
       "sourcesCount": 2,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798220192,
       "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxQWEZITVM5RnhPOWJWbXZuMGtkTUxabHNqdExzNHhsVHl2MXVSQ2hWWUtueGxfOU9jRlRDcTR6aGhWNkJzX3oxYTViNUpfa2oyVmE5bTROVGRrTVV0NWpwSEFXYXJCLWtSTTJHV2E2M2xKNTk0VWRvQ3ZzblNSWWdGZ2hZaDVEd1k3LUdieGxkeGpUVVVTbldhYVBhZENJNFVDX0tvbmhPZlBvVnNHQnZaR0drZnk3VWwyWmt2Ujk5a3NyY2VVSHFOZmdmZ3pjYzVHNkh4ak5yVVl6VHNpNW9OQkxrbEd1NTdjVk1sdFAxdkpWM0kxZkphNDc5MHlkeGE0NzFnQ1d0WkVVaEhZa0tCMktWYU9CdTdwTm81Wi1qZDBOV1RIaEZ2U3BxLTRDOEZ6cHJMdHZ2VTJrbmgwRnZ2V1FnTXZIOG9HZkg5SzVhcUIxX1d3RG1sT0R5VExoNTk0ZG40YWF1Zmp1Mzd2R3VqLWd5MWJhQ1VhUEtWcE5zdTk2RHFBc3p5TVg3YndhZ1ZrTF9qV0FLSTJrbExKaXYxRG1laTRJVVlMYldnb0dWQXhGMldhVUNjUWF3NmFXZF94WHhuaDJ0RUV1SGFNQk85OEJKWUhxM2tPVEgtMVB1eXZMSGd6NXVPVU1QT2lZdlczakx6dGl6dTNqeW5NdXVJaU5IZC1ycW9UNjd1ZW01N2NvSV9jTmVFS1cxa2cyVXBFYnY0?oc=5",
       "saved": false,
@@ -1253,6 +1366,11 @@
           "id": "gn_c83b3ae825",
           "name": "تحت المجهر",
           "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxQWEZITVM5RnhPOWJWbXZuMGtkTUxabHNqdExzNHhsVHl2MXVSQ2hWWUtueGxfOU9jRlRDcTR6aGhWNkJzX3oxYTViNUpfa2oyVmE5bTROVGRrTVV0NWpwSEFXYXJCLWtSTTJHV2E2M2xKNTk0VWRvQ3ZzblNSWWdGZ2hZaDVEd1k3LUdieGxkeGpUVVVTbldhYVBhZENJNFVDX0tvbmhPZlBvVnNHQnZaR0drZnk3VWwyWmt2Ujk5a3NyY2VVSHFOZmdmZ3pjYzVHNkh4ak5yVVl6VHNpNW9OQkxrbEd1NTdjVk1sdFAxdkpWM0kxZkphNDc5MHlkeGE0NzFnQ1d0WkVVaEhZa0tCMktWYU9CdTdwTm81Wi1qZDBOV1RIaEZ2U3BxLTRDOEZ6cHJMdHZ2VTJrbmgwRnZ2V1FnTXZIOG9HZkg5SzVhcUIxX1d3RG1sT0R5VExoNTk0ZG40YWF1Zmp1Mzd2R3VqLWd5MWJhQ1VhUEtWcE5zdTk2RHFBc3p5TVg3YndhZ1ZrTF9qV0FLSTJrbExKaXYxRG1laTRJVVlMYldnb0dWQXhGMldhVUNjUWF3NmFXZF94WHhuaDJ0RUV1SGFNQk85OEJKWUhxM2tPVEgtMVB1eXZMSGd6NXVPVU1QT2lZdlczakx6dGl6dTNqeW5NdXVJaU5IZC1ycW9UNjd1ZW01N2NvSV9jTmVFS1cxa2cyVXBFYnY0?oc=5"
+        },
+        {
+          "id": "gn_c83b3ae825",
+          "name": "سانا",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE53OFVCSzdiVnpENG9sNXdJbnUzODVvWmhucVF1eGhxWTVlVnZTTWNBeDEzR3FkRnEtTFN4TUZjMHNGb0RC?oc=5"
         },
         {
           "id": "gn_c83b3ae825",
@@ -1271,7 +1389,7 @@
       "sourceName": "تحت المجهر",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219903,
       "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPY1VRVEwyMjgzamJhWjFQZ1lkUktKVUI3WmxDRVBZTVdEbDh3cEw4anE3OW15ZVpMNUxMdGIteHJHRzItS1hlMjhDS3p0Si16cHAyZnBZVmVtWTJIQk5HYk5yWjd0aGZGZUVIMzNlOU9ydFU0Z2dITEQ5bDM3NzlMWWJSTXRPZHpYYXExdm95YVFWSW4zWlBrZkJLWlRiMndveEhOYzRjV2ZXRmVNdWljYXZYT1Y3OU05VXZHaldxQXIzQVgzU0dTZzhkWVdKbHdDQThFell4S1FHYWpjbE5LSzJkeFEwVURqejhYVzJfa3N6c1NJSU1vNkt5cTlOM2JkNnNRMEVXTDJ1MHRJa1ZNZnczb0tEYWU4ci1kVUxTWG9VU2xiMk1IVlNiczhlaG1kYW9mY3R5ekNnVVU5aWo4NTRpUVIyQllUd3hfVnFTSkRQOGIyWVVqaVpXUGpjU1o0azRVT2N5MHBTOEdXOGlIRHRQcm5rN2xwN25NSURfeUEyNUkyVHlSVlNMdlVIaEJUWnBpTm1mZzM3N1pCVUFwaGdPSURrM2dFa0Q0MDh6YlF3UHNTTnpDQ0NqTXlMci1jN3c2dUVOZmdQdmV1dF9kbGVEb3E5UGFBbDlERUxCbXNUejBjd1Vodmd1aUNpUFdsTjE1NUNkUDdkT09feUZfVFJCeG1zTjg5dTRPeEtodWc3LTJ0SEtfd1c5c0MwZFBMSkc0RldPN0lXb2dqTnhscXJBVi1qNFFnVnRqWXVrMlB2V2N4TEdIRnYyblI?oc=5",
       "saved": false,
@@ -1293,7 +1411,7 @@
       "sourceName": "winwin",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219751,
       "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQMVZQWFVxZ0JnRW9pTWZRNWM2SEVZTlFwR3BZb0xDREV4TW1OeUp6d2hGVjMwVlZqWHNtVC1SY3hQWVF6WlM0UHhlWGJqc3FBWElVUGVHQlc3dGZXQXdvVXJadVFnX1NMVGFmZmNFOWZUczhxSEl2M1lUcVNYcmFzNlNWaEotZy0wMk9GcFhHRm82dEIzZ1pKSWdpMEJGLTVXQzVwVmZiZFJqbXZURlRRdjVudHludUJRd0k3TEhRN0o3VHlWQkhSWUMyOXhNVDFOT3dpWDNxY0pRRVhrUGptVW1lRmpFT0JwNTFkak1YYkdvWlNNSGs4TXRtNkgwSm5VLVZpejJ0TmdMX25SRWR1TVN5Z3VTMmJoODNnN0cxQkViRk5VWndfUnU5QTBJMThJN0UwV1dMa0pVZHhBZHgtU1pYYm5pUGJLaHJpYThxeXZIYlFibEVhWTZseHgzX29IVjNtN0U5eWcxMmJnNnl1TlRXSVI3M3ZVVFE2dFA0enBBODM0OWpvTnRBbC1Edk5YMkZoaHdpRWRyUVozOHNHOEFncUFsVEEwUkFCam1jNk1FWGdaRllGUGoyVFBYcDdmUDZETXhWSmM4VjZVTEFNSXVXb1dhQ0dQN01GNTdtOWtRdFpmMmI0bUlzY290T2tHZ2ZzNmVGcw?oc=5",
       "saved": false,
@@ -1315,7 +1433,7 @@
       "sourceName": "تحت المجهر",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219684,
       "url": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQVHZHQkR3WExVb0t2Skc5LXhjR1g3cHJrLWdFZmJwWGhod1hoRFRYM0xKWk51cGNrcXlib2FxcDV1UjFvb0pvdEZfMGs5dVpCbTEzS1ViSWZaWGRDUDdKczU5NVRwU3JWZ0lBTERvLWxzbHU0bU9rR1ZmTnJXVW1xTUhNX2QteXEzNUFFTFEzXzcwS1o3NmlSaVpwUkRXblBoT195MlUwVlM0LWZvaDNCeV9qOGcwZ1UtWHNWT3VZLWt1LXRxMEZtazNUaTdrVWNuT3BIMHhRSlA0REo5YzljME0zSHNWOGVCaExGYlRZYWIzNmlKM3VDeHF6bGgydzdSVGtlbTdETEJ2aEs0MTQtNmNLQUQ5cG9WZFVVOGJPb0NMM2dveFNjRENMdjRMZGsya0J5WFhjajNqWk9ZRllORm9pdG1mX1VOdGhLTFQ4VTFfVG8wU2pvQlktU2JEcG9razBDWTBFbFhoUk1McG9GbThveFdKeXVneXFjMHRCaTR4OFpMQ0JJQkl6V2JLLUJyTnZ4SnFPaW13N0RJaDc3RkxMMjk4T0RMak1YRUR1RFAtNEt5SE42RXV0OGhZcEQ2bW93d25yZGcteW8zZEI3Z3QtSmxGNncwdmV2amtTbUxuQTFQWExEZm9pc2dGdlFvUzRLVkVBZm1hR09NdkxtUkNGSzVJeWtFT3NlOVNYQ2FJb0lpdU55RFlCWnRqbmNQRE5mNXNrVG9NMXk2WUIzUFJHTmUzclNNb0sxRnpaNFJmZUdGeXc?oc=5",
       "saved": false,
@@ -1337,7 +1455,7 @@
       "sourceName": "تحت المجهر",
       "sourceType": "موقع إخباري",
       "sourcesCount": 6,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219511,
       "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxNYk5BNzY4NWRpRjFxOVlSTmZkZHYzNzM5WHFWa05sOWE1T2JNZ1ExeVVVR0JIZ2Rvc3o3MkVvVjY2S1hMQ1g0dHlIelRFMDhlZndiNmtURnMxNk1BU3dzVEdEYWlHMnkwTHJNZktsQWsyeEdVekVMSlRHcDJPdC15a3kySnU2REl3SHhFQ1dhVjdBUG5taVdaSzd5dU80YzA0UXpzeFlMWjRGZ2otdDB3LUQzMnpVeDl4SEVINk95dU5uVUtpVHR5QnN1ZnhnSHFqS3dnVktqa0JId2FhaDl6U0VnVHJqdG5ORUxoV3lneE91UjJiaU1tTG0yT1ZPZnhhRHpMbmxobllSUGFjN0hJdDFOVV9QWEVnT19OcV9zLVc0aFM2dGxIQTd0MnR0Z2d5eEVCdWZKOV9OYl95SnJNeUdlSnNRYjJ6UFJZdFBIdFI1V1JERmV4NzdoRXFJVjdXY2NkOWlJaDdHU0JiZDdKcEdteGdxNkJiRDVmX1FZb19sa1RQckZob2lXZ21IdzVEdEJIbDNfdzN1VXNYQXRkak93dFdTcmkxRHlLaVp5dENYc1p6Y2NGTVJ5UkxlckpUZEIzd09wRWFCcno4bkJHQmlGc05QOWxyMEpmeDJkbmRXSFpyLVJ4LU5DekxrTEswcnNyY2tjcml0ZXZ4a3ZIOVZJdEtLM04xQkNSVzhIM2ZkM3NrNGxDem95MHBUbEhzMTdBcC1YOEhrZE94UkxXUU1QcXh4Mm4xZU5XWg?oc=5",
       "saved": false,
@@ -1384,7 +1502,7 @@
       "sourceName": "دير حافر (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219326,
       "url": "https://t.me/derhafer/1688",
       "saved": false,
@@ -1418,7 +1536,7 @@
       "sourceName": "الموقف الرياضي",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219093,
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFZ19wRVNlYkFQb0Z2bUdtVzFEOTk0MHEzdXZMS3VQRGhXS0VibnpJa3l2S05JUjk5NjBsVzlHQXZuMExpVFVYa0NlQ3R4UWM?oc=5",
       "saved": false,
@@ -1440,7 +1558,7 @@
       "sourceName": "الشرق الأوسط",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 ساعات",
+      "timestampLabel": "منذ 19 ساعات",
       "createdAt": 1798219077,
       "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQUlROZGdoMlVJQTdJU1YwSTlWZlhqZjhaTUp4YlJhNmtHVGdhUDZGMDAyN19YdlZhWllta0RnN2JUcVduRTBkWEQweFg0blMydmQ1T08zTktsZTdzazh3VjYtSWxRNXJ2cHQ4ZmhkRHYwMjJ3OWxfM2YtYnFOelpnX0VDX3lxWmxPYkdSSTNGTUd0N1lqVlZuQ0QwbDZJZktKejUzVDZESGp1TWlVVFE4TUJFUnJZUXdUOF84ZmJLdlNtU0hjWEhXcDZkNEt3UzBjWFFhOThtZmE4NDlXMXZZaHlvd2NlWWlaaEhOa0tlcEVHajlGX2lHNm4xUUgwRlF2SUZ4ZmpoZ0ZCU19HVnRGX21LTzJqVlRpVTFFblJjWU1UZkdUSG9INzM1bDcwcmJsSjNRV2s1YWpjeXpUc3N0a215cTFWclcybHplVXlEdEVSNVlpMlV5Uy1QWW9mQzlpQUdTaDlJR2tUN0t2UUpoRmY4YjRsa24wV20zVVdZTnZ5XzVHZWwzQ1I2azhDWjRKSkdaRExKRUpKeTlSZnNHY0l1VldQR1Ztd25GdWl6YVpPOVVUQUhMSW5xMkVuUk5fYjFRalpseUJCZjhvbERLcTNYVGhlVXcyNjhUVWRHV3Zuc0N6d0RkMWFuaUV6eUE2c0tvS2tUajBodzNDYThDblB4c3lvNDRGSGF2M1EzSmh6NVVwdmhKYlVhWE8yX2w2YWFocmFZZw?oc=5",
       "saved": false,
@@ -1496,7 +1614,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798216818,
       "url": "https://t.me/albaldfm/6965",
       "saved": false,
@@ -1530,7 +1648,7 @@
       "sourceName": "Elnashra",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798216633,
       "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPVzJENzh3SVl4YmRpUVBGOWlkVlRQNEhQaEs1eERJSU9LYVEzMmRSbVB0TS1DVnN2UlY1d0l5UW80Y3Q1MF9UWWJqVHF5QkRDWENGbTJGOGxzcVhqYW14ZXkyOFBabE16TnQ1YVdXVGs2MGZONUJzN2lwdWlnTkNocGo4UXlmbF9lT2Z1NW55ZkxNWjNpQzhETmZzUzhfTkJrMnFwWWdhTUIzU2c3N2I4RmMtTDFnQXkyTWNrWWtuNjJXbmJtYkhrNXVrXzdxU0tOemo0SzZQMV9qNi1hTXRFN2hkWWhOUy1aYlI1ZUhXY2ppLWVxa2s3VS1yRjlLbDFVNVpVVDZSdnVLSXVjVkVCQ0FOUFZHbUNNUkZFOVVsdEoxa1laeEozVVA1djJfaUk2NlFDSzhHU19lOWUwejg4SkIyMUxuV256a1I0dllNTlRFRjFlSm5qUDlvamVhakpfVXhlcWw1Zktpd0xRRkh0QTJfeVNjRm9KaEl5TnZva05LWW93ajhBb3BVVHlUVTNIQ2cxdTNib3Z1Y1UxaFM3a0VHUDJkVnY0Q2NGeDZwZ2Z1SThYOHZB?oc=5",
       "saved": false,
@@ -1552,7 +1670,7 @@
       "sourceName": "الموقف الرياضي",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798216530,
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15dmRWanVEcHg2c25jaHBKS3RvRmtIU0s0OEJGZTFkMG5rTHRLMDhqcVIteHVGRVlZME9wWDJRSWYxWnlSOVpYYWJPZVZnZEk?oc=5",
       "saved": false,
@@ -1574,7 +1692,7 @@
       "sourceName": "راديو الثورة (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798216371,
       "url": "https://t.me/RadioAlthawra/33391",
       "saved": false,
@@ -1607,7 +1725,7 @@
       "sourceName": "www.winwin.com",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 19 ساعات",
+      "timestampLabel": "منذ 20 ساعات",
       "createdAt": 1798216347,
       "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNRGlDaXpZQS1xaEVMcUN3RzhkMHFLYVJyUFNOZDdzamlUMk53UXdwenhRaXRCbmVnb1NBbzRENlBqV0NJS0dJai0zWGsxUGtFSExnWDVZVnctcE5WZm5kTWhFSWlERWRaXzNCYTh3bEZQLVdueWluSE1xRy1NeE1LNkZYakhLU1BzcGZiVDROY0N5cVV3MG5iMUVfcldVcWw3OFh5ZXVWZnRkSGhaa25qTTZmSHhyMVgtVF9NYktlaTNCRkFUbEJwalNGZjRHUkEyN0thTm5NOE5CMUtreVpQaDRuRVJhbmRyWDRKRnNRdVkwYXNPRFhIOW9wa3BQVkU1NVpqM1lqck04UDNiaG42N0JuV25xRHpVd0NLUkhPdkZIcnViN1Rjc2NFTy1BYUJMbWZnbmJJMGpCZHBaSmtlZXdyeHBYbVFNNkpEY280Q1B4cUpISm1qaUNINGZ3Q0o3a0hLOFZTb3NrSVRDMmNLb1k2VFNBNWNRZTYxQVRyQjhnSlR5VGRoWFpSb0ZCMlZTVmRLR3IzYnhIQ0VRSUl3WnpwVnRHYXJiVWtVakZBWWk4cE1tRlZPX1hna01CZ25jVlN3dUJETHIyb1JxVkt4aUJDUTVicE1MLVZpTlBMQ3lKd1VEREExM2dxRi1ueHlDR3VXdVdHZ2M5RjRDdWUzUE9R?oc=5",
       "saved": false,
@@ -1616,6 +1734,50 @@
           "id": "gn_b590422d4a",
           "name": "www.winwin.com",
           "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNRGlDaXpZQS1xaEVMcUN3RzhkMHFLYVJyUFNOZDdzamlUMk53UXdwenhRaXRCbmVnb1NBbzRENlBqV0NJS0dJai0zWGsxUGtFSExnWDVZVnctcE5WZm5kTWhFSWlERWRaXzNCYTh3bEZQLVdueWluSE1xRy1NeE1LNkZYakhLU1BzcGZiVDROY0N5cVV3MG5iMUVfcldVcWw3OFh5ZXVWZnRkSGhaa25qTTZmSHhyMVgtVF9NYktlaTNCRkFUbEJwalNGZjRHUkEyN0thTm5NOE5CMUtreVpQaDRuRVJhbmRyWDRKRnNRdVkwYXNPRFhIOW9wa3BQVkU1NVpqM1lqck04UDNiaG42N0JuV25xRHpVd0NLUkhPdkZIcnViN1Rjc2NFTy1BYUJMbWZnbmJJMGpCZHBaSmtlZXdyeHBYbVFNNkpEY280Q1B4cUpISm1qaUNINGZ3Q0o3a0hLOFZTb3NrSVRDMmNLb1k2VFNBNWNRZTYxQVRyQjhnSlR5VGRoWFpSb0ZCMlZTVmRLR3IzYnhIQ0VRSUl3WnpwVnRHYXJiVWtVakZBWWk4cE1tRlZPX1hna01CZ25jVlN3dUJETHIyb1JxVkt4aUJDUTVicE1MLVZpTlBMQ3lKd1VEREExM2dxRi1ueHlDR3VXdVdHZ2M5RjRDdWUzUE9R?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tg_ALMHARAR_66ac375271",
+      "title": "#طقس || حالة سريعة من عدم الاستقرار الجوي على شكل أجواء ماطرة على السواحل وشمال غرب البلاد (إدلب وحلب) تمتد شرقاً نهار السبت بمشيئ",
+      "summary": "#طقس || حالة سريعة من عدم الاستقرار الجوي على شكل أجواء ماطرة على السواحل وشمال غرب البلاد (إدلب وحلب) تمتد شرقاً نهار السبت بمشيئة الله تعالى. 🔵 خدمة شبكة أخبار سوريا الحرة العاجلة || اشترك بقناة التليغرام 👇",
+      "regionId": "aleppo",
+      "category": "emergency",
+      "urgency": "urgent",
+      "sourceName": "المحرر (تيليغرام)",
+      "sourceType": "تيليغرام",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 20 ساعات",
+      "createdAt": 1798214796,
+      "url": "https://t.me/ALMHARAR/99799",
+      "saved": false,
+      "sources": [
+        {
+          "id": "tg_ALMHARAR_66ac375271",
+          "name": "المحرر (تيليغرام)",
+          "url": "https://t.me/ALMHARAR/99799"
+        }
+      ]
+    },
+    {
+      "id": "gn_7bd5cfbcfc",
+      "title": "العثور على مقبرة جماعية في حي الشقيف بحلب وانتشال رفات بشرية",
+      "summary": "خبر مرصود عبر زمان الوصل (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "زمان الوصل",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 20 ساعات",
+      "createdAt": 1798214572,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubGFzMk5YZDBwd2N1aFEzeXJMdzNQLWtlc2tYdzNhNDZuSXFQcWhqWDFiOHJuamlOZmRTLW83dmdvVVljUXpTTzlNaWFSNGlRQjMzTkU0R041dw?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_7bd5cfbcfc",
+          "name": "زمان الوصل",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubGFzMk5YZDBwd2N1aFEzeXJMdzNQLWtlc2tYdzNhNDZuSXFQcWhqWDFiOHJuamlOZmRTLW83dmdvVVljUXpTTzlNaWFSNGlRQjMzTkU0R041dw?oc=5"
         }
       ]
     },
@@ -1673,7 +1835,7 @@
       "sourceName": "قناة ومنصة المشهد - أخبار العالم اليوم",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 20 ساعات",
+      "timestampLabel": "منذ 21 ساعات",
       "createdAt": 1798213220,
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeWFQZFhEWmFnVTJlTDNzYU83eGpSYTMzTmk0c014RU1mMzNfSDhKZUZYemFvZU4zakdES2pVZWlmZVdEZU5xUGJCS0RxelBYeXctR3M5UkJCeUNFTEprM1FR?oc=5",
       "saved": false,
@@ -1774,28 +1936,6 @@
       ]
     },
     {
-      "id": "gn_1ce3fa9fb9",
-      "title": "الكرامة يقلب الطاولة على الشرطة وأهلي حلب يفوز بصعوبة في دوري برايم للمحترفين",
-      "summary": "خبر مرصود عبر صحيفة الثورة السورية (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "صحيفة الثورة السورية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
-      "createdAt": 1798209584,
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_1ce3fa9fb9",
-          "name": "صحيفة الثورة السورية",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
-        }
-      ]
-    },
-    {
       "id": "gn_b007945246",
       "title": "من الرياض إلى حلب.. استثمارات تدعم مستقبل التطوير العقاري في سوريا",
       "summary": "خبر مرصود عبر Howl.link (حلب وريفها).",
@@ -1805,7 +1945,7 @@
       "sourceName": "Howl.link",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798209548,
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EYUY5bDBIeHN5TkRId19SWW5MOWxPbklaTnRuNUJ4eFZmb2RNOFpLTGFIa1hNZ2dVQU5j?oc=5",
       "saved": false,
@@ -1814,6 +1954,77 @@
           "id": "gn_b007945246",
           "name": "Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EYUY5bDBIeHN5TkRId19SWW5MOWxPbklaTnRuNUJ4eFZmb2RNOFpLTGFIa1hNZ2dVQU5j?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "rss_df7c43fece",
+      "title": "مقبرة جماعية جديدة.. \"الوطنية للمفقودين\" تعلن انتشال رفات بشرية في مدينة حلب",
+      "summary": "خبر مرصود من syria.tv.",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "syria.tv",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 ساعات",
+      "createdAt": 1798209371,
+      "url": "https://www.syria.tv/%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-%D8%B1%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AD%D9%84%D8%A8",
+      "saved": false,
+      "sources": [
+        {
+          "id": "rss_df7c43fece",
+          "name": "syria.tv",
+          "url": "https://www.syria.tv/%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-%D8%B1%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AD%D9%84%D8%A8"
+        }
+      ]
+    },
+    {
+      "id": "gn_1ce3fa9fb9",
+      "title": "الكرامة يقلب الطاولة على الشرطة وأهلي حلب يفوز بصعوبة في دوري برايم للمحترفين",
+      "summary": "خبر مرصود عبر صحيفة الثورة السورية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "صحيفة الثورة السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 ساعات",
+      "createdAt": 1798209324,
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_1ce3fa9fb9",
+          "name": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
+        },
+        {
+          "id": "gn_1ce3fa9fb9",
+          "name": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "gn_c1897c9075",
+      "title": "طقس قباسين – ساعة بساعة، صور أقمار صناعية مباشرة · توقعات 15 يومًا",
+      "summary": "خبر مرصود عبر SpaceRef (حلب وريفها).",
+      "regionId": "al_bab",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "SpaceRef",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 ساعات",
+      "createdAt": 1798208284,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG1qbHpxZmJWbUlWNDYxYjNJWW5ZX1VNeUU1TWJuMFg2LXZneURaQzVsbjc5dFJPYm14N1VJdnlLNHB5T2J4X1NqWi14V0otTDVDcnRCVW9mZUZjZmQ0QUNVT2cxSjBtVHc1SGRZRlR0Uk9MS2wtVGE5LTR2dDMxY0xXYkx6UjY3MkNTcjRabHlsSXJaNzVIMUtxUkNJRzVwUktWZDBzQzVFZ0dIekxDbGNn?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_c1897c9075",
+          "name": "SpaceRef",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG1qbHpxZmJWbUlWNDYxYjNJWW5ZX1VNeUU1TWJuMFg2LXZneURaQzVsbjc5dFJPYm14N1VJdnlLNHB5T2J4X1NqWi14V0otTDVDcnRCVW9mZUZjZmQ0QUNVT2cxSjBtVHc1SGRZRlR0Uk9MS2wtVGE5LTR2dDMxY0xXYkx6UjY3MkNTcjRabHlsSXJaNzVIMUtxUkNJRzVwUktWZDBzQzVFZ0dIekxDbGNn?oc=5"
         }
       ]
     },
@@ -1827,7 +2038,7 @@
       "sourceName": "YSscores",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798207932,
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaE56VFRPbW8zNU5ZRnIzZmNvRkVwMmI4WnBNVmZDR29YcUI2cHE1MWZSdDVCSlBqZG9XU3VhMmY0T2dYU1Y1a0s1R1hiWVotbFE?oc=5",
       "saved": false,
@@ -1836,6 +2047,28 @@
           "id": "gn_62b1943f68",
           "name": "YSscores",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaE56VFRPbW8zNU5ZRnIzZmNvRkVwMmI4WnBNVmZDR29YcUI2cHE1MWZSdDVCSlBqZG9XU3VhMmY0T2dYU1Y1a0s1R1hiWVotbFE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "gn_4517fa10a9",
+      "title": "«ثنائية فن من حلب» تعود إلى دمشق … بشير بدوي: أدخلت فكرة جديدة وهي استخدام الحروف وهذا ما أضفى على اللوحة بعداً آخر .. نعمت بدوي: على الرغم ",
+      "summary": "خبر مرصود عبر صحيفة الوطن السورية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "صحيفة الوطن السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 ساعات",
+      "createdAt": 1798206355,
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeUhtSzl5aXJ0ZG1IS0h6eHg1WHNrOVJ5UUpwa250YUZxcGZqOUtFR2g1U005RE1Cek1McDdSTGhjMGF6ZVpMSGpDWkQ4blBvTmtUaFpIcEJGUTZ5M3pQWVoyV2FOU2FBbzNta20tYmpXUjV4LWZIWlRlbHlrTXRXTlhvTVQzNWFrOGtmenhWck9DalZfemZ1M0lHUkRMbFQxVWlkUVM1QThCQlh5UGQzcjhSWGxBWTd6MkhWUThkeTlUaW9BcEhOVnBCX3ZyaW9ROUV4bEoyNTVyUVRQQXdXcEdhN2hCcmc5Nm91YTFObDBBZUdISWZLTXJ4T1hDM1FHbGgzdW1NVXNWcHM5WkdURko2dE5EWnBkaENneDNSYjkwVUdfNVRYTlB3?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_4517fa10a9",
+          "name": "صحيفة الوطن السورية",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeUhtSzl5aXJ0ZG1IS0h6eHg1WHNrOVJ5UUpwa250YUZxcGZqOUtFR2g1U005RE1Cek1McDdSTGhjMGF6ZVpMSGpDWkQ4blBvTmtUaFpIcEJGUTZ5M3pQWVoyV2FOU2FBbzNta20tYmpXUjV4LWZIWlRlbHlrTXRXTlhvTVQzNWFrOGtmenhWck9DalZfemZ1M0lHUkRMbFQxVWlkUVM1QThCQlh5UGQzcjhSWGxBWTd6MkhWUThkeTlUaW9BcEhOVnBCX3ZyaW9ROUV4bEoyNTVyUVRQQXdXcEdhN2hCcmc5Nm91YTFObDBBZUdISWZLTXJ4T1hDM1FHbGgzdW1NVXNWcHM5WkdURko2dE5EWnBkaENneDNSYjkwVUdfNVRYTlB3?oc=5"
         }
       ]
     },
@@ -1871,7 +2104,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 23 ساعات",
+      "timestampLabel": "منذ يوم",
       "createdAt": 1798201643,
       "url": "https://t.me/albaldfm/6955",
       "saved": false,
@@ -2171,7 +2404,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ يوم",
+      "timestampLabel": "منذ 2 أيام",
       "createdAt": 1798115477,
       "url": "https://t.me/jrabluscv/2323",
       "saved": false,
@@ -2205,7 +2438,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ يوم",
+      "timestampLabel": "منذ 2 أيام",
       "createdAt": 1798114998,
       "url": "https://t.me/jrabluscv/2319",
       "saved": false,
