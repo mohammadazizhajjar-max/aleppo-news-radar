@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T15:44:21.368768+03:00",
-  "updatedAtLabel": "2026-12-26 15:44",
-  "count": 104,
-  "aiAnalyzedCount": 58,
-  "aiModel": "",
+  "updatedAt": "2026-12-26T15:50:34.448665+03:00",
+  "updatedAtLabel": "2026-12-26 15:50",
+  "count": 100,
+  "aiAnalyzedCount": 72,
+  "aiModel": "gemini-3.5-flash-lite",
   "notifiedIds": [
     "tg_HalabTodayTV_41cd67f3f0",
     "tg_derhafer_cffff4e46f",
@@ -246,7 +246,7 @@
       "sourceName": "الموقف الرياضي",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 18 دقيقة",
+      "timestampLabel": "منذ 25 دقيقة",
       "createdAt": 1798287848,
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LRXpaMGloWHN1WUZGd2VWYWJqc0Q4VzE2bVRPdjJHZXFyODZ3Nk5ZZWpJM05NZWllSGstVUNNLVZUeWc3NjlZemhuSFVyR3M?oc=5",
       "saved": false,
@@ -256,7 +256,19 @@
           "name": "الموقف الرياضي",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LRXpaMGloWHN1WUZGd2VWYWJqc0Q4VzE2bVRPdjJHZXFyODZ3Nk5ZZWpJM05NZWllSGstVUNNLVZUeWc3NjlZemhuSFVyR3M?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "كرة اليد في أهلي حلب تعود إلى دوري الرجال\nالفريق يعود للمنافسة في دوري الرجال بعد سنوات من الغياب عن الساحة الرياضية.",
+      "aiSummary": "فريق كرة اليد في نادي أهلي حلب يعود إلى منافسات دوري الرجال بعد غياب.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية رياضية تحفيزية تركز على عودة الفريق للتدريبات والمنافسة.",
+      "aiShots": [
+        "لقطة عامة لصالة التدريب الرياضية في حلب",
+        "لقطة متوسطة للاعبي كرة اليد أثناء التمرين",
+        "لقطة مقربة لكرة اليد وشعار نادي أهلي حلب"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_jrabluscv_00db0da282",
@@ -268,7 +280,7 @@
       "sourceName": "جرابلس (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 50 دقيقة",
+      "timestampLabel": "منذ 57 دقيقة",
       "createdAt": 1798285878,
       "url": "https://t.me/jrabluscv/2324",
       "saved": false,
@@ -278,7 +290,19 @@
           "name": "جرابلس (تيليغرام)",
           "url": "https://t.me/jrabluscv/2324"
         }
-      ]
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "المركز الثقافي في جرابلس يقيم ندوة ثقافية\nأقام المركز الثقافي ندوة فكرية بعنوان (الإنسان بين الحرية والمسؤولية) في قاعة مجلس المدينة.",
+      "aiSummary": "أقام المركز الثقافي في جرابلس ندوة فكرية بعنوان الإنسان بين الحرية والمسؤولية بحضور واسع.",
+      "aiFormat": "news_report",
+      "aiAngle": "تصوير واسع للقاعة مع التركيز على تفاعل الحضور والباحث المتحدث على المنصة.",
+      "aiShots": [
+        "لقطة عامة لقاعة مجلس المدينة والحضور",
+        "لقطة متوسطة للباحث الأستاذ حسن يوسف أثناء حديثه",
+        "لقطة مقربة لوجوه بعض المهتمين والمثقفين من الحضور"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_albaldfm_90c3eaa520",
@@ -290,7 +314,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 54 دقيقة",
+      "timestampLabel": "منذ ساعة",
       "createdAt": 1798285672,
       "url": "https://t.me/albaldfm/6968",
       "saved": false,
@@ -300,7 +324,19 @@
           "name": "البلد FM (تيليغرام)",
           "url": "https://t.me/albaldfm/6968"
         }
-      ]
+      ],
+      "aiUrgency": "urgent",
+      "aiCaption": "أزمة مياه تطال عشرات القرى في ريف منبج\nوسط معاناة الأهالي من شحّ مياه الشرب وارتفاع تكاليف الحصول عليها رغم قربها من نهر الفرات.",
+      "aiSummary": "أزمة مياه حادة تطال عشرات القرى في ريف منبج وسط مطالبات بإيجاد حلول عاجلة.",
+      "aiFormat": "service_report",
+      "aiAngle": "تصوير ميداني يبرز معاناة الأهالي في تأمين مياه الشرب بالقرب من نهر الفرات.",
+      "aiShots": [
+        "لقطة واسعة لأرض جافة في إحدى قرى ريف منبج",
+        "لقطة متوسطة لأهالي ينقلون المياه بأساليب بديلة",
+        "لقطة مقربة لخزانات مياه شبه فارغة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_AlekhbariahSY_f073756e81",
@@ -322,7 +358,19 @@
           "name": "الإخبارية السورية (تيليغرام)",
           "url": "https://t.me/AlekhbariahSY/247363"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "افتتاح جسر القساطل على أوتوستراد حلب ـ اللاذقية\nبحضور رسمي تم افتتاح الجسر بعد إعادة تأهيله ضمن مشاريع البنية التحتية.",
+      "aiSummary": "افتتاح جسر القساطل على أوتوستراد حلب اللاذقية الدولي بعد إنجاز تأهيله.",
+      "aiFormat": "news_report",
+      "aiAngle": "تصوير ميداني احتفالي يبرز عودة الجسر للخدمة المرورية.",
+      "aiShots": [
+        "لقطة عامة لجسر القساطل المجدد على الأوتوستراد",
+        "لقطة متوسطة لحفل الافتتاح بحضور رسمي",
+        "لقطة مقربة لعبور السيارات فوق الجسر"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_ALMHARAR_7d6003bc74",
@@ -330,10 +378,10 @@
       "summary": "#عاجل وزير الأشغال العامة والإسكان مصطفى عبد الرزاق بمناسبة افتتاح أوتوستراد \" #اللاذقية – #حلب \": المشروع يأتي ضمن أولويات تأهيل البنية التحتية واستعادة الترابط الجغرافي والاقتصادي وكان مع #جسر_الرستن من أوائل المشاريع التي وجّه الرئيس أحمد الشرع بالعمل عليها",
       "regionId": "aleppo",
       "category": "emergency",
-      "urgency": "urgent",
+      "urgency": "important",
       "sourceName": "المحرر (تيليغرام)",
       "sourceType": "تيليغرام",
-      "sourcesCount": 4,
+      "sourcesCount": 5,
       "timestampLabel": "منذ ساعة",
       "createdAt": 1798284361,
       "url": "https://t.me/ALMHARAR/99816",
@@ -350,6 +398,11 @@
           "url": "https://t.me/alwatan_sy/208786"
         },
         {
+          "id": "gn_e0fb9b1ed0",
+          "name": "الإخبارية السورية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOS19nYWZxZXg0S21rdW5EWi1wdG1rQm5pVHVWWHc4Tm5TNFNSVGRvN3gzREZNdUtMcndpWmtMcy1YR05scWh1VjQ5SkZZbHdrZGF6MU9QbDBhQU90Mm0xT2pUUHFYUnB2cGxvdldMTEUxNEVkMG55NXVVQ2VvOV91aTNfaklOLWFyZHVWVHZ4S09obGdheXVKYWtkaHdGSTFLa0JNTElnX3VSMDVuVjNCbzVvdTVZUFJHZi15aFAwbnJfN0JIT1pXTlNLRTJNSnd4WWh4WXZ0Z0VMckRMcmw4MTIwRlJoeE84a2dTVEhPdlEwOF9CTkV0WUU1ek9FSlVlTUxBRm1HbkR2bXRqNF9oY0drRGFWWGFDNGFMNEhWVy1rdjlpNFJZNzJIT2h0R3l1YjBVcTFyeWVxR25kYlh1eW5NaGc?oc=5"
+        },
+        {
           "id": "rss_e0fb9b1ed0",
           "name": "alikhbariah.com",
           "url": "https://alikhbariah.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a3%d8%b4%d8%ba%d8%a7%d9%84-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d8%b3%d9%83%d8%a7%d9%86-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%a3/"
@@ -359,7 +412,19 @@
           "name": "راديو الثورة - أخبار (تيليغرام)",
           "url": "https://t.me/Radio_althawra_news/74649"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "تأهيل أوتوستراد اللاذقية – حلب أولوية اقتصادية\nوزير الأشغال العامة يؤكد أن المشروع يأتي لاستعادة الترابط الجغرافي والاقتصادي.",
+      "aiSummary": "وزير الإسكان يؤكد أن تأهيل أوتوستراد اللاذقية حلب يعيد الترابط الاقتصادي.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية إخبارية رسمية تركز على أهمية المشروع الاستراتيجي.",
+      "aiShots": [
+        "لقطة واسعة لمقطع من الأوتوستراد الدولي",
+        "لقطة متوسطة لوزير الأشغال العامة والإسكان",
+        "لقطة مقربة لحركة السير على الطريق"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_ff74121bf1",
@@ -381,7 +446,19 @@
           "name": "صحيفة الثورة السورية",
           "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPOEh5ZWstSFE3aTZ6cDRiblFLNXVhcnRyNWwtblpsanRZZUdjVmtBUEF5WFdnbW9BbGxVbXRUa1BVNlhBSW8tWUtWRi04SkJ0dUhmUzNuR1d6eHdWajFLUTkxQ3NBbHgtUjFRVHctVmJ0MFJGVVNVM05oT2MxQUFVa1p0US1ZYlJpYV9xOXNidDlFOEliVzdHTVlaY3E0a3VpZDlQaEJHdENXYXpBbllFT0hlWmxKQXRXd0V1UURQLWptS2EwSU9fRlJucVFyTV95NVo1b1YyLXNURENUMk5rSU95YVFQUHVKWDZZcTVyXzVLZS1iejcxbk82c3hKLTVJWWpSNU5XbkdWZkxGOEthTVk1MjBCT1JVZTJlUEhPOXhMbE92OWpPbDNaamNVbnVkdHZmZzkzOGlsNm5OcFE?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "تأهيل محور اللاذقية – حلب أولوية اقتصادية\nعقب إعادة افتتاحه وزير الإسكان يؤكد أهمية المحور لاستعادة الترابط الاقتصادي.",
+      "aiSummary": "وزير الإسكان يشدد على أهمية محور اللاذقية حلب لاستعادة الترابط الاقتصادي.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية صحفية تركز على تصريحات الوزير الخدمية والاقتصادية.",
+      "aiShots": [
+        "لقطة عامة لعمليات التأهيل على الطريق",
+        "لقطة متوسطة لجانب من الأوتوستراد",
+        "لقطة مقربة للوحات الدلالة المرورية"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_HalabTodayTV_ee278e993e",
@@ -515,7 +592,19 @@
           "name": "صحيفة الوطن السورية",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOVFNWN0xZWjlDU1dzdG5iOWxfMFdhdllLN3lkNTNpQ0JER2VqNDhxV29nVTY5bVp2Y1NRODlialZJejhQaVRxRDlhOTJQX1Z6OHB5RWVkemI5UHRMeWhRYWJHYjhyYW1OWmRCZWV1QjBCY05QbFFKREFSbUJObHJSUWtqN0xPT2RYQXJiSEpiZnJVS19OZGpHdFpLeGpGSENiYkQ3ZjZGWlNhdEdGeFFDVzZtajdfazFnbThZWmZzdThzdVRFNVZRQk9JS0hlZGMxYmVTeEZvUW1sMG5paXZ6eXFncDlzYWhRUWl6ejdYVElGYm0tOFo0SkM3aE9YSzdMb0UyX3lSUnJtWDZJZDFCOGMxVEdBbGtXTUFadkJrNkhqd01Mc3ItWjcwM2JYOUVKV0dhSUxRVnVCZnpNQ3ZZZQ?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "سلة أهلي حلب تثبّت مشاركتها في دورة دبي الدولية\nالنادي يثبت مشاركته الرسمية في البطولة التحضيرية الهامة.",
+      "aiSummary": "فريق سلة أهلي حلب يثبّت مشاركته رسمياً في منافسات دورة دبي الدولية.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية رياضية تبرز التحضيرات للمشاركة الخارجية.",
+      "aiShots": [
+        "لقطة عامة لصالة كرة السلة",
+        "لقطة متوسطة للاعبي السلة خلال التحضيرات",
+        "لقطة مقربة لشعار نادي أهلي حلب"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_alsouriyatv_186f419af4",
@@ -552,46 +641,12 @@
       "aiModel": "gemini-3.5-flash-lite"
     },
     {
-      "id": "tg_AlekhbariahSY_ac96e13f77",
-      "title": "\"يهدف إلى استقرار التعاملات المالية بالأسواق المحلية\"",
-      "summary": "\"يهدف إلى استقرار التعاملات المالية بالأسواق المحلية\".. معاون مدير التجارة الداخلية وحماية المستهلك في حلب يوضح الغاية من حصر التعامل بالليرة السورية #الإخباريةـالسورية",
-      "regionId": "aleppo",
-      "category": "economy",
-      "urgency": "normal",
-      "sourceName": "الإخبارية السورية (تيليغرام)",
-      "sourceType": "تيليغرام",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 2 ساعات",
-      "createdAt": 1798279459,
-      "url": "https://t.me/AlekhbariahSY/247348",
-      "saved": false,
-      "sources": [
-        {
-          "id": "tg_AlekhbariahSY_ac96e13f77",
-          "name": "الإخبارية السورية (تيليغرام)",
-          "url": "https://t.me/AlekhbariahSY/247348"
-        }
-      ],
-      "aiSummary": "توضيح رسمي من مديرية التجارة الداخلية وحماية المستهلك بحلب بشأن حصر التعامل بالليرة السورية لتحقيق الاستقرار المالي بالأسواق.",
-      "aiCaption": "استقرار التعاملات المالية بالأسواق المحلية\nمعاون مدير التجارة الداخلية بحماية المستهلك يوضح غاية حصر التعامل بالليرة السورية.",
-      "aiUrgency": "normal",
-      "aiFormat": "news_report",
-      "aiAngle": "تصوير لقاء أو تصريح لمسؤول مديرية التجارة مع لقطات لحركة الأسواق المحلية.",
-      "aiShots": [
-        "لقطة متوسطة لمعاون مدير التجارة الداخلية أثناء حديثه",
-        "لقطة واسعة لحركة الأسواق والتعاملات التجارية المحلية",
-        "لقطة قريبة لعمليات البيع والشراء بالليرة السورية"
-      ],
-      "aiAnalyzed": true,
-      "aiModel": "gemini-3.5-flash-lite"
-    },
-    {
       "id": "tg_tvsham_7e7a1476f8",
       "title": "الأرصاد الجوية: أمطار خفيفة تهطل في المناطق الشمالية الغربية وأجزاء من الوسطى والساحلية مع طقس بارد وبدأت الرياح الشرقية إلى جنوبي",
       "summary": "الأرصاد الجوية: أمطار خفيفة تهطل في المناطق الشمالية الغربية وأجزاء من الوسطى والساحلية مع طقس بارد وبدأت الرياح الشرقية إلى جنوبية شرقية تنشط شرق وشمال شرق البلاد مع طقس مشمس إلى قليل الغيوم الأرصاد الجوية: تشهد دمشق والمنطقة الجنوبية طقساً مشمساً إلى غائم جز",
       "regionId": "aleppo",
       "category": "services",
-      "urgency": "normal",
+      "urgency": "important",
       "sourceName": "تلفزيون الشام (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
@@ -605,7 +660,19 @@
           "name": "تلفزيون الشام (تيليغرام)",
           "url": "https://t.me/tvsham/65212"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "أمطار خفيفة وأجواء باردة في المناطق الشمالية\nالأرصاد الجوية تسجل هطول أمطار خفيفة في المناطق الشمالية الغربية مع طقس بارد ورياح نشطة.",
+      "aiSummary": "الأرصاد تعلن هطول أمطار خفيفة في الشمال الغربي مع طقس بارد ورياح نشطة.",
+      "aiFormat": "service_report",
+      "aiAngle": "زاوية جوية ميدانية تظهر حالة الطقس الشتوية وحركة السحب.",
+      "aiShots": [
+        "لقطة عامة للسماء الغائمة والأجواء الباردة",
+        "لقطة متوسطة للشوارع مع آثار الأمطار الخفيفة",
+        "لقطة مقربة لقطرات المطر على زجاج السيارات"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_alsouriyatv_d08af80870",
@@ -720,10 +787,10 @@
       "summary": "خبر مرصود عبر تلفزيون سوريا (حلب وريفها).",
       "regionId": "aleppo",
       "category": "services",
-      "urgency": "normal",
+      "urgency": "important",
       "sourceName": "تلفزيون سوريا",
       "sourceType": "موقع إخباري",
-      "sourcesCount": 2,
+      "sourcesCount": 1,
       "timestampLabel": "منذ 3 ساعات",
       "createdAt": 1798275593,
       "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQQVRCSDQ5bHY0c0YzSXNIdXNFbE5VdE5ud2VNVDdVWWctV0FEM21RMHgwWEwwNzZUaGI3VVRYbjNRbTNyaVl0MncxTmcxMlZTeFM5dlFBN0ZhZmw0ZFJLTjJOQ0Y1V01YS0dpSFVMcWlKcWx4N0VUSXZvSkhEOHItT2FSUHl5aS13YURmaFdHdjRVVHhpRW1JS1NubkZ1MVg2Nm5KOXlMQU8xSjlOR3FGTUxnVHJSRHc1ai1Xb3ptblotUVY2ZXpnRWVkYXBaZUpVSlZ1elJpMGZGLXF0SjFiY1pkblRIUHZiNmIyUmdCeXkwV2YyanhFZTJDQ3JoNWZMVWlxM1VzMzhHRVQxZVczTFg2eHBRcFFjTzlIOWhIQXJEYklDZkpfR1F2dlFfUnNXX1dsZldsRElkSlZMMFBKN3VSQmQ2cnlLbFR6VEtIRE1DRVVOQkdZRnRTdnN4ZmxMUFl1ZmxaY2RQZTUxUzdFcFpCQkNsZ1hRTGFOWENUSDliMXVGSmFOUTYwY0pmRzdsdVZTNWNRTjViTDkyTzVEM0NVTTljZ3dOdnFaNlhFVFlZWW9OUHc0YjN2Um54RzdfWFRoTjdnNDc2aTFIVlRWR3ZCYXBsY0xPYTVGVnZuNlNQRDJJSWItYTE2emFnODZNVDBDR0hXc0VMMEp6eVJNa3VrUGZiU1VvZ2REbTZQNnkyT0MtaWVjSnN6Sld5anpYWHRIek8wTDlYUmdZcGpPVGxpZ3VKTFHSAbwEQVVfeXFMTS1mb3d6UnU3cFBJYU9uTndKR3hOS2prS1N1S2lxV2Vhd0JNOVZlSG1fdU52U19KNk02LVhpTHFHWjlEaEp2M3lTTFJXaDYzR2pNOEJ6OWJwV1B3eWRtRkp4eFJacldoNVRNc0J0Q3BvV3ljdGo5bXhwM3BZR0VOQko1U3NWRk83VFh6S2xXQzBNdkp6cElMNHgyYkRpQ3RUSTBfOVNyVTMwTVU2Sy1LdkJXQ1hlRDhkSHlNaFVqMVJEN1BhR3BzM2JzajFWbEtSVDluZDMxUzE3eWNJZ1NBU1g5cXoxOHVLMFRGLV9vVEhITzgzenBjeVMzWklxZnowTWJJOXZ3WHNqWXpNNGpmcTF2YnlaTHpSWXNjTmhuOTgxMHNvTGhFYWVFZFdqQWljYnV3eHlLdndoMkRqLTlHMnRWclZhdS05MlVaal94d3p0YjZfN1dTQ21FQWVORElVYm0wczF6TlZKV05JY0tuRzNBR19hTTFialQwNXRQU2IwYzJwNzJGSERvRGtreGRlY2g1UThYdldUckZVREQzLUlOQWZmUWVSVnFUc1VKOGpGTW1DMUh5N2F4TGcwRVViY2dFc2JhNDBzZGRrZEZCZkp4R0xJeER2a1J0eEhwVHRDRm1rUG5iQ2VaT3dralREUTNxdjFoMjNvdGM4c1lHS1JEOF9SYVp4eS10Z242NEx1MDd5RTZOYkVHNDNHT3MyRWw2U1ZYTXNjODBaZGhIdTJsUlNpRUdickdpNmk?oc=5",
@@ -738,13 +805,20 @@
           "id": "gn_57cd39c6b1",
           "name": "تلفزيون سوريا",
           "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQQVRCSDQ5bHY0c0YzSXNIdXNFbE5VdE5ud2VNVDdVWWctV0FEM21RMHgwWEwwNzZUaGI3VVRYbjNRbTNyaVl0MncxTmcxMlZTeFM5dlFBN0ZhZmw0ZFJLTjJOQ0Y1V01YS0dpSFVMcWlKcWx4N0VUSXZvSkhEOHItT2FSUHl5aS13YURmaFdHdjRVVHhpRW1JS1NubkZ1MVg2Nm5KOXlMQU8xSjlOR3FGTUxnVHJSRHc1ai1Xb3ptblotUVY2ZXpnRWVkYXBaZUpVSlZ1elJpMGZGLXF0SjFiY1pkblRIUHZiNmIyUmdCeXkwV2YyanhFZTJDQ3JoNWZMVWlxM1VzMzhHRVQxZVczTFg2eHBRcFFjTzlIOWhIQXJEYklDZkpfR1F2dlFfUnNXX1dsZldsRElkSlZMMFBKN3VSQmQ2cnlLbFR6VEtIRE1DRVVOQkdZRnRTdnN4ZmxMUFl1ZmxaY2RQZTUxUzdFcFpCQkNsZ1hRTGFOWENUSDliMXVGSmFOUTYwY0pmRzdsdVZTNWNRTjViTDkyTzVEM0NVTTljZ3dOdnFaNlhFVFlZWW9OUHc0YjN2Um54RzdfWFRoTjdnNDc2aTFIVlRWR3ZCYXBsY0xPYTVGVnZuNlNQRDJJSWItYTE2emFnODZNVDBDR0hXc0VMMEp6eVJNa3VrUGZiU1VvZ2REbTZQNnkyT0MtaWVjSnN6Sld5anpYWHRIek8wTDlYUmdZcGpPVGxpZ3VKTFHSAbwEQVVfeXFMTS1mb3d6UnU3cFBJYU9uTndKR3hOS2prS1N1S2lxV2Vhd0JNOVZlSG1fdU52U19KNk02LVhpTHFHWjlEaEp2M3lTTFJXaDYzR2pNOEJ6OWJwV1B3eWRtRkp4eFJacldoNVRNc0J0Q3BvV3ljdGo5bXhwM3BZR0VOQko1U3NWRk83VFh6S2xXQzBNdkp6cElMNHgyYkRpQ3RUSTBfOVNyVTMwTVU2Sy1LdkJXQ1hlRDhkSHlNaFVqMVJEN1BhR3BzM2JzajFWbEtSVDluZDMxUzE3eWNJZ1NBU1g5cXoxOHVLMFRGLV9vVEhITzgzenBjeVMzWklxZnowTWJJOXZ3WHNqWXpNNGpmcTF2YnlaTHpSWXNjTmhuOTgxMHNvTGhFYWVFZFdqQWljYnV3eHlLdndoMkRqLTlHMnRWclZhdS05MlVaal94d3p0YjZfN1dTQ21FQWVORElVYm0wczF6TlZKV05JY0tuRzNBR19hTTFialQwNXRQU2IwYzJwNzJGSERvRGtreGRlY2g1UThYdldUckZVREQzLUlOQWZmUWVSVnFUc1VKOGpGTW1DMUh5N2F4TGcwRVViY2dFc2JhNDBzZGRrZEZCZkp4R0xJeER2a1J0eEhwVHRDRm1rUG5iQ2VaT3dralREUTNxdjFoMjNvdGM4c1lHS1JEOF9SYVp4eS10Z242NEx1MDd5RTZOYkVHNDNHT3MyRWw2U1ZYTXNjODBaZGhIdTJsUlNpRUdickdpNmk?oc=5"
-        },
-        {
-          "id": "rss_9e7d7b1500",
-          "name": "syria.tv",
-          "url": "https://www.syria.tv/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AE%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%AD%D9%84%D8%A8-%D9%88%D8%A5%D8%AF%D9%84%D8%A8"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "خطوات جديدة لخريجي المعاهد التقانية بحلب وإدلب\nوزارة التعليم العالي تعلن عن إجراءات وخطوات جديدة تخص خريجي المعاهد في المنطقة.",
+      "aiSummary": "التعليم العالي تعلن خطوات جديدة تخص خريجي المعاهد التقانية بحلب وإدلب.",
+      "aiFormat": "service_report",
+      "aiAngle": "زاوية خدمية طلابية تركز على إعلان القرارات الرسمية.",
+      "aiShots": [
+        "لقطة عامة لمبنى وزارة التعليم العالي أو جامعة حلب",
+        "لقطة متوسطة لطلاب أمام لوحة الإعلانات",
+        "لقطة مقربة لبيان الوزارة الرسمي"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_6471e116cd",
@@ -789,11 +863,11 @@
       "summary": "خبر مرصود عبر المرصد السوري لحقوق الإنسان (حلب وريفها).",
       "regionId": "manbij",
       "category": "services",
-      "urgency": "normal",
+      "urgency": "important",
       "sourceName": "المرصد السوري لحقوق الإنسان",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 4 ساعات",
+      "timestampLabel": "منذ 5 ساعات",
       "createdAt": 1798270965,
       "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNcWlZdXYxa2Z5ZVlRdWwxSEFuSlhBX0hQTzJhRVFaQzM4Qlo1VXItblNETFJuWng5RnR6c0x4U2hoTldxMmJRenE4WDVrZHRHbC1MTF94VXEyc1NWOUQ5MTlGcUtPWUZIQTRPd3BOdi0talpVODVRd3R3RDNGdE1kWm9IMDNKYWpJOU1yMzJqS3BDM3lBcjkwejZqWkd1QURYVzkwNVc4NzUwbXZKWlkzSm9WZEdhN3ZHaFJGWDFyNFhud3poSThhZkwwcDZWMlNFRkpQZUszemVLbFFoNXpBWTVvYm9IWFY0Yk9mM0RDQVAza1ZGV1RwYUJLdjY0MDlfQUhjRDc0MWc4eXZBNFhtWHpsbHhXNVYtN3R6aHpHaHhhWVp3THJ4MWpoZUhrUkJDSzRKQXZCWm9FTDNJX3ptX0RuYmVsbGc?oc=5",
       "saved": false,
@@ -808,7 +882,19 @@
           "name": "المرصد السوري لحقوق الإنسان",
           "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNcWlZdXYxa2Z5ZVlRdWwxSEFuSlhBX0hQTzJhRVFaQzM4Qlo1VXItblNETFJuWng5RnR6c0x4U2hoTldxMmJRenE4WDVrZHRHbC1MTF94VXEyc1NWOUQ5MTlGcUtPWUZIQTRPd3BOdi0talpVODVRd3R3RDNGdE1kWm9IMDNKYWpJOU1yMzJqS3BDM3lBcjkwejZqWkd1QURYVzkwNVc4NzUwbXZKWlkzSm9WZEdhN3ZHaFJGWDFyNFhud3poSThhZkwwcDZWMlNFRkpQZUszemVLbFFoNXpBWTVvYm9IWFY0Yk9mM0RDQVAza1ZGV1RwYUJLdjY0MDlfQUhjRDc0MWc4eXZBNFhtWHpsbHhXNVYtN3R6aHpHaHhhWVp3THJ4MWpoZUhrUkJDSzRKQXZCWm9FTDNJX3ptX0RuYmVsbGc?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "وفاة شاب في ظروف مأساوية بريف منبج\nس تسجيل حالة وفاة لشاب في ظروف مأساوية بريف منبج شرقي حلب.",
+      "aiSummary": "وفاة شاب في ظروف مأساوية بريف منبج شرقي حلب وسط تفاصيل قيد المتابعة.",
+      "aiFormat": "human_report",
+      "aiAngle": "توجه إنساني هادئ يركز على نقل الواقعة دون انتهاك للخصوصية.",
+      "aiShots": [
+        "لقطة عامة لطريق في ريف منبج",
+        "لقطة متوسطة لافتة أو معالم للمكان",
+        "لقطة تعبيرية للأفق الصامت في المنطقة"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_ff0742c0f3",
@@ -816,7 +902,7 @@
       "summary": "خبر مرصود عبر عكس السير (حلب وريفها).",
       "regionId": "as_safira",
       "category": "services",
-      "urgency": "normal",
+      "urgency": "urgent",
       "sourceName": "عكس السير",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
@@ -830,7 +916,19 @@
           "name": "عكس السير",
           "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQRXZzd1FCTmhPS0RHYXJLbXI4WWUtTHZqX0l6SzYtOWdyb3ZZM21nYWFyOTFYTC1Fc1UxZWpER3ViQ21CdVhqU3doWWpPajBIYkYzYnNmZGo2dWd1RU5FdVVZVHdDeGJYSjRQR2VTN1dKNGs3dDU1Q3N4MFZ5Z0tmRHNTQTVxWmlkczZVUE03LS0zU0JOQzJhNFRoc3BYb2tVVzhQamlhdHZRRlRhc2Q4ZUpTYlIyNGg1bzJmNG1CNHBVVkVCa1ZOMmdXM0hRVlVoOFo4ZjdBZTZzTkNtbFFqRk1tUk1HU3BxWGN6U1ZKYl9vNjFIazUtMEVVWHpZV0dZdC1rSVRxS3llUmQ3SVZITExhWFhES3NWWXVNV3pITVVzTWtEcks4ZkltN1VPSHViLW1MUmhWRE9Pb3cta2lvNE1SOEhwWHFqdTkyelpOUGVTc1hrbnpWemxJWkk?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "urgent",
+      "aiCaption": "اكتشاف إصابة بفيروس نقص المناعة في السفيرة\nإخضاع عدد من المخالطين لإجراءات التحقيق والفحص الطبي في منطقة السفيرة بريف حلب.",
+      "aiSummary": "اكتشاف إصابة بفيروس نقص المناعة البشرية في السفيرة وإخضاع المخالطين للتحقيق.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية توعوية صحية تركز على الإجراءات الوقائية والتحقيق الطبي.",
+      "aiShots": [
+        "لقطة عامة لمدخل المركز الطبي أو المنطقة في السفيرة",
+        "لقطة متوسطة للكوادر الصحية أثناء العمل",
+        "لقطة مقربة لملفات الإجراءات والتحقيق الصحي"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_124064f9a1",
@@ -952,7 +1050,19 @@
           "name": "صدى البلد",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGRC1YVDV0b2dqczViVUxvR2UwelJYZWVNelRjQi1iX1poVlBKYlFLeVZuN2pKYWJxYi14OTN3Qk5uTkNYVl9V?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "البابا تواضروس يكشف دلالة إطلاق اللحية في الرهبنة\nأكد خلال حديثه أن الراهب يتعلم أن يقول حاضر ويوضح دلالات الرهبنة.",
+      "aiSummary": "البابا تواضروس يكشف دلالة إطلاق اللحية في الرهبنة ويؤكد التزام الراهب بالطاعة.",
+      "aiFormat": "news_report",
+      "aiAngle": "تصوير أرشيفي أو تركيز على مضمون التصريح الديني.",
+      "aiShots": [
+        "لقطة أرشيفية عامة للكنيسة",
+        "لقطة متوسطة لتصريح البابا تواضروس",
+        "لقطة مقربة لنص التصريح المكتوب"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_HalabTodayTV_e4fbe9c9cc",
@@ -1787,11 +1897,11 @@
       "summary": "خبر مرصود عبر وكالة أنباء المرأة (حلب وريفها).",
       "regionId": "al_bab",
       "category": "services",
-      "urgency": "normal",
+      "urgency": "important",
       "sourceName": "وكالة أنباء المرأة",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 20 ساعات",
+      "timestampLabel": "منذ 21 ساعات",
       "createdAt": 1798213560,
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblR3bk9uUkl1cDVnOF9RMUZfUWs3SGFoaU9Gcmp0SnhucTlfOXdIbGxjM2dVV3gwaEVYUHh4aHJHdVJicUdlZmJwTXRfZjJWV3ZTbHpGbHVZVk1xZ2ROUWFMZ0xBZXdtZXcwT3picGFaOUdhLV9QQWxkeHFwNmhCbG9zR1ZfeUZEWkpteWVfSmZfbEZx?oc=5",
       "saved": false,
@@ -1801,7 +1911,19 @@
           "name": "وكالة أنباء المرأة",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblR3bk9uUkl1cDVnOF9RMUZfUWs3SGFoaU9Gcmp0SnhucTlfOXdIbGxjM2dVV3gwaEVYUHh4aHJHdVJicUdlZmJwTXRfZjJWV3ZTbHpGbHVZVk1xZ2ROUWFMZ0xBZXdtZXcwT3picGFaOUdhLV9QQWxkeHFwNmhCbG9zR1ZfeUZEWkpteWVfSmZfbEZx?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "important",
+      "aiCaption": "الإفراج عن زلوح وليد يسلط الضوء على سجن الراعي\nتم الإفراج عن المعتقل وسط مطالبات بتسليط الضوء على انتهاكات السجون.",
+      "aiSummary": "الإفراج عن المعتقل زلوح وليد يسلط الضوء على ملف الانتهاكات في سجن الراعي.",
+      "aiFormat": "human_report",
+      "aiAngle": "زاوية إنسانية تركز على لحظة الإفراج والجانب الحقوقي.",
+      "aiShots": [
+        "لقطة عامة لمحيط سجن الراعي من الخارج",
+        "لقطة متوسطة لعائلة تنتظر على مقربة من الموقع",
+        "لقطة مقربة للوثائق الشخصية للإفراج"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "gn_3e68c1fed1",
@@ -1813,7 +1935,7 @@
       "sourceName": "Ultra Syria",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 20 ساعات",
+      "timestampLabel": "منذ 21 ساعات",
       "createdAt": 1798213485,
       "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQRlB3MjdOVzkxVE9WSjJUVmh2bVVTV19DdlFsX1kyT0pySFFhUHE3QTRTMXZmU2VsSkJpcFQyOU9JVGl5dUU0bkpFbWdFUmVNVkplMTVDcnphTHphZ3RjcmR0aGF3dmRaRmlGNzVVQUp6Ql9pclBNVVNjNXZfVmphT2RzOFlYalNxTXNmUVBVYkx5X1hENUtIdXhQQmszcnlWLTMyczJKM3BXLU1CYThleTRGR3NrMmJnSzZLWHo0TW1GMVlBaThzR0RvaTMzU1hvSzN3N0plZTNXVlNXQ1BEdTdKRlBCc3NDZm5PRzlMSTBsMkdyMnYzWU9BdllrN2dWNW1QQ1VXX0dBeEl5bTlNcDFDS3hLTl9wOWE2TEh1Q0JmY1dNVzdhcE5GQ2VDZGd1S3pRVDB6cGJFTk1DTkU2ZWlIZG9Dc3ZST2lLWlFJM1Via1RMWFBzTDNjTVU0WHZ6WUdFS1pEYzM4bGNCWk40VFBkRnJrVTQtWl94TTQzd3hXZE5oLXZ0QTZWTGd5R0M2UUZiVDhqbGd1VWNPWXdtcFM4LWt2d1pBVVBycGF6ZWdUdXJMeEZkRHFHV2RWNDYxT25hNHByQ3VCTFNHNEdDZ2pOZFRpVjgwVXRZSGFMNjJQSUhzZUxRenFYektxOHhST1ZkV3Vn?oc=5",
       "saved": false,
@@ -1845,7 +1967,19 @@
           "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jeWFQZFhEWmFnVTJlTDNzYU83eGpSYTMzTmk0c014RU1mMzNfSDhKZUZYemFvZU4zakdES2pVZWlmZVdEZU5xUGJCS0RxelBYeXctR3M5UkJCeUNFTEprM1FR?oc=5"
         }
-      ]
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "قضية غريبة تتكشف في مدينة السفيرة بريف حلب\nتداول حادثة تحت عنوان ناديتكم يا عفاريت وسط تفاصيل تتكشف تباعاً.",
+      "aiSummary": "تکشف قضية غريبة تحمل عنوان ناديتكم يا عفاريت في مدينة السفيرة بريف حلب.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية تحقيقية تتابع تفاصيل القضية الغريبة في المدينة.",
+      "aiShots": [
+        "لقطة عامة لأحياء مدينة السفيرة",
+        "لقطة متوسطة لموقع حدوث الواقعة",
+        "لقطة مقربة لتفاصيل الخبر المنشور"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
     },
     {
       "id": "tg_guzelolalim_5895ba55d9",
@@ -1857,7 +1991,7 @@
       "sourceName": "guzelolalim (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798210075,
       "url": "https://t.me/guzelolalim/43518",
       "saved": false,
@@ -1890,7 +2024,7 @@
       "sourceName": "البلد FM (تيليغرام)",
       "sourceType": "تيليغرام",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798209979,
       "url": "https://t.me/albaldfm/6959",
       "saved": false,
@@ -1923,7 +2057,7 @@
       "sourceName": "Euronews.com",
       "sourceType": "موقع إخباري",
       "sourcesCount": 1,
-      "timestampLabel": "منذ 21 ساعات",
+      "timestampLabel": "منذ 22 ساعات",
       "createdAt": 1798209888,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnVPR3FGXzUxUXdXbWRhQ3Q0U0JEMFlPX3d2VGE2QWtJSGN3dVI1OGRhbWpISkpiM013Vk1YTWt6SkJYM0VGY2ptYjdOLTV4YmpsbWhHRGIyU3RfNFdRWWlDWklxWFdnNnhaNTlSd0wxSFhyd2xjSFJLMU02NE5kQVFWUFE2VmpWcFlpYUZta0tXc2tVM1JPcDhNcU9GUmJ5UHp0MkhzOGw5b29JT21SUWVR?oc=5",
       "saved": false,
@@ -1932,6 +2066,45 @@
           "id": "gn_eb2a22de3b",
           "name": "Euronews.com",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnVPR3FGXzUxUXdXbWRhQ3Q0U0JEMFlPX3d2VGE2QWtJSGN3dVI1OGRhbWpISkpiM013Vk1YTWt6SkJYM0VGY2ptYjdOLTV4YmpsbWhHRGIyU3RfNFdRWWlDWklxWFdnNnhaNTlSd0wxSFhyd2xjSFJLMU02NE5kQVFWUFE2VmpWcFlpYUZta0tXc2tVM1JPcDhNcU9GUmJ5UHp0MkhzOGw5b29JT21SUWVR?oc=5"
+        }
+      ],
+      "aiUrgency": "normal",
+      "aiCaption": "البابا يدعو لإنهاء معاناة المدنيين في مناطق النزاع\nالعالم يحتفل بعيد الميلاد ودعوات واسعة لوقف النزاعات وحماية المدنيين.",
+      "aiSummary": "البابا يدعو لاحتفالات عيد الميلاد بإنهاء معاناة المدنيين في مناطق النزاع.",
+      "aiFormat": "news_report",
+      "aiAngle": "زاوية إنسانية عالمية تركز على دعوات السلام وحماية المدنيين.",
+      "aiShots": [
+        "لقطة عامة لاحتفالات عيد الميلاد",
+        "لقطة متوسطة للبابا أثناء إلقاء كلمته",
+        "لقطة مقربة لرموز الاحتفال بالعيد"
+      ],
+      "aiAnalyzed": true,
+      "aiModel": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "gn_1ce3fa9fb9",
+      "title": "الكرامة يقلب الطاولة على الشرطة وأهلي حلب يفوز بصعوبة في دوري برايم للمحترفين",
+      "summary": "خبر مرصود عبر صحيفة الثورة السورية (حلب وريفها).",
+      "regionId": "aleppo",
+      "category": "services",
+      "urgency": "normal",
+      "sourceName": "صحيفة الثورة السورية",
+      "sourceType": "موقع إخباري",
+      "sourcesCount": 1,
+      "timestampLabel": "منذ 22 ساعات",
+      "createdAt": 1798209584,
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5",
+      "saved": false,
+      "sources": [
+        {
+          "id": "gn_1ce3fa9fb9",
+          "name": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
+        },
+        {
+          "id": "gn_1ce3fa9fb9",
+          "name": "صحيفة الثورة السورية",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
         }
       ]
     },
@@ -1958,77 +2131,6 @@
       ]
     },
     {
-      "id": "rss_df7c43fece",
-      "title": "مقبرة جماعية جديدة.. \"الوطنية للمفقودين\" تعلن انتشال رفات بشرية في مدينة حلب",
-      "summary": "خبر مرصود من syria.tv.",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "syria.tv",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
-      "createdAt": 1798209371,
-      "url": "https://www.syria.tv/%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-%D8%B1%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AD%D9%84%D8%A8",
-      "saved": false,
-      "sources": [
-        {
-          "id": "rss_df7c43fece",
-          "name": "syria.tv",
-          "url": "https://www.syria.tv/%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D9%84-%D8%B1%D9%81%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AD%D9%84%D8%A8"
-        }
-      ]
-    },
-    {
-      "id": "gn_1ce3fa9fb9",
-      "title": "الكرامة يقلب الطاولة على الشرطة وأهلي حلب يفوز بصعوبة في دوري برايم للمحترفين",
-      "summary": "خبر مرصود عبر صحيفة الثورة السورية (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "صحيفة الثورة السورية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
-      "createdAt": 1798209324,
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_1ce3fa9fb9",
-          "name": "صحيفة الثورة السورية",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
-        },
-        {
-          "id": "gn_1ce3fa9fb9",
-          "name": "صحيفة الثورة السورية",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTTBJc3h5YXpIRnl4R1dKVWs5UlVNS3hEaGlTZlRwWm0yQUREVGhPb01ZMlh1WGlrUW1YVlRsbWV1VElYckJjMDRSWFc3dzlBWDlzdGluaVR0Ui11MGRfT1VkcEhsR3ltdHI1VnZuenV2bDdGQ2E4R2h0US1Jc2NLZXRyOEZPTG5KNUVSSTdmQTFpamdYb2FoTUotUzMyVC1xU21pSnRNckhheUlUUHpYbFNLTTBDV0dxQVBoZnhwVUdVZnptZ2tsNnpjbldSbF9VWVpSOUJPNmxiOC1pMkNTdlFBQ0ROekltQ2RZRk84OGdOYi1hNWNDUUsweC1FU2lTYnp3c1JsX2dHSHB0aGl2SHdoR045MDVwRjFPWm5ELUVkWjBFMk44cDJXdDdIN2w3OEluSnFrb3ZqNVpuQzBhOVJBdVk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "gn_c1897c9075",
-      "title": "طقس قباسين – ساعة بساعة، صور أقمار صناعية مباشرة · توقعات 15 يومًا",
-      "summary": "خبر مرصود عبر SpaceRef (حلب وريفها).",
-      "regionId": "al_bab",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "SpaceRef",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
-      "createdAt": 1798208284,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG1qbHpxZmJWbUlWNDYxYjNJWW5ZX1VNeUU1TWJuMFg2LXZneURaQzVsbjc5dFJPYm14N1VJdnlLNHB5T2J4X1NqWi14V0otTDVDcnRCVW9mZUZjZmQ0QUNVT2cxSjBtVHc1SGRZRlR0Uk9MS2wtVGE5LTR2dDMxY0xXYkx6UjY3MkNTcjRabHlsSXJaNzVIMUtxUkNJRzVwUktWZDBzQzVFZ0dIekxDbGNn?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_c1897c9075",
-          "name": "SpaceRef",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG1qbHpxZmJWbUlWNDYxYjNJWW5ZX1VNeUU1TWJuMFg2LXZneURaQzVsbjc5dFJPYm14N1VJdnlLNHB5T2J4X1NqWi14V0otTDVDcnRCVW9mZUZjZmQ0QUNVT2cxSjBtVHc1SGRZRlR0Uk9MS2wtVGE5LTR2dDMxY0xXYkx6UjY3MkNTcjRabHlsSXJaNzVIMUtxUkNJRzVwUktWZDBzQzVFZ0dIekxDbGNn?oc=5"
-        }
-      ]
-    },
-    {
       "id": "gn_62b1943f68",
       "title": "المباراة كاملة أهلي حلب - الأهلي | الدوري السوري الممتاز | يلا شووت",
       "summary": "خبر مرصود عبر YSscores (حلب وريفها).",
@@ -2047,28 +2149,6 @@
           "id": "gn_62b1943f68",
           "name": "YSscores",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaE56VFRPbW8zNU5ZRnIzZmNvRkVwMmI4WnBNVmZDR29YcUI2cHE1MWZSdDVCSlBqZG9XU3VhMmY0T2dYU1Y1a0s1R1hiWVotbFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "gn_4517fa10a9",
-      "title": "«ثنائية فن من حلب» تعود إلى دمشق … بشير بدوي: أدخلت فكرة جديدة وهي استخدام الحروف وهذا ما أضفى على اللوحة بعداً آخر .. نعمت بدوي: على الرغم ",
-      "summary": "خبر مرصود عبر صحيفة الوطن السورية (حلب وريفها).",
-      "regionId": "aleppo",
-      "category": "services",
-      "urgency": "normal",
-      "sourceName": "صحيفة الوطن السورية",
-      "sourceType": "موقع إخباري",
-      "sourcesCount": 1,
-      "timestampLabel": "منذ 22 ساعات",
-      "createdAt": 1798206355,
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeUhtSzl5aXJ0ZG1IS0h6eHg1WHNrOVJ5UUpwa250YUZxcGZqOUtFR2g1U005RE1Cek1McDdSTGhjMGF6ZVpMSGpDWkQ4blBvTmtUaFpIcEJGUTZ5M3pQWVoyV2FOU2FBbzNta20tYmpXUjV4LWZIWlRlbHlrTXRXTlhvTVQzNWFrOGtmenhWck9DalZfemZ1M0lHUkRMbFQxVWlkUVM1QThCQlh5UGQzcjhSWGxBWTd6MkhWUThkeTlUaW9BcEhOVnBCX3ZyaW9ROUV4bEoyNTVyUVRQQXdXcEdhN2hCcmc5Nm91YTFObDBBZUdISWZLTXJ4T1hDM1FHbGgzdW1NVXNWcHM5WkdURko2dE5EWnBkaENneDNSYjkwVUdfNVRYTlB3?oc=5",
-      "saved": false,
-      "sources": [
-        {
-          "id": "gn_4517fa10a9",
-          "name": "صحيفة الوطن السورية",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeUhtSzl5aXJ0ZG1IS0h6eHg1WHNrOVJ5UUpwa250YUZxcGZqOUtFR2g1U005RE1Cek1McDdSTGhjMGF6ZVpMSGpDWkQ4blBvTmtUaFpIcEJGUTZ5M3pQWVoyV2FOU2FBbzNta20tYmpXUjV4LWZIWlRlbHlrTXRXTlhvTVQzNWFrOGtmenhWck9DalZfemZ1M0lHUkRMbFQxVWlkUVM1QThCQlh5UGQzcjhSWGxBWTd6MkhWUThkeTlUaW9BcEhOVnBCX3ZyaW9ROUV4bEoyNTVyUVRQQXdXcEdhN2hCcmc5Nm91YTFObDBBZUdISWZLTXJ4T1hDM1FHbGgzdW1NVXNWcHM5WkdURko2dE5EWnBkaENneDNSYjkwVUdfNVRYTlB3?oc=5"
         }
       ]
     },
