@@ -309,6 +309,71 @@ def fetch_google_news_rss(queries: list, limit: int = 8) -> list:
     return results
 
 
+def _feed_urls(site: str) -> list:
+    """عناوين RSS المحتملة لموقع: المعلنة في صفحته ثم المسارات الشائعة."""
+    found = []
+    try:
+        page = requests.get(site, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+        for tag in re.findall(r"<link\b[^>]*>", page.text):
+            href = re.search(r"""href=["']([^"']+)""", tag)
+            if href and re.search(r"(rss|atom)\+xml", tag):
+                found.append(urllib.parse.urljoin(page.url, href.group(1)))
+    except Exception:
+        pass
+    root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(site))
+    return found[:2] + [root + "/feed", root + "/rss"]
+
+
+def fetch_direct_rss(sites: list) -> list:
+    """سحب مباشر من RSS المواقع: آخر 24 ساعة وأخبار مناطق حلب فقط."""
+    results = []
+    atom = "{http://www.w3.org/2005/Atom}"
+    for site in sites:
+        name = urllib.parse.urlparse(site).netloc.replace("www.", "")
+        entries = []
+        for url in _feed_urls(site):
+            try:
+                resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
+                root = ET.fromstring(resp.content)
+                entries = root.findall("./channel/item") or root.findall(atom + "entry")
+            except Exception:
+                continue
+            if entries:
+                break
+        kept = 0
+        for item in entries:
+            title = (item.findtext("title") or item.findtext(atom + "title") or "").strip()
+            region_id = find_aleppo_region(title) if title else None
+            if not region_id:
+                continue
+            try:
+                date = item.findtext("pubDate")
+                if date:
+                    ts = int(parsedate_to_datetime(date).timestamp())
+                else:
+                    date = item.findtext(atom + "published") or item.findtext(atom + "updated")
+                    ts = int(datetime.fromisoformat(date.replace("Z", "+00:00")).timestamp())
+            except Exception:
+                continue
+            if time.time() - ts > 86400:
+                continue
+            link = (item.findtext("link") or "").strip()
+            if not link:
+                el = item.find(atom + "link")
+                link = el.get("href", "") if el is not None else ""
+            kept += 1
+            results.append({
+                "id": make_id("rss", title), "title": title[:140],
+                "summary": f"خبر مرصود من {name}.", "regionId": region_id,
+                "category": detect_category(title), "urgency": detect_urgency(title),
+                "sourceName": name, "sourceType": "موقع إخباري", "sourcesCount": 1,
+                "timestampLabel": format_relative_time(ts), "createdAt": ts,
+                "url": link, "saved": False,
+            })
+        print(f"[RSS] {name}: {len(entries)} entries, {kept} kept")
+    return results
+
+
 def deduplicate_and_merge(items: list) -> list:
     merged = []
     for item in sorted(items, key=lambda x: x["createdAt"], reverse=True):
@@ -697,6 +762,8 @@ def main():
     collected = []
     for ch in cfg.get("telegram_channels", []):
         collected.extend(fetch_telegram_channel(ch, limit=max_per_source))
+
+    collected.extend(fetch_direct_rss(cfg.get("rss_sites", [])))
 
     gn_cfg = cfg.get("google_news_rss", {})
     if gn_cfg.get("enabled", True):

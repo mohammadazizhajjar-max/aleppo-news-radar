@@ -139,6 +139,27 @@
       "label": "مراسل أمنيون",
       "regionId": "auto",
       "enabled": true
+    },
+    {
+      "id": "ch_21",
+      "handle": "tvsham",
+      "label": "تلفزيون الشام",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_22",
+      "handle": "alwatan_sy",
+      "label": "الوطن",
+      "regionId": "auto",
+      "enabled": true
+    },
+    {
+      "id": "ch_23",
+      "handle": "ALMHARAR",
+      "label": "المحرر",
+      "regionId": "auto",
+      "enabled": true
     }
   ],
   "google_news_rss": {
@@ -151,9 +172,46 @@
       "حلب حرف يدوية OR تراث OR حرفي",
       "حلب قصة إنسانية OR مبادرة إنسانية OR صابون الغار",
       "بزاعة OR قباسين OR تادف OR الراعي حلب",
-      "الخفسة OR \"أبو قلقل\" OR خناصر OR \"تل عرن\" OR \"تل حاصل\""
+      "الخفسة OR \"أبو قلقل\" OR خناصر OR \"تل عرن\" OR \"تل حاصل\"",
+      "site:aljazeera.net حلب OR منبج OR جرابلس",
+      "site:sana.sy حلب OR منبج OR جرابلس",
+      "site:thawra.sy حلب OR منبج OR جرابلس",
+      "site:syria.tv حلب OR منبج OR جرابلس",
+      "site:alikhbariah.com حلب OR منبج OR جرابلس",
+      "site:damasradio.fm حلب OR منبج OR جرابلس",
+      "site:enabbaladi.net حلب OR منبج OR جرابلس",
+      "site:reuters.com حلب OR منبج OR جرابلس",
+      "site:i24news.tv حلب OR منبج OR جرابلس",
+      "site:alhurra.com حلب OR منبج OR جرابلس",
+      "site:alarabiya.net حلب OR منبج OR جرابلس",
+      "site:alhadath.net حلب OR منبج OR جرابلس",
+      "site:verify-sy.com حلب OR منبج OR جرابلس",
+      "site:bbc.com/arabic حلب OR منبج OR جرابلس",
+      "site:zamanalwsl.net حلب OR منبج OR جرابلس",
+      "site:afp.com حلب OR منبج OR جرابلس",
+      "site:aa.com.tr/ar حلب OR منبج OR جرابلس",
+      "site:ajplus.net حلب OR منبج OR جرابلس",
+      "site:arabicpost.net حلب OR منبج OR جرابلس"
     ]
   },
   "max_items_per_source": 10,
-  "max_total_items": 120
+  "max_total_items": 250,
+  "rss_sites": [
+    "https://www.aljazeera.net/syria-now/",
+    "https://sana.sy/",
+    "https://thawra.sy/",
+    "https://www.syria.tv/",
+    "https://alikhbariah.com/",
+    "https://damasradio.fm/",
+    "https://www.enabbaladi.net/",
+    "https://www.i24news.tv/ar",
+    "https://alhurra.com/",
+    "https://www.alarabiya.net/",
+    "https://www.alhadath.net/",
+    "https://www.verify-sy.com/ar",
+    "https://www.bbc.com/arabic",
+    "https://www.zamanalwsl.net/",
+    "https://www.aa.com.tr/ar",
+    "https://arabicpost.net/"
+  ]
 }
